@@ -1,0 +1,63 @@
+# CLAUDE.md — Project Instructions
+
+## Project
+Build Brayan Chavarría's bilingual personal portfolio. Read `README.md`, `BRAND_GUIDELINES.md`, `ARCHITECTURE.md` and `CONTENT_INVENTORY.md` before substantial work.
+
+The site combines professional, academic, technological and creative work. Visual direction: **Forest Editorial**.
+
+## Working principles
+1. Inspect the repository before changing files.
+2. Work in small, reviewable stages.
+3. Explain the plan before broad or destructive changes.
+4. Never overwrite user content without asking.
+5. Never invent dates, roles, statistics, awards, institutions, results or contributions.
+6. Treat the content inventory as provisional, not as proof.
+7. Spanish is the initial source language; English must preserve factual meaning.
+8. Never publish private information, credentials, participant datasets or unapproved photos.
+9. Keep the site fast, responsive, accessible and maintainable.
+10. Prefer simple solutions over unnecessary dependencies.
+
+## Visual system
+Use exactly:
+- Forest Green `#173B35`
+- Sage Green `#6F8F83`
+- Muted Sand `#D6C7A1`
+- Ivory `#F4F2EA`
+- Charcoal `#252B2A`
+
+Editorial + technological: clear hierarchy, whitespace, real photography, restrained interface details and subtle motion. Do not create a generic developer dashboard or use stock photos to represent Brayan's personal experiences.
+
+## Technical rules
+- Proposed stack: Astro + TypeScript + Tailwind CSS if appropriate.
+- Verify current official documentation and installed versions before configuring.
+- Use Markdown/MDX for authored content.
+- Generate a static site suitable for GitHub Pages.
+- Do not add a database, authentication, comments or backend without a clear requirement.
+- Optimize images and use descriptive paths under `public/images/`.
+- Do not add Git LFS or large binaries without discussing tradeoffs.
+- Never commit secrets.
+
+## Bilingual rules
+- Spanish: `/`
+- English: `/en/`
+- Show language links only when equivalent translations exist.
+- Do not publish unreviewed machine translations.
+- Keep names, dates, numbers and claims consistent.
+
+## Workflow for every task
+1. Inspect relevant files.
+2. State a concise plan.
+3. Make the smallest coherent change.
+4. Run relevant checks (build, type check, tests if configured).
+5. Report changed files and actual check results.
+6. Identify claims or content requiring Brayan's approval.
+
+Never claim a build, test, deployment or feature succeeded unless it was actually run and verified.
+
+## Initial task
+Before full implementation:
+1. Inspect repository and environment.
+2. Verify current Astro and GitHub Pages deployment guidance.
+3. Propose final structure and minimal dependencies.
+4. Wait for Brayan's approval before initializing the app.
+5. Build a first responsive homepage prototype using Forest Editorial.

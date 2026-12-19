@@ -1,0 +1,61 @@
+# Content Inventory — Brayan Chavarría
+
+Este documento registra contenido potencial y pendientes. Es contexto provisional, no prueba documental ni autorización automática para publicar.
+
+Estados: `Por recopilar`, `Recopilado`, `Por verificar`, `Aprobado para publicar`, `Publicado`, `No publicar`.
+
+## Perfil
+- Fotografía principal — por recopilar; elegir foto profesional y autorizada.
+- Biografía breve y extendida en español — por redactar y aprobar.
+- Versión inglesa — traducir después de aprobar español.
+- Formación UGB en Ingeniería en Sistemas y Redes Informáticas — verificar datos y fechas.
+- Formación en ciberseguridad — verificar nombre oficial, institución y fechas.
+- CV PDF público — crear versión sin datos privados.
+- LinkedIn, GitHub y correo público — confirmar enlaces.
+
+## Investigación 2025
+Contexto inicial pendiente de verificación: estudio relacionado con salud; se mencionaron 390 encuestas; participación en Semillero UGB; se mencionó segundo lugar en categoría Salud en CIE-UGB y participación en EXPOCIENCIA 2025 en Honduras.
+Pendiente: título, autores, roles, metodología, muestra, resultados autorizados, reconocimiento exacto, evidencia, fotografías y documentos publicables.
+
+## Investigación 2026
+Contexto inicial pendiente de verificación: investigación vinculada con Psicología UGB; se mencionaron 277 respuestas y mención honorífica en Expociencia Estudiantil 2026.
+Pendiente: título, autores, roles, metodología, resultados autorizados, reconocimiento exacto, evidencia y recursos publicables.
+
+**Privacidad:** no publicar respuestas individuales, datos identificables ni bases de datos originales.
+
+## SUSI 2026
+Contexto inicial pendiente de verificación: Study of the U.S. Institutes for Student Leaders from the Western Hemisphere, enfoque de participación ciudadana y experiencia vinculada con Amherst/ITD. Se mencionaron actividades o visitas en Denver, Washington, Harvard, UMass, MIT, MSU, OAS y John Jay. Se indicó que Yale no fue visitada.
+Pendiente: confirmar fechas y nombre oficial; distinguir visitas, reuniones y actividades; revisar lista de instituciones; redactar aprendizajes; seleccionar fotos propias/autorizadas.
+No publicar la lista de instituciones hasta que Brayan la revise.
+
+## Liderazgo y voluntariado
+- AIESEC: verificar fechas, nombres oficiales de roles y responsabilidades.
+- Programa Oportunidades / FGK: verificar descripción, fechas y contenido publicable.
+- Aflatoun: se mencionaron 2024 y 2025 y cuatro instituciones públicas; confirmar actividades, alcance y fotos.
+- Save the Children: se mencionaron cuatro meses y ocho estudiantes; confirmar rol, fechas, tareas y permisos.
+- Semillero UGB: confirmar funciones y proyectos asociados.
+
+Evitar publicar nombres o rostros de menores y participantes sin autorización adecuada.
+
+## Tecnología y creatividad
+Categorías: programación, redes, ciberseguridad, diseño gráfico, animación 3D/Blender y comunicación visual.
+Proyecto para evaluar: animación universitaria inspirada en El Juego del Calamar, estilo chibi, con una sección de “Simón dice”.
+Por cada proyecto confirmar nombre, objetivo, contribución individual, herramientas, resultado, capturas, enlaces y permisos.
+
+## Blog
+Temas posibles: tecnología, ciberseguridad, investigación, educación, oportunidades, liderazgo, voluntariado y experiencias internacionales.
+
+## Registro de imágenes
+Para cada imagen registrar: experiencia/proyecto, nombre de archivo, carpeta, autoría, permiso, presencia de personas identificables y estado de aprobación.
+
+## Criterios de publicación
+Publicar solo cuando datos y fechas estén confirmados, el texto aprobado, las imágenes autorizadas y no existan datos privados. Las traducciones deben revisarse.
+
+## Orden sugerido de recopilación
+1. Fotografía principal.
+2. Biografía y formación.
+3. Material de SUSI 2026.
+4. Documentación de investigaciones.
+5. Fotografías de voluntariado.
+6. Proyectos tecnológicos y creativos.
+7. CV y enlaces profesionales.
