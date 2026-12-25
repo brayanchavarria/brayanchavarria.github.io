@@ -8,7 +8,16 @@ Portafolio personal, académico, tecnológico y creativo.
 - Publicación prevista: GitHub Pages
 - URL prevista: https://brayanchavarria.github.io
 
-Este es un paquete inicial de planificación y estructura. El sitio aún no está implementado ni publicado.
+El sitio está en construcción por etapas (ver `docs/technical-proposal.md`). La versión con Astro aún no está publicada.
+
+## Ver el sitio en local
+Requiere Node 22.23.4 o superior.
+
+1. `npm install` (solo la primera vez o si cambian las dependencias).
+2. `npm run dev` y abrir http://localhost:4321. Muestra también los borradores.
+3. `Ctrl + C` para detenerlo.
+
+`npm run build` revisa los tipos y construye el sitio en `dist/`, sin borradores. `npm run preview` muestra ese resultado.
 
 ## Documentos maestros
 - BRAND_GUIDELINES.md: identidad visual.
@@ -22,6 +31,7 @@ Este es un paquete inicial de planificación y estructura. El sitio aún no est�
 - CONTENT_GAPS.md: información pendiente por sección.
 - src/content/README.md: guía de colecciones y plantillas.
 - docs/about-page-plan.md: propuesta visual de la página «Sobre mí» (sin implementar).
+- docs/technical-proposal.md: propuesta técnica aprobada y etapas.
 
 ## Reglas
 - No inventar fechas, cifras, cargos, resultados ni responsabilidades.

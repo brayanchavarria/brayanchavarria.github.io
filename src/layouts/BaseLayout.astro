@@ -1,0 +1,59 @@
+---
+import { Font } from 'astro:assets';
+import { t } from '../i18n/ui';
+import type { Lang } from '../lib/content';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  lang?: Lang;
+  draft?: boolean;
+}
+
+const { title, description, lang = 'es', draft = false } = Astro.props;
+const ui = t(lang);
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? `${title} | ${ui.siteName}` : ui.siteName}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <Font cssVariable="--font-playfair" />
+    <Font cssVariable="--font-source-sans" preload={[{ weight: 400, style: 'normal' }]} />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">{ui.skip}</a>
+    <header class="container"><a href="/">{ui.siteName}</a></header>
+    {draft && <p class="draft"><strong>{ui.draft}.</strong> {ui.draftNote}.</p>}
+    <main id="content" class="container"><slot /></main>
+  </body>
+</html>
+
+<style>
+  header {
+    padding-block: 1.5rem;
+  }
+
+  header a {
+    font: 600 1.25rem var(--font-title);
+    text-decoration: none;
+  }
+
+  main {
+    padding-block: 2rem 5rem;
+  }
+
+  .draft {
+    margin: 0;
+    padding: 0.5rem var(--gutter);
+    background: var(--sand);
+    text-align: center;
+  }
+</style>

@@ -1,0 +1,33 @@
+---
+// Ruta dinámica para que "Sobre mí" no se genere mientras sea borrador.
+import { render } from 'astro:content';
+import Picture from '../components/content/Picture.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getEntries } from '../lib/content';
+
+export async function getStaticPaths() {
+  const entries = await getEntries('profile', 'es');
+  return entries
+    .filter((entry) => entry.data.translationKey === 'sobre-mi')
+    .map((entry) => ({ params: { about: 'about' }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { title, seoDescription, draft, portrait, portraitAlt } = entry.data;
+const { Content } = await render(entry);
+---
+
+<BaseLayout title={title} description={seoDescription} draft={draft}>
+  <article class="reading">
+    <div class="portrait"><Picture src={portrait} alt={portraitAlt} eager /></div>
+    <div class="prose"><Content /></div>
+  </article>
+</BaseLayout>
+
+<style>
+  .portrait {
+    width: min(100%, 18rem);
+    margin-bottom: 2rem;
+    border-bottom: 4px solid var(--sand);
+  }
+</style>

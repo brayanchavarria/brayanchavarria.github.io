@@ -1,6 +1,6 @@
 # Colecciones de contenido
 
-Este directorio guardará el contenido redactado y aprobado por Brayan. Todavía **no** existe configuración de Astro (`src/content.config.ts`); se creará cuando se apruebe la instalación.
+Este directorio guarda el contenido redactado y aprobado por Brayan. Las colecciones y la validación de sus campos están en `src/content.config.ts`.
 
 ## Estructura
 
@@ -41,9 +41,9 @@ src/content/
 
 ## Reglas de publicación
 
-- `draft: true` → nunca se publica.
+- `draft: true` → se ve en local con la etiqueta «Borrador» y nunca se publica.
 - Una página solo muestra enlace al otro idioma si existe la traducción equivalente y revisada.
-- Plantillas (`_*.md`) se excluirán del sitio mediante el patrón del cargador de Astro (p. ej. `**/[^_]*.md`), a configurar en la etapa de implementación.
+- Plantillas (`_*.md`) se excluyen del sitio con el patrón `**/[^_]*.md` de `src/content.config.ts`.
 
 ## Campos comunes
 

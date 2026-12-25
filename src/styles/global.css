@@ -1,0 +1,107 @@
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--charcoal);
+  font: 1.125rem/1.7 var(--font-body);
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--forest);
+  font-family: var(--font-title);
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+}
+
+h2 {
+  margin: 3rem 0 1rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+a {
+  color: var(--forest);
+  text-decoration-color: var(--sand);
+  text-decoration-thickness: 0.15em;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-color: currentcolor;
+}
+
+:focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: min(100% - 2 * var(--gutter), var(--page));
+  margin-inline: auto;
+}
+
+.reading {
+  max-width: var(--reading);
+  margin-inline: auto;
+}
+
+/* Contenido que viene de los .md */
+.prose img {
+  width: auto;
+  max-height: 80vh;
+  margin: 2rem auto;
+}
+
+.prose table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.prose th,
+.prose td {
+  padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid var(--sage);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose blockquote {
+  margin: 2rem 0;
+  padding-left: 1.25rem;
+  border-left: 3px solid var(--sand);
+}
+
+.skip-link {
+  position: absolute;
+  left: -100vw;
+  padding: 0.75rem 1rem;
+  background: var(--forest);
+  color: var(--ivory);
+}
+
+.skip-link:focus {
+  left: 0;
+  z-index: 1;
+}

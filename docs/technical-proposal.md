@@ -1,7 +1,7 @@
 # Propuesta técnica - Astro y GitHub Pages
 
-Estado: **propuesta, sin implementar**. Fecha: 2026-12-25.
-No se ha instalado nada ni se ha escrito código. Cada etapa empieza solo con la aprobación de Brayan.
+Estado: **aprobada por Brayan el 2026-12-25**. Etapa 1 (base) implementada en local; las demás, pendientes.
+Cada etapa empieza solo con la aprobación de Brayan.
 
 ## 1. Versiones y dependencias
 
@@ -47,7 +47,7 @@ brayanchavarria.github.io/
 +   │   ├── BaseLayout.astro
 +   │   └── EntryLayout.astro
 │   ├── pages/
-+   │   ├── index.astro  about.astro  education.astro
++   │   ├── index.astro  [about].astro  education.astro
 +   │   ├── highlights.astro  contact.astro  404.astro
 +   │   ├── research/       index.astro y [slug].astro
 +   │   ├── experiences/    index.astro y [slug].astro

@@ -1,0 +1,87 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Picture from '../components/content/Picture.astro';
+import { t } from '../i18n/ui';
+import { formatPeriod } from '../lib/content';
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  entry: CollectionEntry<'experiences'> | CollectionEntry<'research'>;
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+const ui = t(data.lang);
+
+const own: [string, string | undefined][] =
+  entry.collection === 'research'
+    ? [
+        [ui.institution, entry.data.institution],
+        [ui.authors, entry.data.authors.join(', ')],
+        ...entry.data.faculty.map(({ role, name }): [string, string] => [role, name]),
+        ...entry.data.recognition.map(({ name, event }): [string, string] => [ui.recognition, `${name}. ${event}`]),
+      ]
+    : [
+        [ui.organization, entry.data.organization],
+        [ui.location, entry.data.location],
+        [ui.role, entry.data.role],
+      ];
+const facts = [...own, [ui.period, data.period && formatPeriod(data.period, data.lang)] as const].filter(
+  ([, value]) => value,
+);
+---
+
+<BaseLayout title={data.title} description={data.description} lang={data.lang} draft={data.draft}>
+  <article class="reading">
+    <h1>{data.title}</h1>
+    <dl>
+      {facts.map(([label, value]) => (
+        <div>
+          <dt>{label}</dt>
+          <dd>{value}</dd>
+        </div>
+      ))}
+    </dl>
+    {data.cover && <Picture src={data.cover} alt={data.coverAlt ?? ''} eager />}
+    <div class="prose"><slot /></div>
+    {data.gallery.length > 0 && (
+      <section>
+        <h2>{ui.gallery}</h2>
+        <div class="gallery">{data.gallery.map((photo) => <Picture {...photo} />)}</div>
+      </section>
+    )}
+  </article>
+</BaseLayout>
+
+<style>
+  dl {
+    margin: 0 0 2rem;
+    padding-block: 1rem;
+    border-block: 1px solid var(--sage);
+  }
+
+  dl div {
+    display: grid;
+    gap: 0 1rem;
+    padding-block: 0.25rem;
+  }
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  .gallery {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  @media (min-width: 40rem) {
+    dl div {
+      grid-template-columns: 9rem 1fr;
+    }
+  }
+</style>

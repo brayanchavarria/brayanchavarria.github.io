@@ -1,0 +1,31 @@
+import { getCollection, type CollectionEntry, type CollectionKey } from 'astro:content';
+
+export type Lang = 'es' | 'en';
+
+/** En local se ven los borradores; en el sitio construido, nunca. */
+const isVisible = (entry: { data: { draft: boolean } }) => import.meta.env.DEV || !entry.data.draft;
+
+export async function getEntries<C extends CollectionKey>(collection: C, lang: Lang): Promise<CollectionEntry<C>[]> {
+  const entries = await getCollection(collection);
+  return entries.filter((entry) => entry.data.lang === lang && isVisible(entry));
+}
+
+/** "es/susi-2026" -> "susi-2026" */
+export const slugOf = (entry: { id: string }) => entry.id.split('/').pop()!;
+
+/** Fecha legible a partir de AAAA, AAAA-MM o AAAA-MM-DD. */
+export function formatDate(value: string, lang: Lang): string {
+  const [year, month, day] = value.split('-').map(Number);
+  if (!month) return String(year);
+  return new Intl.DateTimeFormat(lang, {
+    year: 'numeric',
+    month: 'long',
+    day: day ? 'numeric' : undefined,
+    timeZone: 'UTC',
+  }).format(Date.UTC(year!, month - 1, day ?? 1));
+}
+
+export function formatPeriod(period: { start: string; end?: string }, lang: Lang): string {
+  const start = formatDate(period.start, lang);
+  return period.end ? `${start} - ${formatDate(period.end, lang)}` : start;
+}

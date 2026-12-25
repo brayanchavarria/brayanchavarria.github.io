@@ -1,0 +1,15 @@
+/* Forest Editorial */
+:root {
+  --forest: #173b35;
+  --sage: #6f8f83; /* solo líneas y texto grande: 3.16:1 sobre Ivory */
+  --sand: #d6c7a1; /* sobre Ivory, solo decoración */
+  --ivory: #f4f2ea;
+  --charcoal: #252b2a;
+
+  --font-title: var(--font-playfair), Georgia, serif;
+  --font-body: var(--font-source-sans), Arial, sans-serif;
+
+  --page: 70rem;
+  --reading: 42rem;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+}
