@@ -12,7 +12,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Sin Tailwind CSS: CSS propio con variables (decisión del 2026-12-24).
 - [x] Sin MDX: Markdown puro (decisión del 2026-12-24).
 - [x] Sección «Experiencias internacionales» renombrada a **«Trayectoria destacada»** (2026-12-24): agrupará SUSI 2026, la Primera Feria de Investigación Interuniversitaria Estudiantil en la UPNFM (Honduras) y futuras participaciones. Ver `ARCHITECTURE.md` y `CONTENT_INVENTORY.md`.
-- [ ] Definir la ubicación de «Trayectoria destacada» en la navegación (subsección de Experiencias o bloque en Inicio).
+- [x] Ubicación de «Trayectoria destacada» (2026-12-24): tercera sección de la navegación principal, después de *Sobre mí*; en la barra superior puede mostrarse como «Trayectoria». Ver `ARCHITECTURE.md`.
 - [ ] Confirmar descriptor de marca definitivo (actual provisional: *Technology · Research · Creativity · Leadership*).
 - [ ] Aprobar slugs provisionales (ver `NAMING_CONVENTIONS.md` §2).
 
@@ -30,7 +30,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Descripción SEO (`seoDescription`) — recibida el 2026-12-24, en el frontmatter de `sobre-mi.md`.
 - [x] Mención del Lic. Héctor Argueta — aprobada por Brayan el 2026-12-24.
 - [x] ESIT — se muestra la sigla: «Escuela Superior de Innovación y Tecnología (ESIT)» (2026-12-24).
-- [ ] Aprobar la nueva redacción del párrafo de investigación (voluntariado y servicio comunitario; interés en tecnología y sistemas), incorporada el 2026-12-24.
+- [x] Párrafo de investigación — redacción aprobada con la expresión «proyectos de investigación» (2026-12-24).
 - [ ] Decidir si se muestran fechas en la página (año de ingreso a la UGB, año de bachillerato); el texto actual no las incluye y no es obligatorio.
 - [ ] Aprobar la propuesta visual (`docs/about-page-plan.md`), en especial el orden de bloques y las citas destacadas.
 - [ ] Formación UGB: nombre oficial de la carrera, año de inicio, estado actual (en curso / ciclo / egresado).
@@ -42,10 +42,11 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 
 ## 3. Experiencias
 
-### Trayectoria destacada — Feria de Investigación UPNFM (Honduras)
-- [ ] Fecha y nombre oficial del evento.
+### Trayectoria destacada — UPNFM / EXPOCIENCIA 2025 (Honduras)
+- [x] Relación con EXPOCIENCIA 2025: **mismo evento** que la participación en la UPNFM (confirmado por Brayan, 2026-12-24).
+- [ ] Nombre oficial exacto del evento, confirmado con evidencia documental (constancia, invitación o publicación oficial).
+- [ ] Fecha del evento.
 - [ ] Tipo de participación y proyecto presentado.
-- [ ] Relación con EXPOCIENCIA 2025 (¿mismo evento o distinto?).
 - [ ] Fotografías y documentos publicables.
 
 ### SUSI 2026 (parte de «Trayectoria destacada»)
@@ -96,7 +97,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [ ] Tamaño de muestra publicable (se mencionaron 390 encuestas — confirmar).
 - [ ] Resultados autorizados para publicación.
 - [ ] Reconocimiento exacto (se mencionó segundo lugar, categoría Salud, CIE-UGB — confirmar nombre del evento, categoría y año).
-- [ ] Participación en EXPOCIENCIA 2025, Honduras (confirmar nombre oficial y tipo de participación). Confirmar si es la misma «Primera Feria de Investigación Interuniversitaria Estudiantil» de la UPNFM registrada en «Trayectoria destacada».
+- [ ] Participación en EXPOCIENCIA 2025, Honduras — mismo evento que la participación en la UPNFM (confirmado, 2026-12-24). Pendiente: nombre oficial exacto con evidencia documental y tipo de participación (ver «Trayectoria destacada»).
 - [ ] Evidencia de respaldo (constancia, diploma, publicación).
 - [ ] Documentos publicables (póster, resumen) y fotografías (IMG-070 a IMG-073).
 

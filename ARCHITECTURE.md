@@ -22,15 +22,18 @@ Las traducciones deben ser equivalentes y revisadas. Si una traducción no exist
 ## Mapa del sitio
 1. Inicio
 2. Sobre mí
-3. Proyectos
-4. Investigación
-5. Experiencias
-6. Blog
-7. Contacto
+3. Trayectoria destacada
+4. Proyectos
+5. Investigación
+6. Experiencias
+7. Blog
+8. Contacto
 
-**Trayectoria destacada** (decisión del 2026-12-24): nombre de la sección prevista para lo que antes se pensaba como «experiencias internacionales». Agrupará SUSI 2026, la Primera Feria de Investigación Interuniversitaria Estudiantil en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras) y futuras participaciones. Su ubicación exacta en la navegación (subsección de Experiencias o bloque en Inicio) se definirá en la etapa de diseño.
+**Trayectoria destacada** (decisión del 2026-12-24): sección propia de la navegación principal, nombre de lo que antes se pensaba como «experiencias internacionales». Agrupará SUSI 2026, la participación en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras) — que corresponde a EXPOCIENCIA 2025 — y futuras participaciones.
+- En la barra superior puede mostrarse abreviada como **«Trayectoria»** para cuidar el espacio; el título de la sección y de la página sigue siendo **«Trayectoria destacada»**.
+- Las entradas pueden vivir en sus colecciones de origen (`experiences`, `research`) y enlazarse desde esta sección, sin duplicar contenido.
 
-Rutas orientativas: `/about/`, `/projects/`, `/projects/[slug]/`, `/research/`, `/experiences/`, `/blog/`, `/contact/` y equivalentes bajo `/en/`.
+Rutas orientativas: `/about/`, `/highlights/`, `/projects/`, `/projects/[slug]/`, `/research/`, `/experiences/`, `/blog/`, `/contact/` y equivalentes bajo `/en/`.
 
 ## Contenido
 Colecciones: `projects`, `research`, `experiences`, `blog`.

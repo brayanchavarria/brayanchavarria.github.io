@@ -14,7 +14,7 @@ Estados: `Por recopilar`, `Recopilado`, `Por verificar`, `Aprobado para publicar
 - LinkedIn, GitHub y correo público — confirmar enlaces.
 
 ## Investigación 2025
-Contexto inicial pendiente de verificación: estudio relacionado con salud; se mencionaron 390 encuestas; participación en Semillero UGB; se mencionó segundo lugar en categoría Salud en CIE-UGB y participación en EXPOCIENCIA 2025 en Honduras.
+Contexto inicial pendiente de verificación: estudio relacionado con salud; se mencionaron 390 encuestas; participación en Semillero UGB; se mencionó segundo lugar en categoría Salud en CIE-UGB y participación en EXPOCIENCIA 2025 en Honduras (mismo evento que la participación en la UPNFM; ver «Trayectoria destacada»).
 Pendiente: título, autores, roles, metodología, muestra, resultados autorizados, reconocimiento exacto, evidencia, fotografías y documentos publicables.
 
 ## Investigación 2026
@@ -24,12 +24,12 @@ Pendiente: título, autores, roles, metodología, resultados autorizados, recono
 **Privacidad:** no publicar respuestas individuales, datos identificables ni bases de datos originales.
 
 ## Trayectoria destacada
-Nombre aprobado el 2026-12-24 para la sección antes concebida como «experiencias internacionales». Agrupará:
+Nombre aprobado el 2026-12-24 para la sección antes concebida como «experiencias internacionales». Es la tercera sección de la navegación principal (después de *Sobre mí*); en la barra superior puede mostrarse como «Trayectoria», manteniendo «Trayectoria destacada» como título de sección. Agrupará:
 - SUSI 2026 (ver abajo).
-- Primera Feria de Investigación Interuniversitaria Estudiantil en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras).
+- Participación en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras), presentada como «Primera Feria de Investigación Interuniversitaria Estudiantil».
 - Futuras participaciones.
 
-Pendiente: confirmar si la feria de la UPNFM corresponde a la «EXPOCIENCIA 2025 en Honduras» mencionada en Investigación 2025 o si es una participación distinta; fecha, tipo de participación y material publicable.
+**Confirmado por Brayan (2026-12-24):** la participación en la UPNFM y la «EXPOCIENCIA 2025 en Honduras» mencionada en Investigación 2025 son **el mismo evento**. Pendiente únicamente: confirmar el nombre oficial exacto del evento con evidencia documental (constancia, invitación o publicación oficial). Siguen por recopilar la fecha, el tipo de participación y el material publicable.
 
 ## SUSI 2026
 Contexto inicial pendiente de verificación: Study of the U.S. Institutes for Student Leaders from the Western Hemisphere, enfoque de participación ciudadana y experiencia vinculada con Amherst/ITD. Se mencionaron actividades o visitas en Denver, Washington, Harvard, UMass, MIT, MSU, OAS y John Jay. Se indicó que Yale no fue visitada.
