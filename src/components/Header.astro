@@ -1,0 +1,178 @@
+---
+import { t } from '../i18n/ui';
+import type { Lang } from '../lib/content';
+import { getNav } from '../lib/nav';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const ui = t(lang);
+const items = await getNav(lang);
+const isCurrent = (href: string) => (href === '/' ? Astro.url.pathname === '/' : Astro.url.pathname.startsWith(href));
+---
+
+<header class="container">
+  <a class="brand" href="/"><span class="initial" aria-hidden="true">B</span>{ui.siteName}</a>
+  {items.length > 1 && (
+    <Fragment>
+      <button type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="bars" aria-hidden="true"></span>{ui.menu}
+      </button>
+      <nav id="main-nav" aria-label={ui.mainNav}>
+        <ul>
+          {items.map(({ label, href }) => (
+            <li class:list={{ contact: label === ui.nav.contact }}>
+              {href ? (
+                <a href={href} aria-current={isCurrent(href) ? 'page' : undefined}>{label}</a>
+              ) : (
+                <span title={ui.soon}>{label}</span>
+              )}
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </Fragment>
+  )}
+</header>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('button[aria-controls="main-nav"]');
+  const toggle = (open: boolean) => button?.setAttribute('aria-expanded', String(open));
+
+  button?.addEventListener('click', () => toggle(button.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || button?.getAttribute('aria-expanded') !== 'true') return;
+    toggle(false);
+    button.focus();
+  });
+</script>
+
+<style>
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 1.5rem;
+    padding-block: 1.25rem;
+    font-size: 1rem;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font: 600 1.25rem var(--font-title);
+    text-decoration: none;
+  }
+
+  .initial {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--sand);
+  }
+
+  button {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 2.75rem;
+    padding: 0 1rem;
+    border: 1px solid var(--forest);
+    border-radius: 2rem;
+    background: none;
+    color: var(--forest);
+    font: 600 1rem var(--font-body);
+    cursor: pointer;
+  }
+
+  .bars {
+    width: 1.1rem;
+    height: 0.7rem;
+    border-block: 2px solid;
+  }
+
+  nav {
+    flex-basis: 100%;
+  }
+
+  button[aria-expanded='false'] + nav {
+    display: none;
+  }
+
+  ul {
+    margin: 1rem 0 0;
+    padding: 0;
+    border-top: 1px solid var(--sage);
+    list-style: none;
+  }
+
+  li > * {
+    display: block;
+    padding: 0.7rem 0;
+    white-space: nowrap;
+    color: var(--charcoal);
+    text-decoration: none;
+  }
+
+  li span {
+    opacity: 0.7;
+    cursor: default;
+  }
+
+  li a:hover,
+  li [aria-current] {
+    color: var(--forest);
+    text-decoration: underline 0.15em var(--sand);
+    text-underline-offset: 0.4em;
+  }
+
+  li [aria-current] {
+    font-weight: 600;
+  }
+
+  .contact > * {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.25rem;
+    border-radius: 2rem;
+    background: var(--forest);
+    color: var(--ivory);
+    text-align: center;
+    opacity: 1;
+  }
+
+  @media (min-width: 70rem) {
+    header {
+      flex-wrap: nowrap;
+      padding-block: 1.75rem;
+    }
+
+    button {
+      display: none;
+    }
+
+    nav,
+    button[aria-expanded='false'] + nav {
+      display: block;
+      flex: 1;
+    }
+
+    ul {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: clamp(1rem, 1.8vw, 1.6rem);
+      margin: 0;
+      border: 0;
+    }
+
+    .contact > * {
+      margin: 0 0 0 0.5rem;
+    }
+  }
+</style>

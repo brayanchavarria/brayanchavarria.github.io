@@ -1,0 +1,19 @@
+---
+// Listado provisional: su diseño corresponde a la etapa 3.
+interface Props {
+  title: string;
+  entries: { href: string; title: string; description: string }[];
+}
+
+const { title, entries } = Astro.props;
+---
+
+<div class="reading">
+  <h1>{title}</h1>
+  {entries.map((entry) => (
+    <article>
+      <h2><a href={entry.href}>{entry.title}</a></h2>
+      <p>{entry.description}</p>
+    </article>
+  ))}
+</div>

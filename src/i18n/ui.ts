@@ -3,10 +3,11 @@ import type { Lang } from '../lib/content';
 const es = {
   siteName: 'Brayan Chavarría',
   skip: 'Ir al contenido',
+  menu: 'Menú',
+  mainNav: 'Navegación principal',
+  soon: 'Sección en preparación',
   draft: 'Borrador',
   draftNote: 'Solo se ve en local, no se publica',
-  experiences: 'Experiencias',
-  research: 'Investigación',
   authors: 'Autores',
   organization: 'Organización',
   institution: 'Institución',
@@ -15,6 +16,74 @@ const es = {
   period: 'Periodo',
   recognition: 'Reconocimiento',
   gallery: 'Galería',
+  nav: {
+    home: 'Inicio',
+    about: 'Sobre mí',
+    education: 'Formación',
+    highlights: 'Trayectoria',
+    research: 'Investigación',
+    projects: 'Proyectos',
+    blog: 'Blog',
+    contact: 'Contacto',
+  },
+  highlightsTitle: 'Trayectoria destacada',
+  home: {
+    greeting: 'Hola, soy Brayan',
+    degree: 'Ingeniería en Sistemas y Redes Informáticas',
+    field: 'Ciberseguridad',
+    primary: 'Ver portafolio',
+    secondary: 'Saber más',
+    tags: {
+      place: 'Sesori, El Salvador',
+      schools: 'UGB | ESIT',
+      community: 'Tecnología & Comunidad',
+      service: 'Trayectoria & Servicio',
+    },
+    // Banda y tarjetas: propuesta del 2026-12-25, pendiente de aprobación de Brayan.
+    pause: 'Pausar movimiento',
+    play: 'Reanudar movimiento',
+    band: [
+      'Estudio sistemas y redes',
+      'Me formo en ciberseguridad',
+      'Investigo sobre salud mental',
+      'Creo diseño gráfico',
+      'Hago voluntariado',
+      'Viví SUSI 2026',
+      'Soy de Sesori',
+    ],
+    cardsKicker: 'Trayectoria destacada & Proyectos',
+    cardsTitle: 'Iniciativas que marcan el camino',
+    cards: [
+      {
+        icon: 'code',
+        kicker: 'Tecnología & Redes',
+        title: 'Desarrollo & Ciberseguridad',
+        text: 'Estudio Ingeniería en Sistemas y Redes Informáticas en la UGB y me formo en ciberseguridad en ESIT. Me interesa explorar la programación, el desarrollo web y el hardware.',
+      },
+      {
+        icon: 'books',
+        kicker: 'Investigación & Impacto',
+        title: 'Investigación Académica',
+        text: 'Con mi equipo estudié la salud mental en Sesori, el lugar de donde vengo. Obtuvimos el segundo lugar en el CIE-UGB y presentamos el estudio en Honduras.',
+        section: 'research',
+        link: 'Ver investigación',
+      },
+      {
+        icon: 'people',
+        kicker: 'Liderazgo & Servicio',
+        title: 'Liderazgo Comunitario',
+        text: 'Representé a El Salvador en SUSI 2026, participo en AIESEC y hago voluntariado. Cada experiencia me deja algo: para mí, todo suma.',
+        section: 'highlights',
+        link: 'Ver trayectoria',
+      },
+    ],
+    aboutTitle: '¿Quién es Brayan Chavarría?',
+    // A partir del primer párrafo aprobado de «Sobre mí».
+    aboutText: (age: number) =>
+      `Tengo ${age} años y soy originario de Sesori, El Salvador, un lugar al que le tengo mucho cariño y que forma parte importante de quien soy.`,
+    trajectory: 'Trayectoria',
+    cv: 'Descargar CV',
+  },
 };
 
 // Los textos en inglés se añadirán cuando estén revisados.

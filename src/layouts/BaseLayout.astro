@@ -1,5 +1,6 @@
 ---
 import { Font } from 'astro:assets';
+import Header from '../components/Header.astro';
 import { t } from '../i18n/ui';
 import type { Lang } from '../lib/content';
 import '../styles/global.css';
@@ -9,9 +10,11 @@ interface Props {
   description?: string;
   lang?: Lang;
   draft?: boolean;
+  /** La portada usa todo el ancho; las demás páginas, el contenedor. */
+  fullWidth?: boolean;
 }
 
-const { title, description, lang = 'es', draft = false } = Astro.props;
+const { title, description, lang = 'es', draft = false, fullWidth = false } = Astro.props;
 const ui = t(lang);
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -30,23 +33,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   </head>
   <body>
     <a class="skip-link" href="#content">{ui.skip}</a>
-    <header class="container"><a href="/">{ui.siteName}</a></header>
+    <Header lang={lang} />
     {draft && <p class="draft"><strong>{ui.draft}.</strong> {ui.draftNote}.</p>}
-    <main id="content" class="container"><slot /></main>
+    <main id="content" class:list={{ container: !fullWidth, inner: !fullWidth }}><slot /></main>
   </body>
 </html>
 
 <style>
-  header {
-    padding-block: 1.5rem;
-  }
-
-  header a {
-    font: 600 1.25rem var(--font-title);
-    text-decoration: none;
-  }
-
-  main {
+  .inner {
     padding-block: 2rem 5rem;
   }
 

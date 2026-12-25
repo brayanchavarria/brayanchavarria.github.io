@@ -1,6 +1,6 @@
 # Propuesta técnica - Astro y GitHub Pages
 
-Estado: **aprobada por Brayan el 2026-12-25**. Etapa 1 (base) implementada en local; las demás, pendientes.
+Estado: **aprobada por Brayan el 2026-12-25**. Etapa 1 (base) implementada en local. Etapa 2 (portada) construida, con textos por aprobar. Las demás, pendientes.
 Cada etapa empieza solo con la aprobación de Brayan.
 
 ## 1. Versiones y dependencias
@@ -47,12 +47,12 @@ brayanchavarria.github.io/
 +   │   ├── BaseLayout.astro
 +   │   └── EntryLayout.astro
 │   ├── pages/
-+   │   ├── index.astro  [about].astro  education.astro
-+   │   ├── highlights.astro  contact.astro  404.astro
-+   │   ├── research/       index.astro y [slug].astro
-+   │   ├── experiences/    index.astro y [slug].astro
-+   │   ├── projects/       index.astro y [slug].astro
-+   │   ├── blog/           index.astro y [slug].astro
++   │   ├── index.astro  formacion.astro  contacto.astro  404.astro
++   │   ├── sobre-mi/  trayectoria/    una página cada una
++   │   ├── investigacion/  listado y [slug].astro
++   │   ├── experiencias/   [slug].astro
++   │   ├── proyectos/      listado y [slug].astro
++   │   ├── blog/           listado y [slug].astro
 │   │   └── en/             mismas rutas, cuando haya traducciones
 │   ├── styles/
 +   │   ├── tokens.css      paleta, tipografía y espacios
@@ -67,15 +67,15 @@ brayanchavarria.github.io/
 | Menú | Ruta | Al inicio |
 |---|---|---|
 | Inicio | `/` | Portada |
-| Sobre mí | `/about/` | Lista con el texto actual |
-| Formación | `/education/` | Falta aprobar su contenido |
-| Trayectoria | `/highlights/` | SUSI 2026 y UPNFM 2025 |
-| Investigación | `/research/` | Estudio de Sesori |
-| Proyectos | `/projects/` | Sin entradas |
+| Sobre mí | `/sobre-mi/` | Lista con el texto actual |
+| Formación | `/formacion/` | Falta aprobar su contenido |
+| Trayectoria | `/trayectoria/` | SUSI 2026 y UPNFM 2025 |
+| Investigación | `/investigacion/` | Estudio de Sesori |
+| Proyectos | `/proyectos/` | Sin entradas |
 | Blog | `/blog/` | Sin entradas |
-| Contacto | `/contact/` | Falta decidir qué datos se muestran |
+| Contacto | `/contacto/` | Falta decidir qué datos se muestran |
 
-El menú solo mostrará una sección cuando tenga contenido publicado. Así nadie llega a una página vacía. En celular se convierte en un menú desplegable.
+Las rutas en español se definieron el 2026-12-25, a partir de `/sobre-mi/`. En local, el menú muestra las ocho secciones y deja en gris las que aún no tienen contenido. En el sitio publicado solo salen las que lo tengan. En celular se convierte en un menú desplegable.
 
 ## 3. Integración de los archivos `.md`
 
@@ -168,10 +168,16 @@ Comprobado el 2026-12-25: GitHub Pages está activo y convierte los `.md` del re
 |---|---|---|
 | 1. Base | Instalación, configuración y colecciones | Que las cuatro entradas pasen la validación |
 | 2. Portada | Hero, banda, tarjetas y bloque verde | Diseño en celular y escritorio |
-| 3. Páginas | Sobre mí, Trayectoria, Investigación y entradas | Lectura, fotos y enlaces |
+| 3. Páginas | Sobre mí, Trayectoria, Investigación y entradas, con diseño editorial | Lectura, galerías y enlaces |
 | 4. Resto | Formación, Contacto, 404 y buscadores | Textos aprobados |
 | 5. Publicación | Flujo de GitHub y elección de entradas públicas | Revisión final |
 | 6. Inglés | Rutas `/en/` | Traducciones revisadas |
+
+### Requisitos de la etapa 3 (Brayan, 2026-12-25)
+
+- Diseño editorial cuidado en las páginas internas, sobre todo en SUSI 2026.
+- Galerías en cuadrícula, con proporciones uniformes y tamaños controlados. Ninguna foto gigante ni apilada sin formato.
+- Todo debe funcionar bien en computadora y en celular.
 
 Cada etapa termina con construcción, revisión de tipos y commit local. El push siempre espera permiso.
 

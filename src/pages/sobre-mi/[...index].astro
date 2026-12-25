@@ -1,15 +1,15 @@
 ---
-// Ruta dinámica para que "Sobre mí" no se genere mientras sea borrador.
+// Ruta dinámica para que la página no se genere mientras sea borrador.
 import { render } from 'astro:content';
-import Picture from '../components/content/Picture.astro';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { getEntries } from '../lib/content';
+import Picture from '../../components/content/Picture.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getEntries } from '../../lib/content';
 
 export async function getStaticPaths() {
   const entries = await getEntries('profile', 'es');
   return entries
     .filter((entry) => entry.data.translationKey === 'sobre-mi')
-    .map((entry) => ({ params: { about: 'about' }, props: { entry } }));
+    .map((entry) => ({ params: { index: undefined }, props: { entry } }));
 }
 
 const { entry } = Astro.props;

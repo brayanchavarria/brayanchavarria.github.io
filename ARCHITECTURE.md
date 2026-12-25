@@ -35,7 +35,7 @@ Las traducciones deben ser equivalentes y revisadas. Si una traducción no exist
 - En la barra superior puede mostrarse abreviada como **«Trayectoria»** para cuidar el espacio; el título de la sección y de la página sigue siendo **«Trayectoria destacada»**.
 - Las entradas pueden vivir en sus colecciones de origen (`experiences`, `research`) y enlazarse desde esta sección, sin duplicar contenido.
 
-Rutas orientativas: `/about/`, `/highlights/`, `/projects/`, `/projects/[slug]/`, `/research/`, `/experiences/`, `/blog/`, `/contact/` y equivalentes bajo `/en/`.
+Rutas en español (2026-12-25): `/sobre-mi/`, `/formacion/`, `/trayectoria/`, `/investigacion/`, `/proyectos/`, `/blog/`, `/contacto/` y las entradas en `/experiencias/[slug]/` e `/investigacion/[slug]/`. Las rutas en inglés, bajo `/en/`, se definirán con las traducciones.
 
 ## Contenido
 Colecciones: `projects`, `research`, `experiences`, `blog`.

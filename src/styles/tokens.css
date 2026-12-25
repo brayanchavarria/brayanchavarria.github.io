@@ -5,6 +5,7 @@
   --sand: #d6c7a1; /* sobre Ivory, solo decoración */
   --ivory: #f4f2ea;
   --charcoal: #252b2a;
+  --mist: color-mix(in srgb, var(--sage) 14%, var(--ivory)); /* tinte de la paleta */
 
   --font-title: var(--font-playfair), Georgia, serif;
   --font-body: var(--font-source-sans), Arial, sans-serif;

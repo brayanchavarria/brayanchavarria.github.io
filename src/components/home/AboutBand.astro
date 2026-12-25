@@ -1,0 +1,184 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { t } from '../../i18n/ui';
+import Icon from '../Icon.astro';
+import Picture from '../content/Picture.astro';
+
+interface Props {
+  profile: CollectionEntry<'profile'>['data'];
+}
+
+const { profile } = Astro.props;
+const ui = t(profile.lang);
+const { home } = ui;
+const facts = [
+  ['UGB', profile.homeFacts.ugbTerm],
+  ['ESIT', home.field],
+  [home.trajectory, profile.homeFacts.trajectory],
+];
+---
+
+<section>
+  <div class="container layout">
+    <div class="photo">
+      <Picture src={profile.homePhoto} alt={profile.homePhotoAlt} />
+      <ul>
+        <li class="pill ugb"><Icon name="cap" />UGB</li>
+        <li class="pill esit"><Icon name="cap" />ESIT</li>
+        <li class="pill susi"><Icon name="globe" />SUSI 2026</li>
+        <li class="pill aiesec"><Icon name="people" />AIESEC</li>
+      </ul>
+    </div>
+    <div>
+      <h2>{home.aboutTitle}</h2>
+      <p class="quote">{profile.closingQuote}</p>
+      <p>{home.aboutText(profile.homeFacts.age)}</p>
+      <dl>
+        {facts.map(([name, value]) => (
+          <div>
+            <dt>{name}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+      <p class="actions">
+        {profile.cv && (
+          <a class="button" href={profile.cv} download>{home.cv}<Icon name="download" size="0.9rem" /></a>
+        )}
+        <span class="signature">{ui.siteName}</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  section {
+    padding-block: clamp(3.5rem, 8vw, 6rem);
+    background: var(--forest);
+    color: var(--ivory);
+  }
+
+  .layout {
+    display: grid;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .photo {
+    position: relative;
+    width: min(100%, 23rem);
+    margin-inline: auto;
+    padding: 0.6rem;
+    border: 2px solid var(--sage);
+    border-radius: 50%;
+  }
+
+  .photo :global(img) {
+    width: 100%;
+    border-radius: 50%;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    position: absolute;
+  }
+
+  .ugb {
+    top: 12%;
+    left: 0;
+  }
+
+  .esit {
+    top: 24%;
+    left: -3%;
+  }
+
+  .susi {
+    right: -3%;
+    bottom: 18%;
+    border-color: var(--sand);
+    background: var(--sand);
+  }
+
+  .aiesec {
+    right: 6%;
+    bottom: 6%;
+  }
+
+  h2 {
+    margin: 0 0 1rem;
+    color: var(--ivory);
+    font-size: clamp(1.9rem, 4.5vw, 2.75rem);
+  }
+
+  p {
+    margin: 0 0 1rem;
+    font-size: 1.0625rem;
+  }
+
+  .quote {
+    font-size: 1.3rem;
+    line-height: 1.5;
+  }
+
+  dl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 0;
+    margin: 1.75rem 0;
+  }
+
+  dl div {
+    padding-right: clamp(0.8rem, 3vw, 1.75rem);
+  }
+
+  dl div + div {
+    padding-left: clamp(0.8rem, 3vw, 1.75rem);
+    border-left: 1px solid var(--sage);
+  }
+
+  dt {
+    color: var(--sand);
+    font-size: clamp(1.1rem, 4vw, 1.4rem);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  dd {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+    margin: 0;
+  }
+
+  .button {
+    color: var(--ivory);
+  }
+
+  .signature {
+    color: var(--sand);
+    font: italic 500 1.5rem var(--font-title);
+  }
+
+  section :global(:focus-visible) {
+    outline-color: var(--sand);
+  }
+
+  @media (min-width: 52rem) {
+    .layout {
+      grid-template-columns: 1fr 1.15fr;
+      gap: 4rem;
+    }
+  }
+</style>

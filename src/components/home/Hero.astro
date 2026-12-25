@@ -1,0 +1,166 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { t } from '../../i18n/ui';
+import Icon from '../Icon.astro';
+import Picture from '../content/Picture.astro';
+
+interface Props {
+  profile: CollectionEntry<'profile'>['data'];
+}
+
+const { profile } = Astro.props;
+const ui = t(profile.lang);
+const { home } = ui;
+---
+
+<section class="hero container">
+  <div class="text">
+    <p class="greeting">{home.greeting}</p>
+    <h1>{ui.siteName}</h1>
+    <p class="degree"><span>{home.degree}</span> & {home.field}</p>
+    <p class="bio">{profile.shortBio}</p>
+    <p class="actions">
+      <a class="button solid" href="#trayectoria">{home.primary}<Icon name="arrow" size="0.9rem" /></a>
+      <a class="button" href="/sobre-mi/">{home.secondary}</a>
+    </p>
+  </div>
+  <div class="stage">
+    <svg class="shapes" viewBox="0 0 400 400" aria-hidden="true">
+      <path
+        fill="var(--sand)"
+        d="M75 178c28-34 72-28 104-66 30-36 78-70 128-48 54 24 62 92 50 150-12 60-8 118-50 160H92c-34-40-52-150-17-196Z"></path>
+      <g fill="none" stroke-width="1.5">
+        <ellipse stroke="var(--sand)" cx="176" cy="196" rx="138" ry="126" transform="rotate(-28 176 196)"></ellipse>
+        <ellipse stroke="var(--sage)" cx="212" cy="232" rx="166" ry="128" transform="rotate(-16 212 232)"></ellipse>
+      </g>
+    </svg>
+    <Picture src={profile.portrait} alt={profile.portraitAlt} eager />
+    <ul>
+      <li class="pill place"><Icon name="pin" />{home.tags.place}</li>
+      <li class="pill schools"><Icon name="cap" />{home.tags.schools}</li>
+      <li class="pill community">{home.tags.community}</li>
+      <li class="pill service">{home.tags.service}</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+  .hero {
+    display: grid;
+    gap: 2.5rem;
+    padding-top: 1.5rem;
+  }
+
+  .greeting {
+    /* Cuatro esquinas, como un marco de selección */
+    --corner: linear-gradient(var(--sand) 0 0);
+    display: inline-block;
+    margin: 0 0 1.5rem;
+    padding: 0.4rem 0.9rem;
+    border: 1px solid var(--sand);
+    background:
+      var(--corner) 0 0,
+      var(--corner) 100% 0,
+      var(--corner) 0 100%,
+      var(--corner) 100% 100%;
+    background-size: 0.45rem 0.45rem;
+    background-repeat: no-repeat;
+    background-origin: border-box;
+    font-size: 1rem;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2.4rem, 5.2vw, 3.75rem);
+  }
+
+  .degree {
+    margin: 0.5rem 0 1.5rem;
+    color: var(--forest);
+    font: 500 clamp(1.5rem, 3.4vw, 2.35rem) / 1.35 var(--font-title);
+    text-wrap: balance;
+  }
+
+  .degree span {
+    text-decoration: underline 0.12em var(--sand);
+    text-underline-offset: 0.18em;
+  }
+
+  .bio {
+    max-width: 34rem;
+    margin: 0;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 2rem 0 0;
+  }
+
+  .stage {
+    position: relative;
+    width: min(100%, 32rem);
+    margin-inline: auto;
+    align-self: end;
+  }
+
+  .shapes {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* El recorte termina sobre las manos y apoya en la banda. */
+  .stage :global(img) {
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1500 / 1480;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    position: absolute;
+  }
+
+  .place {
+    top: 34%;
+    left: 0;
+  }
+
+  .schools {
+    top: 14%;
+    right: 0;
+  }
+
+  .community {
+    right: 0;
+    bottom: 26%;
+  }
+
+  .service {
+    bottom: 8%;
+    left: 0;
+  }
+
+  @media (min-width: 52rem) {
+    .hero {
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .text {
+      padding-bottom: 4rem;
+      align-self: center;
+    }
+  }
+</style>

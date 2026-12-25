@@ -1,36 +1,24 @@
 ---
-// Índice provisional de la etapa 1. La portada definitiva se construye en la etapa 2.
+import AboutBand from '../components/home/AboutBand.astro';
+import Hero from '../components/home/Hero.astro';
+import Highlights from '../components/home/Highlights.astro';
+import Ticker from '../components/home/Ticker.astro';
 import { t } from '../i18n/ui';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getEntries, slugOf } from '../lib/content';
+import { getEntries } from '../lib/content';
 
-const ui = t('es');
-const [profile] = await getEntries('profile', 'es');
-const sections = [
-  { title: ui.experiences, path: 'experiences', entries: await getEntries('experiences', 'es') },
-  { title: ui.research, path: 'research', entries: await getEntries('research', 'es') },
-];
-for (const { entries } of sections) entries.sort((a, b) => b.data.year - a.data.year);
+const profile = (await getEntries('profile', 'es')).find((entry) => entry.data.translationKey === 'sobre-mi')?.data;
 ---
 
-<BaseLayout description={profile?.data.seoDescription}>
-  <div class="reading">
-    <h1>{ui.siteName}</h1>
-    {profile && (
-      <Fragment>
-        <p>{profile.data.shortBio}</p>
-        <p><a href="/about/">{profile.data.title}</a></p>
-      </Fragment>
-    )}
-    {sections.map(({ title, path, entries }) => entries.length > 0 && (
-      <section>
-        <h2>{title}</h2>
-        <ul>
-          {entries.map((entry) => (
-            <li><a href={`/${path}/${slugOf(entry)}/`}>{entry.data.title}</a></li>
-          ))}
-        </ul>
-      </section>
-    ))}
-  </div>
+<BaseLayout description={profile?.seoDescription} fullWidth>
+  {profile ? (
+    <Fragment>
+      <Hero profile={profile} />
+      <Ticker lang="es" />
+      <Highlights lang="es" />
+      <AboutBand profile={profile} />
+    </Fragment>
+  ) : (
+    <h1 class="container">{t('es').siteName}</h1>
+  )}
 </BaseLayout>

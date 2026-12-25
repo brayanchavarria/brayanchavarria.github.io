@@ -105,3 +105,55 @@ img {
   left: 0;
   z-index: 1;
 }
+
+html {
+  scroll-padding-top: 1rem;
+}
+
+/* Marco Sage de la referencia, solo donde sobra ancho */
+@media (min-width: 64rem) {
+  body {
+    border: 0.75rem solid var(--sage);
+  }
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 2.9rem;
+  padding: 0.4rem 1.4rem;
+  border: 1px solid currentcolor;
+  border-radius: 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button svg {
+  box-sizing: content-box;
+  padding: 0.25rem;
+  border-radius: 50%;
+  background: var(--sand);
+  color: var(--forest);
+}
+
+.button.solid {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: var(--ivory);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--sage);
+  border-radius: 2rem;
+  background: var(--mist);
+  color: var(--charcoal);
+  font-size: clamp(0.8rem, 2.4vw, 0.95rem);
+  line-height: 1.4;
+  white-space: nowrap;
+}
