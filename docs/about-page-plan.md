@@ -61,9 +61,6 @@ La lista de bloques sigue el **orden original** del texto. P6–P7 (Sesori) apar
 
 ## 5. Implementación futura (nota técnica)
 
-`sobre-mi.md` es la fuente única del texto. Para dividirlo en bloques visuales hay dos opciones a decidir al implementar:
+`sobre-mi.md` es la fuente única del texto. Para dividirlo en bloques visuales se usará **Markdown puro con marcadores invisibles** (comentarios HTML como `<!-- bloque: origen -->`) que el diseño usa para separar secciones. Sin MDX ni dependencias adicionales (decisión del 2026-12-24; ver `ARCHITECTURE.md`).
 
-1. **MDX** con componentes de sección envolviendo los párrafos (requiere la integración MDX de Astro).
-2. **Markdown + marcadores** invisibles (comentarios HTML como `<!-- bloque: origen -->`) que el diseño usa para separar secciones.
-
-Recomendación preliminar: opción 2, por mantener Markdown puro y no añadir dependencias. Ninguna de las dos se ha aplicado todavía.
+Los marcadores todavía no se han añadido al texto; se incorporarán en la etapa de implementación, sin modificar el contenido.
