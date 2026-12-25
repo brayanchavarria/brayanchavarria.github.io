@@ -1,10 +1,10 @@
 ---
 title: "Participación en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil – UPNFM 2025"
-description: "Representación de la Universidad Gerardo Barrios y de El Salvador en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil 2025, realizada en la Universidad Nacional Pedagógica Francisco Morazán (UPNFM), Honduras."
+description: "Representación de la Universidad Gerardo Barrios y de El Salvador en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil 2025, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Honduras."
 category: "experiences"
 subcategory: "international"
 highlight: true           # aparece en «Trayectoria destacada»
-organization: "UPNFM"     # nombre completo pendiente de confirmar (ver nota en CONTENT_GAPS.md)
+organization: "Universidad Pedagógica Nacional Francisco Morazán (UPNFM)"
 location: "Honduras"
 role: "Representante de la Universidad Gerardo Barrios y de El Salvador"
 participationType: "participación"
@@ -30,12 +30,12 @@ approval:
   textApproved: false
   imagesApproved: false
   translationReviewed: false
-source: "Texto aportado por Brayan Chavarría el 2026-12-24. Sin cambios de contenido."
+source: "Texto aportado por Brayan Chavarría el 2026-12-24. Único cambio aprobado: nombre de la universidad corregido a «Universidad Pedagógica Nacional Francisco Morazán»."
 ---
 
 ## Contexto
 
-Representación de la Universidad Gerardo Barrios y de El Salvador en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil 2025, realizada en la Universidad Nacional Pedagógica Francisco Morazán (UPNFM), Honduras.
+Representación de la Universidad Gerardo Barrios y de El Salvador en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil 2025, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Honduras.
 
 ## Mi participación
 

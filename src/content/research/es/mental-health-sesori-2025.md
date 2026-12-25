@@ -1,10 +1,17 @@
 ---
-title: "Diagnóstico del Estado de Salud Mental y las Preferencias de Acceso a la Información en el Distrito de Sesori, San Miguel Norte, El Salvador"
+title: "Diagnóstico del estado de salud mental y preferencias de acceso a la información de los habitantes del distrito de Sesori, municipio San Miguel Norte"   # nombre oficial confirmado por Brayan (2026-12-24)
 description: "Proyecto de investigación con enfoque cuantitativo, exploratorio y descriptivo, orientado a analizar el estado de la salud mental de la población adulta del distrito de Sesori, así como sus preferencias y limitaciones para acceder a información relacionada con esta temática."
 category: "research"
 field: "Salud mental"
 institution: "Universidad Gerardo Barrios"   # confirmar si se vincula también al Semillero de Investigación UGB
-authors: []               # El póster muestra cuatro autores; publicar sus nombres solo con su consentimiento
+authors:                  # confirmados por Brayan, con consentimiento (2026-12-24)
+  - "Esmeralda Isabel Cruz Roldán"
+  - "Edgar Arnoldo Campillo Orellana"
+  - "Francisca del Carmen Bonilla Argueta"
+  - "Brayan Audiel Chavarría Romero"   # forma del póster; confirmar cómo quieres aparecer
+faculty:
+  - name: "Laura Noemí Chavarría de Cócar"
+    role: "Maestra"      # rol exacto por confirmar (¿asesora del estudio?)
 role: ""                  # Tu rol en el estudio — pendiente
 year: 2025
 period:
@@ -34,11 +41,11 @@ coverAlt: ""
 gallery: []
 approval:
   factsVerified: false
-  coauthorsConsent: false # nombres de coautores y foto del póster (muestra sus nombres)
+  coauthorsConsent: true  # confirmado por Brayan (2026-12-24)
   textApproved: false
   imagesApproved: false
   translationReviewed: false
-source: "Texto aportado por Brayan Chavarría el 2026-12-24. Sin cambios de contenido."
+source: "Texto aportado por Brayan Chavarría el 2026-12-24. Único cambio aprobado: nombre de la universidad corregido a «Universidad Pedagógica Nacional Francisco Morazán»."
 ---
 
 ## Descripción
@@ -59,4 +66,4 @@ Los resultados permitieron identificar síntomas emocionales frecuentes, barrera
 
 ## Presentaciones
 
-La investigación ha sido presentada a nivel nacional e internacional, en el Concurso de Investigación Estudiantil de la Universidad Gerardo Barrios (CIE-UGB) y en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil, realizada en la Universidad Nacional Pedagógica Francisco Morazán (UPNFM), Tegucigalpa, Honduras.
+La investigación ha sido presentada a nivel nacional e internacional, en el Concurso de Investigación Estudiantil de la Universidad Gerardo Barrios (CIE-UGB) y en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Tegucigalpa, Honduras.

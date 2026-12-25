@@ -78,9 +78,9 @@ Fotografías que podrían acompañar la biografía (`src/content/profile/es/sobr
 | IMG-051 | `activity-01.webp` … `activity-03.webp` | `public/images/experiences/save-the-children/` | Actividades (revisar menores) | Opcional | Pendiente de selección |
 | IMG-060 | `cover.webp` | `public/images/experiences/semillero-ugb/` | Portada Semillero UGB | Sí | Pendiente de selección |
 | IMG-061 | `gallery-01.webp` … `gallery-03.webp` | `public/images/experiences/semillero-ugb/` | Galería | Opcional | Pendiente de selección |
-| IMG-110 | `cover.webp` | `public/images/experiences/upnfm-2025/` | Portada UPNFM 2025: foto grupal en el escenario del evento (banderas de la UGB y de El Salvador) | Sí | Seleccionada — permiso pendiente |
-| IMG-111 | `presentation.webp` | `public/images/experiences/upnfm-2025/` | Brayan con el póster de la investigación (reutilizada como portada de la investigación) | Opcional | Seleccionada — permiso pendiente; el póster muestra nombres de coautores |
-| IMG-112 | `gallery-01.webp` | `public/images/experiences/upnfm-2025/` | Foto grupal en exteriores (banderas de El Salvador y Guatemala) | Opcional | Seleccionada — permiso pendiente |
+| IMG-110 | `cover.webp` | `public/images/experiences/upnfm-2025/` | Portada UPNFM 2025: foto grupal en el escenario del evento (banderas de la UGB y de El Salvador) | Sí | Permiso verificado (fotos propias de Brayan) |
+| IMG-111 | `presentation.webp` | `public/images/experiences/upnfm-2025/` | Brayan con el póster de la investigación (reutilizada como portada de la investigación) | Opcional | Permiso verificado (fotos propias de Brayan) |
+| IMG-112 | `gallery-01.webp` | `public/images/experiences/upnfm-2025/` | Foto grupal en exteriores (banderas de El Salvador y Guatemala) | Opcional | Permiso verificado (fotos propias de Brayan) |
 
 ### Investigación — `public/images/research/`
 
@@ -129,9 +129,9 @@ Sin imágenes previstas hasta definir los primeros artículos. Cada artículo us
 | IMG-040 | `cover.webp` | `experiences/aflatoun/` | | | | | | | | Pendiente de selección |
 | IMG-050 | `cover.webp` | `experiences/save-the-children/` | | | | | | | | Pendiente de selección |
 | IMG-060 | `cover.webp` | `experiences/semillero-ugb/` | | | | | | | | Pendiente de selección |
-| IMG-110 | `cover.webp` | `experiences/upnfm-2025/` | Grupo en el escenario de la feria con banderas de la UGB y de El Salvador | Pendiente | Pendiente | Sí (grupo de unas 15 personas) | Por confirmar | | | Seleccionada |
-| IMG-111 | `presentation.webp` | `experiences/upnfm-2025/` | Brayan sosteniendo el póster de la investigación frente a un edificio | Pendiente | Pendiente | Sí (Brayan; nombres de coautores legibles en el póster) | No | | | Seleccionada |
-| IMG-112 | `gallery-01.webp` | `experiences/upnfm-2025/` | Grupo en las gradas de un estadio con banderas de El Salvador y Guatemala | Pendiente | Pendiente | Sí (grupo de unas 15 personas) | Por confirmar | | | Seleccionada |
+| IMG-110 | `cover.webp` | `experiences/upnfm-2025/` | Grupo en el escenario de la feria con banderas de la UGB y de El Salvador | Brayan Chavarría (celular) | Propia; personas del grupo y coautores con autorización (confirmado por Brayan, 2026-12-24) | Sí (grupo de unas 15 personas) | Por confirmar | | | Permiso verificado |
+| IMG-111 | `presentation.webp` | `experiences/upnfm-2025/` | Brayan sosteniendo el póster de la investigación frente a un edificio | Brayan Chavarría (celular) | Propia; personas del grupo y coautores con autorización (confirmado por Brayan, 2026-12-24) | Sí (Brayan; nombres de coautores legibles en el póster) | No | | | Permiso verificado |
+| IMG-112 | `gallery-01.webp` | `experiences/upnfm-2025/` | Grupo en las gradas de un estadio con banderas de El Salvador y Guatemala | Brayan Chavarría (celular) | Propia; personas del grupo y coautores con autorización (confirmado por Brayan, 2026-12-24) | Sí (grupo de unas 15 personas) | Por confirmar | | | Permiso verificado |
 | IMG-070 | (reutiliza IMG-111) | `experiences/upnfm-2025/` | Ver IMG-111 | | | | | | | Depende de IMG-111 |
 | IMG-080 | `cover.webp` | `research/psychology-study-2026/` | | | | | | | | Pendiente de selección |
 | IMG-090 | `cover.webp` | `projects/chibi-animation/` | | | | | | | | Pendiente de selección |

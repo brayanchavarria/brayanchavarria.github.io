@@ -49,12 +49,12 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Tipo de participación: representación de la Universidad Gerardo Barrios y de El Salvador; presentación del proyecto de investigación sobre salud mental en el distrito de Sesori.
 - [x] Texto descriptivo recibido — borrador en `src/content/experiences/es/upnfm-2025.md`.
 - [ ] Evidencia documental del nombre del evento (constancia, invitación o publicación oficial). El póster muestra el encabezado de la UPNFM y el logo de EXPOCIENCIA, pero no el nombre completo de la feria.
-- [ ] Nombre completo de la universidad: los textos aportados dicen «Universidad Nacional Pedagógica Francisco Morazán», pero el encabezado del póster dice **«Universidad Pedagógica Nacional Francisco Morazán»**. Recomendado: corregir los textos a la forma del póster. Pendiente de la decisión de Brayan.
-- [x] Estudio presentado: «Diagnóstico del Estado de Salud Mental y las Preferencias de Acceso a la Información en el Distrito de Sesori…» (confirmado, 2026-12-24).
+- [x] Nombre de la universidad: **«Universidad Pedagógica Nacional Francisco Morazán»** (confirmado por Brayan, 2026-12-24). Corregido en los textos de UPNFM 2025 y de la investigación.
+- [x] Estudio presentado: «Diagnóstico del estado de salud mental y preferencias de acceso a la información de los habitantes del distrito de Sesori, municipio San Miguel Norte» (confirmado, 2026-12-24).
 - [x] Ciudad: Tegucigalpa, Honduras.
 - [ ] Aprobación del texto para publicar.
 - [x] Fotografías recibidas (2026-12-24): IMG-110 portada, IMG-111 con el póster, IMG-112 galería.
-- [ ] Permiso de publicación de las fotos grupales (IMG-110 e IMG-112: unas 15 personas identificables cada una) y autoría de las fotos.
+- [x] Autoría y permiso de las fotos: tomadas por Brayan con su celular; publicación autorizada (confirmado, 2026-12-24).
 - [ ] Texto alternativo (alt) de las tres fotos en español.
 
 ### SUSI 2026 (parte de «Trayectoria destacada»)
@@ -99,12 +99,13 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 
 ### Investigación 2025 — Salud mental en Sesori (`mental-health-sesori-2025`)
 - [x] Título — recibido el 2026-12-24. Borrador: `src/content/research/es/mental-health-sesori-2025.md`.
-- [ ] Título: el póster usa una forma distinta («Estado de Salud Mental y Preferencias de Acceso a Información en la Población del Distrito de Sesori…»). Confirmar cuál es el oficial.
+- [x] Título oficial: «Diagnóstico del estado de salud mental y preferencias de acceso a la información de los habitantes del distrito de Sesori, municipio San Miguel Norte» (confirmado por Brayan, 2026-12-24; el póster usa una forma abreviada).
 - [x] Periodo: enero – junio de 2025.
 - [x] Metodología e instrumento: cuantitativo, exploratorio y descriptivo; cuestionarios estructurados digitales y presenciales.
 - [x] Muestra: 390 participantes (población adulta del distrito de Sesori).
 - [x] Presentaciones: CIE-UGB (nacional) y Feria UPNFM 2025, Tegucigalpa (internacional).
-- [ ] Autores y asesor, y su consentimiento para ser nombrados (el póster lista cuatro autores).
+- [x] Autores (con consentimiento, confirmado por Brayan): Esmeralda Isabel Cruz Roldán, Edgar Arnoldo Campillo Orellana, Francisca del Carmen Bonilla Argueta y Brayan Audiel Chavarría Romero; docente: Laura Noemí Chavarría de Cócar.
+- [ ] Rol exacto de la maestra Laura Noemí Chavarría de Cócar (¿asesora?) y cómo quieres aparecer tú (nombre completo o «Brayan Chavarría»).
 - [ ] Tu rol en el estudio.
 - [ ] Resultados cuantitativos autorizados para publicación (el texto actual los describe solo de forma general).
 - [ ] Reconocimiento exacto (se mencionó segundo lugar, categoría Salud, CIE-UGB — el texto aportado no lo menciona; confirmar con evidencia).
