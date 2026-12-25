@@ -11,7 +11,7 @@ portrait: ""               # /images/profile/brayan-about.webp (ver IMAGE_MANIFE
 portraitAlt: ""
 closingQuote: "El conocimiento solo cobra sentido cuando se pone al servicio de los demás."
 approval:
-  textApproved: false      # texto original de Brayan; pendiente de aprobación final para publicar
+  textApproved: true      # aprobado por Brayan el 2026-12-25
   factsVerified: false     # nombres oficiales, promoción 2023, reconocimientos, SUSI 2026
   thirdPartyMentions: true  # mención del Lic. Héctor Argueta aprobada por Brayan (2026-12-24)
   imagesApproved: false

@@ -25,7 +25,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 ## 2. Sobre mí
 
 - [x] Biografía extendida en español - recibida el 2026-12-18, guardada en `src/content/profile/es/sobre-mi.md` (borrador).
-- [ ] Aprobación final del texto para publicar (`approval.textApproved`).
+- [x] Aprobación final del texto (`approval.textApproved`) - Brayan, 2026-12-25.
 - [x] Biografía breve (`shortBio`) - recibida el 2026-12-24, en el frontmatter de `sobre-mi.md`.
 - [x] Descripción SEO (`seoDescription`) - recibida el 2026-12-24, en el frontmatter de `sobre-mi.md`.
 - [x] Mención del Lic. Héctor Argueta - aprobada por Brayan el 2026-12-24.
@@ -52,7 +52,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Nombre de la universidad: **«Universidad Pedagógica Nacional Francisco Morazán»** (confirmado por Brayan, 2026-12-24). Corregido en los textos de UPNFM 2025 y de la investigación.
 - [x] Estudio presentado: «Diagnóstico del estado de salud mental y preferencias de acceso a la información de los habitantes del distrito de Sesori, municipio San Miguel Norte» (confirmado, 2026-12-24).
 - [x] Ciudad: Tegucigalpa, Honduras.
-- [ ] Aprobación del texto para publicar.
+- [x] Aprobación del texto para publicar (Brayan, 2026-12-25).
 - [x] Fotografías recibidas (2026-12-24): IMG-110 portada, IMG-111 con el póster, IMG-112 galería.
 - [x] Autoría y permiso de las fotos: tomadas por Brayan con su celular; publicación autorizada (confirmado, 2026-12-24).
 - [x] Texto alternativo en español de las tres fotos, en primera persona (redactado por encargo de Brayan, 2026-12-24); descripciones: IMG-110 ceremonia de clausura, IMG-112 visita técnica en la Universidad Nacional Autónoma de Honduras.

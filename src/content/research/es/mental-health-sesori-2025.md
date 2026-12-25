@@ -42,7 +42,7 @@ gallery: []
 approval:
   factsVerified: false
   coauthorsConsent: true  # confirmado por Brayan (2026-12-24)
-  textApproved: false
+  textApproved: true      # aprobado por Brayan el 2026-12-25
   imagesApproved: false
   translationReviewed: false
 source: "Texto aportado por Brayan Chavarría el 2026-12-24. Único cambio aprobado: nombre de la universidad corregido a «Universidad Pedagógica Nacional Francisco Morazán»."
