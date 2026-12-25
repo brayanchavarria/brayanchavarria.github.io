@@ -30,6 +30,7 @@ Convención única para todos los recursos del portafolio. Complementa la secci�
 | Experiencias | `aflatoun` | Si se separa 2024 / 2025 |
 | Experiencias | `save-the-children` | Nombre del programa |
 | Experiencias | `semillero-ugb` | Nombre oficial |
+| Experiencias | `upnfm-2025` | Nombre completo de la universidad (Trayectoria destacada) |
 | Investigación | `health-study-2025` | Título real del estudio |
 | Investigación | `psychology-study-2026` | Título real del estudio |
 | Proyectos | `chibi-animation` | Nombre real del proyecto |

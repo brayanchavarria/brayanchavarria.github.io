@@ -7,6 +7,7 @@ title: ""                 # Nombre oficial de la experiencia o programa
 description: ""           # 1–2 frases verificables
 category: "experiences"
 subcategory: ""           # leadership | volunteering | international | academic (elegir una)
+highlight: false          # true = aparece en «Trayectoria destacada»
 organization: ""          # Nombre oficial de la organización
 location: ""              # Ciudad / país, solo si es publicable
 role: ""                  # Nombre oficial del rol (participante, voluntario, coordinador, etc.)

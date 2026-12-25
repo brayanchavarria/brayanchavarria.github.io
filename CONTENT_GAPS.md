@@ -44,10 +44,15 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 
 ### Trayectoria destacada — UPNFM / EXPOCIENCIA 2025 (Honduras)
 - [x] Relación con EXPOCIENCIA 2025: **mismo evento** que la participación en la UPNFM (confirmado por Brayan, 2026-12-24).
-- [ ] Nombre oficial exacto del evento, confirmado con evidencia documental (constancia, invitación o publicación oficial).
-- [ ] Fecha del evento.
-- [ ] Tipo de participación y proyecto presentado.
-- [ ] Fotografías y documentos publicables.
+- [x] Nombre del evento aportado por Brayan: «Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil – UPNFM 2025» (2026-12-24).
+- [x] Fechas: 23 al 27 de septiembre de 2025.
+- [x] Tipo de participación: representación de la Universidad Gerardo Barrios y de El Salvador; presentación del proyecto de investigación sobre salud mental en el distrito de Sesori.
+- [x] Texto descriptivo recibido — borrador en `src/content/experiences/es/upnfm-2025.md`.
+- [ ] Evidencia documental del nombre oficial (constancia, invitación o publicación oficial).
+- [ ] Nombre completo de la universidad: el texto dice «Universidad Nacional Pedagógica Francisco Morazán»; la sigla UPNFM corresponde a «Universidad Pedagógica Nacional Francisco Morazán». Confirmar cuál usar.
+- [ ] Confirmar qué estudio se presentó: el inventario describe Investigación 2025 como «estudio relacionado con salud» y la de 2026 como vinculada con Psicología; el proyecto presentado es sobre salud mental en Sesori.
+- [ ] Aprobación del texto para publicar.
+- [ ] Fotografías (IMG-110, IMG-111) y documentos publicables.
 
 ### SUSI 2026 (parte de «Trayectoria destacada»)
 - [ ] Nombre oficial del programa e instituto.

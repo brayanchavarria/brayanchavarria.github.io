@@ -26,10 +26,13 @@ Pendiente: título, autores, roles, metodología, resultados autorizados, recono
 ## Trayectoria destacada
 Nombre aprobado el 2026-12-24 para la sección antes concebida como «experiencias internacionales». Es la tercera sección de la navegación principal (después de *Sobre mí*); en la barra superior puede mostrarse como «Trayectoria», manteniendo «Trayectoria destacada» como título de sección. Agrupará:
 - SUSI 2026 (ver abajo).
-- Participación en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras), presentada como «Primera Feria de Investigación Interuniversitaria Estudiantil».
+- Participación en la **Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil – UPNFM 2025** (Honduras) — estado: `Recopilado`. Borrador: `src/content/experiences/es/upnfm-2025.md`.
 - Futuras participaciones.
 
-**Confirmado por Brayan (2026-12-24):** la participación en la UPNFM y la «EXPOCIENCIA 2025 en Honduras» mencionada en Investigación 2025 son **el mismo evento**. Pendiente únicamente: confirmar el nombre oficial exacto del evento con evidencia documental (constancia, invitación o publicación oficial). Siguen por recopilar la fecha, el tipo de participación y el material publicable.
+**Confirmado por Brayan (2026-12-24):** la participación en la UPNFM y la «EXPOCIENCIA 2025 en Honduras» mencionada en Investigación 2025 son **el mismo evento**.
+
+**Aportado por Brayan (2026-12-24):** nombre del evento (arriba); fechas del 23 al 27 de septiembre de 2025; representación de la Universidad Gerardo Barrios y de El Salvador; presentación del proyecto de investigación sobre salud mental en el distrito de Sesori.
+Pendiente: evidencia documental (constancia, invitación o publicación oficial); nombre completo de la universidad (el texto aportado dice «Universidad Nacional Pedagógica Francisco Morazán»; la sigla UPNFM corresponde a «Universidad Pedagógica Nacional Francisco Morazán» — confirmar); qué estudio se presentó (ver Investigación 2025); fotografías y material publicable.
 
 ## SUSI 2026
 Contexto inicial pendiente de verificación: Study of the U.S. Institutes for Student Leaders from the Western Hemisphere, enfoque de participación ciudadana y experiencia vinculada con Amherst/ITD. Se mencionaron actividades o visitas en Denver, Washington, Harvard, UMass, MIT, MSU, OAS y John Jay. Se indicó que Yale no fue visitada.

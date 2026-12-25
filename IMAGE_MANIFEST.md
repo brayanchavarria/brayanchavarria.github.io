@@ -78,6 +78,8 @@ Fotografías que podrían acompañar la biografía (`src/content/profile/es/sobr
 | IMG-051 | `activity-01.webp` … `activity-03.webp` | `public/images/experiences/save-the-children/` | Actividades (revisar menores) | Opcional | Pendiente de selección |
 | IMG-060 | `cover.webp` | `public/images/experiences/semillero-ugb/` | Portada Semillero UGB | Sí | Pendiente de selección |
 | IMG-061 | `gallery-01.webp` … `gallery-03.webp` | `public/images/experiences/semillero-ugb/` | Galería | Opcional | Pendiente de selección |
+| IMG-110 | `cover.webp` | `public/images/experiences/upnfm-2025/` | Portada UPNFM 2025 (Trayectoria destacada) | Sí | Pendiente de selección |
+| IMG-111 | `presentation.webp`, `gallery-01.webp` … `gallery-03.webp` | `public/images/experiences/upnfm-2025/` | Presentación del proyecto y galería | Opcional | Pendiente de selección |
 
 ### Investigación — `public/images/research/`
 
@@ -126,6 +128,7 @@ Sin imágenes previstas hasta definir los primeros artículos. Cada artículo us
 | IMG-040 | `cover.webp` | `experiences/aflatoun/` | | | | | | | | Pendiente de selección |
 | IMG-050 | `cover.webp` | `experiences/save-the-children/` | | | | | | | | Pendiente de selección |
 | IMG-060 | `cover.webp` | `experiences/semillero-ugb/` | | | | | | | | Pendiente de selección |
+| IMG-110 | `cover.webp` | `experiences/upnfm-2025/` | | | | | | | | Pendiente de selección |
 | IMG-070 | `cover.webp` | `research/health-study-2025/` | | | | | | | | Pendiente de selección |
 | IMG-080 | `cover.webp` | `research/psychology-study-2026/` | | | | | | | | Pendiente de selección |
 | IMG-090 | `cover.webp` | `projects/chibi-animation/` | | | | | | | | Pendiente de selección |
