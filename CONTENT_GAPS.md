@@ -134,9 +134,11 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Asesora: maestra Laura Noemí Chavarría de Cócar. Nombre de Brayan en la lista de autores: «Brayan Audiel Chavarría Romero» (2026-12-24).
 - [x] Rol de Brayan: uno de los autores (2026-12-24).
 - [ ] Resultados cuantitativos autorizados para publicación (el texto actual los describe solo de forma general).
-- [ ] Reconocimiento exacto (se mencionó segundo lugar, categoría Salud, CIE-UGB - el texto aportado no lo menciona; confirmar con evidencia).
+- [x] Reconocimiento: segundo lugar, categoría Ciencias de la Salud, 4.º Concurso de Investigación Estudiantil (CIE-UGB), 18 de junio de 2025. Evidencia: diploma en IMG-073.
+- [x] Datos de la entrada confirmados como correctos (Brayan, 2026-12-25).
+- [x] Fotografías del CIE-UGB recibidas y aprobadas: IMG-071, IMG-073 e IMG-074 (2026-12-25).
 - [ ] Vínculo con el Semillero de Investigación UGB.
-- [ ] Revisar el tratamiento de la mención a casos de suicidio (tono y forma de presentación).
+- [x] Mención a los casos de suicidio: se mantiene como está (decidido por Brayan, 2026-12-25).
 - [ ] Documentos publicables (póster digital, resumen).
 - [x] Portada: se reutiliza la foto con el póster (IMG-111).
 

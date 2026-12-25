@@ -29,7 +29,11 @@ presentedAt:
     scope: "internacional"
     location: "Tegucigalpa, Honduras"
     related: "upnfm-2025"   # entrada en «Trayectoria destacada»
-recognition: []           # Segundo lugar en CIE-UGB (categoría Salud) mencionado en el inventario - pendiente de confirmar con evidencia
+recognition:
+  - name: "Segundo lugar, categoría Ciencias de la Salud"
+    event: "4.º Concurso de Investigación Estudiantil (CIE-UGB)"
+    year: 2025
+    evidence: "Diploma visible en IMG-073; concurso del 18 de junio de 2025"
 documents: []
 highlight: false
 featured: false
@@ -38,12 +42,18 @@ lang: "es"
 translationKey: "mental-health-sesori-2025"
 cover: "/images/experiences/upnfm-2025/presentation.webp"   # reutiliza la foto con el póster (IMG-111); sin duplicar archivo
 coverAlt: "Sostengo el póster de nuestra investigación sobre salud mental en el distrito de Sesori."
-gallery: []
+gallery:
+  - src: "/images/research/mental-health-sesori-2025/presentation.webp"   # IMG-071
+    alt: "Con mi equipo de investigación, junto a nuestro póster y el diploma de segundo lugar en el CIE-UGB."
+  - src: "/images/research/mental-health-sesori-2025/award.webp"          # IMG-073
+    alt: "Sonrío con el diploma de segundo lugar del Concurso de Investigación Estudiantil (CIE-UGB) en las manos."
+  - src: "/images/research/mental-health-sesori-2025/gallery-01.webp"     # IMG-074
+    alt: "Con mi equipo en el 4.º Concurso de Investigación Estudiantil (CIE-UGB), con el diploma de segundo lugar."
 approval:
-  factsVerified: false
+  factsVerified: true     # confirmado por Brayan el 2026-12-25
   coauthorsConsent: true  # confirmado por Brayan (2026-12-24)
   textApproved: true      # aprobado por Brayan el 2026-12-25
-  imagesApproved: false
+  imagesApproved: true    # permisos confirmados por Brayan el 2026-12-25
   translationReviewed: false
 source: "Texto aportado por Brayan Chavarría el 2026-12-24. Único cambio aprobado: nombre de la universidad corregido a «Universidad Pedagógica Nacional Francisco Morazán»."
 ---

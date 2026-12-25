@@ -12,7 +12,7 @@ portraitAlt: ""
 closingQuote: "El conocimiento solo cobra sentido cuando se pone al servicio de los demás."
 approval:
   textApproved: true      # aprobado por Brayan el 2026-12-25
-  factsVerified: false     # nombres oficiales, promoción 2023, reconocimientos, SUSI 2026
+  factsVerified: true      # nombres, promoción 2023 y reconocimientos confirmados por Brayan el 2026-12-25
   thirdPartyMentions: true  # mención del Lic. Héctor Argueta aprobada por Brayan (2026-12-24)
   imagesApproved: false
   translationReviewed: false

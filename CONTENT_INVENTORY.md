@@ -14,8 +14,9 @@ Estados: `Por recopilar`, `Recopilado`, `Por verificar`, `Aprobado para publicar
 - LinkedIn, GitHub y correo público - confirmar enlaces.
 
 ## Investigación 2025
-**Actualizado (2026-12-24):** estudio confirmado como «Diagnóstico del estado de salud mental y preferencias de acceso a la información de los habitantes del distrito de Sesori, municipio San Miguel Norte» (ene.-jun. 2025; 390 participantes). Borrador: `src/content/research/es/mental-health-sesori-2025.md`. Contexto inicial aún por verificar: participación en Semillero UGB; se mencionó segundo lugar en categoría Salud en CIE-UGB y participación en EXPOCIENCIA 2025 en Honduras (mismo evento que la participación en la UPNFM; ver «Trayectoria destacada»).
-Pendiente: tu rol, consentimiento de coautores, resultados autorizados, reconocimiento exacto en CIE-UGB, vínculo con el Semillero UGB y documentos publicables.
+**Actualizado (2026-12-24):** estudio confirmado como «Diagnóstico del estado de salud mental y preferencias de acceso a la información de los habitantes del distrito de Sesori, municipio San Miguel Norte» (ene.-jun. 2025; 390 participantes). Borrador: `src/content/research/es/mental-health-sesori-2025.md`. Contexto inicial aún por verificar: participación en Semillero UGB y participación en EXPOCIENCIA 2025 en Honduras (mismo evento que la participación en la UPNFM; ver «Trayectoria destacada»).
+Actualizado (2026-12-25): segundo lugar en la categoría Ciencias de la Salud del 4.º CIE-UGB, confirmado con diploma; datos de la entrada confirmados por Brayan.
+Pendiente: resultados cuantitativos autorizados, vínculo con el Semillero UGB y documentos publicables. Brayan aportará más información de las investigaciones en otro apartado.
 
 ## Investigación 2026
 Contexto inicial pendiente de verificación: investigación vinculada con Psicología UGB; se mencionaron 277 respuestas y mención honorífica en Expociencia Estudiantil 2026.
