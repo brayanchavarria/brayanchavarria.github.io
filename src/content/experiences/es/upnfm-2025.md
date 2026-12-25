@@ -37,4 +37,4 @@ source: "Texto aportado por Brayan Chavarría el 2026-12-24. Único cambio aprob
 
 ## Mi participación
 
-Durante el evento presenté nuestra investigación sobre salud mental en el distrito de Sesori y compartí resultados y experiencias con estudiantes investigadores de distintas instituciones de educación superior. La participación permitió ampliar la visión académica, intercambiar buenas prácticas de investigación y fortalecer la motivación para continuar el camino investigativo a nivel estudiantil.
+Durante el evento presentamos nuestra investigación sobre salud mental en el distrito de Sesori y compartimos resultados y experiencias con estudiantes investigadores de distintas instituciones de educación superior. La participación permitió ampliar la visión académica, intercambiar buenas prácticas de investigación y fortalecer la motivación para continuar el camino investigativo a nivel estudiantil.
