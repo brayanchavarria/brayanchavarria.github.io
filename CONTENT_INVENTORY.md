@@ -25,7 +25,7 @@ Pendiente: título, autores, roles, metodología, resultados autorizados, recono
 
 ## Trayectoria destacada
 Nombre aprobado el 2026-12-24 para la sección antes concebida como «experiencias internacionales». Es la tercera sección de la navegación principal (después de *Sobre mí*); en la barra superior puede mostrarse como «Trayectoria», manteniendo «Trayectoria destacada» como título de sección. Agrupará:
-- SUSI 2026 (ver abajo).
+- SUSI 2026 (ver abajo) - estado: `Recopilado`. Borrador: `src/content/experiences/es/susi-2026.md`.
 - Participación en la **Feria Interuniversitaria Internacional Expociencia 2025** (Honduras) - estado: `Recopilado`. Borrador: `src/content/experiences/es/upnfm-2025.md`.
 - Futuras participaciones.
 
@@ -35,9 +35,14 @@ Nombre aprobado el 2026-12-24 para la sección antes concebida como «experienci
 Evidencia recibida (2026-12-24): diploma de participación de la UPNFM, fechado el 25 de septiembre de 2025 (se publica con permiso, IMG-113). El diploma nombra el evento «Feria Interuniversitaria Internacional, Expociencia 2025»; nombre adoptado en todos los textos (2026-12-24). Resuelto el 2026-12-24: nombre de la universidad confirmado como «Universidad Pedagógica Nacional Francisco Morazán»; el estudio presentado es el de salud mental en Sesori (ver Investigación 2025) y se recibieron tres fotografías (IMG-110 a IMG-112), tomadas por Brayan y con publicación autorizada.
 
 ## SUSI 2026
-Contexto inicial pendiente de verificación: Study of the U.S. Institutes for Student Leaders from the Western Hemisphere, enfoque de participación ciudadana y experiencia vinculada con Amherst/ITD. Se mencionaron actividades o visitas en Denver, Washington, Harvard, UMass, MIT, MSU, OAS y John Jay. Se indicó que Yale no fue visitada.
-Pendiente: confirmar fechas y nombre oficial; distinguir visitas, reuniones y actividades; revisar lista de instituciones; redactar aprendizajes; seleccionar fotos propias/autorizadas.
-No publicar la lista de instituciones hasta que Brayan la revise.
+**Borrador extenso recibido (2026-12-24):** `src/content/experiences/es/susi-2026.md`, escrito por Brayan en primera persona (19 secciones).
+- Programa: Study of the U.S. Institutes (SUSI) for Student Leaders, **Institute for Training and Development (ITD)** (nombre oficial confirmado; reemplaza «International Training and Development»).
+- Temática: Participación Ciudadana.
+- Fechas: 3 de julio al 7 de agosto de 2026 (cinco semanas). Selección a cargo de la Embajada de los Estados Unidos.
+- Grupo ITD: unos 20 participantes de El Salvador, Honduras, Costa Rica y México (alrededor de 40 estudiantes de 14 países en el conjunto del programa SUSI).
+- Lugares registrados y revisados por Brayan: Amherst College, UMass Amherst, Harvard University, MIT, Mount Holyoke College, Not Bread Alone (Amherst) y Lorraine’s Soup Kitchen (Chicopee) en Massachusetts; John Jay College of Criminal Justice en Nueva York; MSU Denver y Daniels Park en Colorado; OEA en Washington, D. C. Yale no fue visitada.
+
+Pendiente: los puntos de la sección 19 del borrador (actividades y facilitadores, sede principal y cronología, detalles del servicio comunitario, familia anfitriona, compañeros, aprendizajes específicos, certificado u otros documentos oficiales) y las fotografías (IMG-010 e IMG-131 a IMG-143).
 
 ## Liderazgo y voluntariado
 - AIESEC: verificar fechas, nombres oficiales de roles y responsabilidades.

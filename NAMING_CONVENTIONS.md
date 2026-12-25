@@ -24,7 +24,7 @@ Convención única para todos los recursos del portafolio. Complementa la secci�
 
 | Sección | Slug provisional | Pendiente de confirmar |
 |---|---|---|
-| Experiencias | `susi-2026` | Nombre oficial y año |
+| Experiencias | `susi-2026` | Confirmado: SUSI 2026, Institute for Training and Development (ITD) |
 | Experiencias | `aiesec` | Si se separa por rol o periodo |
 | Experiencias | `programa-oportunidades-fgk` | Nombre oficial |
 | Experiencias | `aflatoun` | Si se separa 2024 / 2025 |
@@ -60,7 +60,7 @@ public/images/{seccion}/{slug}/{descriptor}-{NN}.{ext}
 | `diploma` | Diploma o constancia (solo con permiso de publicación) | `experiences/upnfm-2025/diploma.webp` |
 | `award` | Fotografía de reconocimiento | `research/psychology-study-2026/award.webp` |
 | `screenshot-NN` | Capturas de proyectos digitales | `projects/chibi-animation/screenshot-01.webp` |
-| `{lugar}` | Lugar concreto, cuando aporte contexto | `experiences/susi-2026/amherst-campus.webp` |
+| `{lugar}` | Lugar concreto, cuando aporte contexto | `experiences/susi-2026/amherst-college.webp` |
 
 ### Formato y peso
 

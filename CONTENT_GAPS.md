@@ -59,13 +59,31 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Visita técnica: Universidad Nacional Autónoma de Honduras (UNAH), confirmado por Brayan (2026-12-24).
 
 ### SUSI 2026 (parte de «Trayectoria destacada»)
-- [ ] Nombre oficial del programa e instituto.
-- [ ] Fechas exactas (inicio y fin).
-- [ ] Institución anfitriona y organizaciones vinculadas (Amherst / ITD - confirmar).
-- [ ] Lista revisada de lugares e instituciones, distinguiendo visitas, reuniones y actividades.
-- [ ] Tema del instituto (participación ciudadana - confirmar).
-- [ ] Aprendizajes y, si existe, proyecto final.
-- [ ] Fotografías propias o autorizadas (IMG-010 a IMG-012).
+- [x] Borrador extenso recibido (2026-12-24): `src/content/experiences/es/susi-2026.md` (`draft: true`, `highlight: true`).
+- [x] Programa e instituto: SUSI for Student Leaders, Institute for Training and Development (ITD).
+- [x] Fechas: 3 de julio al 7 de agosto de 2026.
+- [x] Temática: Participación Ciudadana.
+- [x] Lista de lugares e instituciones revisada por Brayan (tabla de la sección 16 del borrador).
+- [x] Aprendizajes generales (secciones 14, 15 y 18 del borrador).
+- [ ] `description` breve para tarjetas y buscadores.
+- [ ] Certificado u otro documento oficial del programa (para `factsVerified`).
+- [ ] Fotografías: portada (IMG-010) y espacios opcionales IMG-131 a IMG-143. La de la familia anfitriona (IMG-143) requiere su permiso expreso.
+- [ ] Pendientes de la sección 19 del borrador:
+  - [ ] Nombre oficial de cada actividad académica, conferencia, taller y debate.
+  - [ ] Facilitadores, docentes y conferencistas.
+  - [ ] Sede principal del programa y fechas de estancia en cada lugar.
+  - [ ] Cronología completa del recorrido.
+  - [ ] Otros lugares visitados (museos, instituciones, espacios culturales).
+  - [ ] Actividades concretas en Not Bread Alone.
+  - [ ] Actividades concretas en Lorraine’s Soup Kitchen.
+  - [ ] Tareas en Daniels Park (restauración del hábitat).
+  - [ ] Familia anfitriona: datos solo si se desea publicar y hay autorización.
+  - [ ] Compañeros y personas mencionadas, con su consentimiento.
+  - [ ] Actividades culturales y presentaciones de cada país.
+  - [ ] Momentos personales especialmente significativos.
+  - [ ] Aprendizajes específicos de las sesiones de Participación Ciudadana.
+  - [ ] Reconocimientos, certificados y materiales recibidos al finalizar.
+- [ ] Antes de publicar: retirar la sección 19 del texto público (es una nota interna).
 
 ### AIESEC
 - [ ] Nombre oficial de cada rol, comité/sede y periodo.

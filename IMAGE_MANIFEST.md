@@ -66,8 +66,19 @@ Fotografías que podrían acompañar la biografía (`src/content/profile/es/sobr
 | ID | Archivo | Carpeta | Uso | Obligatoria | Estado |
 |---|---|---|---|---|---|
 | IMG-010 | `cover.webp` | `public/images/experiences/susi-2026/` | Portada SUSI 2026 | Sí | Pendiente de selección |
-| IMG-011 | `amherst-campus.webp` | `public/images/experiences/susi-2026/` | Galería SUSI (ejemplo de BRAND_GUIDELINES; confirmar que tienes una foto así) | Opcional | Pendiente de selección |
-| IMG-012 | `gallery-01.webp` … `gallery-06.webp` | `public/images/experiences/susi-2026/` | Galería SUSI | Opcional | Pendiente de selección |
+| IMG-131 | `amherst-college.webp` | `public/images/experiences/susi-2026/` | Amherst College (Massachusetts) | Opcional | Pendiente de selección |
+| IMG-132 | `umass-amherst.webp` | `public/images/experiences/susi-2026/` | University of Massachusetts Amherst (Massachusetts) | Opcional | Pendiente de selección |
+| IMG-133 | `harvard.webp` | `public/images/experiences/susi-2026/` | Harvard University (Massachusetts) | Opcional | Pendiente de selección |
+| IMG-134 | `mit.webp` | `public/images/experiences/susi-2026/` | Massachusetts Institute of Technology, MIT (Massachusetts) | Opcional | Pendiente de selección |
+| IMG-135 | `mount-holyoke.webp` | `public/images/experiences/susi-2026/` | Mount Holyoke College (Massachusetts) | Opcional | Pendiente de selección |
+| IMG-136 | `john-jay-college.webp` | `public/images/experiences/susi-2026/` | John Jay College of Criminal Justice (Nueva York) | Opcional | Pendiente de selección |
+| IMG-137 | `msu-denver.webp` | `public/images/experiences/susi-2026/` | Metropolitan State University of Denver (Colorado) | Opcional | Pendiente de selección |
+| IMG-138 | `daniels-park.webp` | `public/images/experiences/susi-2026/` | Daniels Park: servicio y restauración del hábitat (Colorado) | Opcional | Pendiente de selección |
+| IMG-139 | `oas.webp` | `public/images/experiences/susi-2026/` | Organización de los Estados Americanos, OEA (Washington, D. C.) | Opcional | Pendiente de selección |
+| IMG-140 | `not-bread-alone.webp` | `public/images/experiences/susi-2026/` | Servicio comunitario en Not Bread Alone (Amherst) | Opcional | Pendiente de selección |
+| IMG-141 | `lorraines-soup-kitchen.webp` | `public/images/experiences/susi-2026/` | Servicio comunitario en Lorraine’s Soup Kitchen (Chicopee) | Opcional | Pendiente de selección |
+| IMG-142 | `group-01.webp` | `public/images/experiences/susi-2026/` | Intercambio cultural y convivencia del grupo ITD | Opcional | Pendiente de selección |
+| IMG-143 | `host-family.webp` | `public/images/experiences/susi-2026/` | Familia anfitriona | Opcional | Pendiente de selección. **Requiere permiso expreso de la familia** antes de publicar |
 | IMG-020 | `cover.webp` | `public/images/experiences/aiesec/` | Portada AIESEC | Sí | Pendiente de selección |
 | IMG-021 | `gallery-01.webp` … `gallery-03.webp` | `public/images/experiences/aiesec/` | Galería AIESEC | Opcional | Pendiente de selección |
 | IMG-030 | `cover.webp` | `public/images/experiences/programa-oportunidades-fgk/` | Portada Programa Oportunidades / FGK | Sí | Pendiente de selección |
