@@ -42,7 +42,9 @@ Evidencia recibida (2026-12-24): diploma de participación de la UPNFM, fechado 
 - Grupo ITD: unos 20 participantes de El Salvador, Honduras, Costa Rica y México (alrededor de 40 estudiantes de 14 países en el conjunto del programa SUSI).
 - Lugares registrados y revisados por Brayan: Amherst College, UMass Amherst, Harvard University, MIT, Mount Holyoke College, Not Bread Alone (Amherst) y Lorraine’s Soup Kitchen (Chicopee) en Massachusetts; John Jay College of Criminal Justice en Nueva York; MSU Denver y Daniels Park en Colorado; OEA en Washington, D. C. Yale no fue visitada.
 
-Pendiente: los puntos de la sección 19 del borrador (actividades y facilitadores, sede principal y cronología, detalles del servicio comunitario, familia anfitriona, compañeros, aprendizajes específicos, certificado u otros documentos oficiales) y las fotografías (IMG-010 e IMG-131 a IMG-143).
+Certificado oficial recibido (2026-12-25, IMG-131): «Study of the U.S. Institute for Student Leaders on Civic Engagement at the Institute for Training and Development», 3 de julio al 7 de agosto de 2026.
+
+Pendiente: los puntos de la sección 19 del borrador (actividades y facilitadores, sede principal y cronología, detalles del servicio comunitario, familia anfitriona, compañeros, aprendizajes específicos). Las 75 fotografías en uso ya tienen permisos, selección y textos alternativos cerrados (2026-12-25).
 
 ## Liderazgo y voluntariado
 - AIESEC: verificar fechas, nombres oficiales de roles y responsabilidades.

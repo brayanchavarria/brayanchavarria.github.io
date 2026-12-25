@@ -66,8 +66,14 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Lista de lugares e instituciones revisada por Brayan (tabla de la sección 16 del borrador).
 - [x] Aprendizajes generales (secciones 14, 15 y 18 del borrador).
 - [ ] `description` breve para tarjetas y buscadores.
-- [ ] Certificado u otro documento oficial del programa (para `factsVerified`).
-- [ ] Fotografías: portada (IMG-010) y espacios opcionales IMG-131 a IMG-143. La de la familia anfitriona (IMG-143) requiere su permiso expreso.
+- [x] Certificado oficial (IMG-131): confirma el nombre oficial «Study of the U.S. Institute for Student Leaders on Civic Engagement at the Institute for Training and Development» y las fechas. Datos marcados como verificados y publicación autorizada (Brayan, 2026-12-25).
+- [x] Fotografías recibidas (2026-12-25): 75 imágenes en uso, en WebP y sin metadatos (IMG-010 e IMG-131 a IMG-207; IMG-162, IMG-179 e IMG-202 retiradas por decisión de Brayan).
+- [x] Familia anfitriona: autorización por correo electrónico para IMG-200 e IMG-201 (confirmado por Brayan, 2026-12-25).
+- [x] Lugares confirmados: Capitolio de Colorado (IMG-157), Red Rocks (IMG-159) y Museo de Historia Natural de Nueva York (IMG-149).
+- [x] Selección cerrada (2026-12-25): se conserva `session-01`; `service-01` pasó a `lorraines-soup-kitchen-03`; de UMass Amherst solo se usa la foto del letrero.
+- [x] Permisos: Brayan confirmó la autorización de las personas que aparecen en todas las fotos en uso (2026-12-25).
+- [x] Fotos enlazadas en su sección, con textos alternativos en primera persona.
+- [ ] Autoría de las fotos y traducción de los textos alternativos al inglés.
 - [ ] Pendientes de la sección 19 del borrador:
   - [ ] Nombre oficial de cada actividad académica, conferencia, taller y debate.
   - [ ] Facilitadores, docentes y conferencistas.
