@@ -5,21 +5,23 @@ category: "profile"
 draft: true
 lang: "es"
 translationKey: "sobre-mi"
+shortBio: "Estudiante de Ingeniería en Sistemas y Redes Informáticas en la Universidad Gerardo Barrios y de formación en Ciberseguridad en ESIT. Combino desarrollo tecnológico, investigación, diseño gráfico y liderazgo en distintas organizaciones e iniciativas, como AIESEC en El Salvador, SUSI 2026 y espacios de voluntariado."
+seoDescription: "Brayan Chavarría — Estudiante de Ingeniería en Sistemas y Redes Informáticas (UGB) y de formación en Ciberseguridad (ESIT). Portafolio de tecnología, investigación, diseño gráfico, liderazgo y servicio comunitario."
 portrait: ""               # /images/profile/brayan-about.webp (ver IMAGE_MANIFEST.md, IMG-002)
 portraitAlt: ""
 closingQuote: "El conocimiento solo cobra sentido cuando se pone al servicio de los demás."
 approval:
   textApproved: false      # texto original de Brayan; pendiente de aprobación final para publicar
   factsVerified: false     # nombres oficiales, promoción 2023, reconocimientos, SUSI 2026
-  thirdPartyMentions: false # mención del Lic. Héctor Argueta: confirmar que se puede publicar
+  thirdPartyMentions: true  # mención del Lic. Héctor Argueta aprobada por Brayan (2026-12-24)
   imagesApproved: false
   translationReviewed: false
-source: "Texto original redactado por Brayan Chavarría (2026-12-18). Sin cambios de contenido."
+source: "Texto original redactado por Brayan Chavarría (2026-12-18). Cambios aprobados el 2026-12-24: sigla ESIT en el primer párrafo y párrafo de investigación ampliado (voluntariado y servicio comunitario; interés en tecnología y sistemas)."
 ---
 
 # Sobre mí
 
-Soy Brayan Chavarría, estudiante de Ingeniería en Sistemas y Redes Informáticas en la Universidad Gerardo Barrios y de formación en Ciberseguridad en la Escuela Superior de Innovación y Tecnología. Soy originario de Sesori, El Salvador, un lugar al que le tengo mucho cariño y que forma parte importante de quien soy.
+Soy Brayan Chavarría, estudiante de Ingeniería en Sistemas y Redes Informáticas en la Universidad Gerardo Barrios y de formación en Ciberseguridad en la Escuela Superior de Innovación y Tecnología (ESIT). Soy originario de Sesori, El Salvador, un lugar al que le tengo mucho cariño y que forma parte importante de quien soy.
 
 Desde mis años de escuela, la educación ha tenido un papel fundamental en mi vida. Durante mucho tiempo fui un estudiante que medía sus logros principalmente a través de las calificaciones. Casi todos los años recibía reconocimientos académicos y terminé mi bachillerato como primer lugar de mi promoción. Sin embargo, con el tiempo descubrí que crecer va mucho más allá de obtener buenas notas.
 
@@ -37,7 +39,7 @@ Una de las ideas que más representa mi manera de entender el crecimiento es que
 
 Actualmente, mis principales intereses están relacionados con la tecnología, la investigación y el desarrollo humano. Me apasiona la Ingeniería en Sistemas y Redes Informáticas y quiero seguir explorando distintas áreas, como la programación, el desarrollo web y full-stack, el diseño, el hardware, la inteligencia artificial y la ciberseguridad. También me interesa la manera en que la tecnología puede utilizarse para comprender problemas y desarrollar soluciones que respondan a necesidades reales.
 
-La investigación es otra parte importante de mi camino. He tenido la oportunidad de participar en proyectos académicos relacionados con temas de salud y salud mental, experiencias que me han permitido acercarme al proceso de investigación, trabajar con otras personas y comprender el valor de generar conocimiento. Me interesa especialmente investigar temas que tengan relación con las necesidades de las comunidades y que puedan servir como punto de partida para futuras iniciativas.
+La investigación es otra parte importante de mi camino. Desde el voluntariado y el servicio comunitario, he tenido la oportunidad de participar en proyectos de investigación relacionados con temas de salud y salud mental, experiencias que me han permitido acercarme al proceso de investigación, trabajar con otras personas y comprender el valor de generar conocimiento. Me interesa especialmente investigar temas que tengan relación con las necesidades de las comunidades y que puedan servir como punto de partida para futuras iniciativas. Además, me gustaría explorar líneas de investigación más cercanas a mi carrera, vinculadas con la tecnología y los sistemas informáticos.
 
 También he encontrado espacios de aprendizaje y participación en organizaciones estudiantiles y experiencias internacionales. Mi participación en AIESEC y en el Semillero de Investigación de la UGB me ha permitido conocer diferentes formas de trabajar, colaborar y asumir responsabilidades. Asimismo, haber sido seleccionado como uno de los representantes de El Salvador en el **Study of the U.S. Institutes (SUSI) 2026**, en el área de Participación Ciudadana, fue una experiencia muy significativa. Compartir con jóvenes de distintos países, conocer otras perspectivas y aprender de personas con trayectorias diferentes amplió mi manera de comprender el liderazgo, la participación y el trabajo colectivo.
 

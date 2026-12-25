@@ -8,9 +8,11 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 
 ## 0. Decisiones técnicas y de proyecto
 
-- [ ] Confirmar nombre de usuario de GitHub y repositorio (`brayanchavarria/brayanchavarria.github.io`).
-- [ ] Confirmar si se usará Tailwind CSS (los documentos lo proponen; la instrucción actual menciona Astro + TypeScript + Markdown).
-- [ ] Confirmar si se usará MDX o solo Markdown.
+- [x] Repositorio confirmado: `brayanchavarria/brayanchavarria.github.io` (renombrado el 2026-12-24).
+- [x] Sin Tailwind CSS: CSS propio con variables (decisión del 2026-12-24).
+- [x] Sin MDX: Markdown puro (decisión del 2026-12-24).
+- [x] Sección «Experiencias internacionales» renombrada a **«Trayectoria destacada»** (2026-12-24): agrupará SUSI 2026, la Primera Feria de Investigación Interuniversitaria Estudiantil en la UPNFM (Honduras) y futuras participaciones. Ver `ARCHITECTURE.md` y `CONTENT_INVENTORY.md`.
+- [ ] Definir la ubicación de «Trayectoria destacada» en la navegación (subsección de Experiencias o bloque en Inicio).
 - [ ] Confirmar descriptor de marca definitivo (actual provisional: *Technology · Research · Creativity · Leadership*).
 - [ ] Aprobar slugs provisionales (ver `NAMING_CONVENTIONS.md` §2).
 
@@ -24,9 +26,11 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 
 - [x] Biografía extendida en español — recibida el 2026-12-18, guardada en `src/content/profile/es/sobre-mi.md` (borrador).
 - [ ] Aprobación final del texto para publicar (`approval.textApproved`).
-- [ ] Biografía breve (2–3 líneas) en español — para Inicio y para `description`.
-- [ ] Confirmar que se puede publicar el nombre y cargo del Lic. Héctor Argueta (persona mencionada en el texto).
-- [ ] Nombre oficial de la institución de ciberseguridad (el texto dice «Escuela Superior de Innovación y Tecnología»; confirmar si se muestra también su sigla).
+- [x] Biografía breve (`shortBio`) — recibida el 2026-12-24, en el frontmatter de `sobre-mi.md`.
+- [x] Descripción SEO (`seoDescription`) — recibida el 2026-12-24, en el frontmatter de `sobre-mi.md`.
+- [x] Mención del Lic. Héctor Argueta — aprobada por Brayan el 2026-12-24.
+- [x] ESIT — se muestra la sigla: «Escuela Superior de Innovación y Tecnología (ESIT)» (2026-12-24).
+- [ ] Aprobar la nueva redacción del párrafo de investigación (voluntariado y servicio comunitario; interés en tecnología y sistemas), incorporada el 2026-12-24.
 - [ ] Decidir si se muestran fechas en la página (año de ingreso a la UGB, año de bachillerato); el texto actual no las incluye y no es obligatorio.
 - [ ] Aprobar la propuesta visual (`docs/about-page-plan.md`), en especial el orden de bloques y las citas destacadas.
 - [ ] Formación UGB: nombre oficial de la carrera, año de inicio, estado actual (en curso / ciclo / egresado).
@@ -38,7 +42,13 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 
 ## 3. Experiencias
 
-### SUSI 2026
+### Trayectoria destacada — Feria de Investigación UPNFM (Honduras)
+- [ ] Fecha y nombre oficial del evento.
+- [ ] Tipo de participación y proyecto presentado.
+- [ ] Relación con EXPOCIENCIA 2025 (¿mismo evento o distinto?).
+- [ ] Fotografías y documentos publicables.
+
+### SUSI 2026 (parte de «Trayectoria destacada»)
 - [ ] Nombre oficial del programa e instituto.
 - [ ] Fechas exactas (inicio y fin).
 - [ ] Institución anfitriona y organizaciones vinculadas (Amherst / ITD — confirmar).
@@ -86,7 +96,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [ ] Tamaño de muestra publicable (se mencionaron 390 encuestas — confirmar).
 - [ ] Resultados autorizados para publicación.
 - [ ] Reconocimiento exacto (se mencionó segundo lugar, categoría Salud, CIE-UGB — confirmar nombre del evento, categoría y año).
-- [ ] Participación en EXPOCIENCIA 2025, Honduras (confirmar nombre oficial y tipo de participación).
+- [ ] Participación en EXPOCIENCIA 2025, Honduras (confirmar nombre oficial y tipo de participación). Confirmar si es la misma «Primera Feria de Investigación Interuniversitaria Estudiantil» de la UPNFM registrada en «Trayectoria destacada».
 - [ ] Evidencia de respaldo (constancia, diploma, publicación).
 - [ ] Documentos publicables (póster, resumen) y fotografías (IMG-070 a IMG-073).
 

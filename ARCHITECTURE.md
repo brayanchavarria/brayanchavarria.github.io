@@ -28,6 +28,8 @@ Las traducciones deben ser equivalentes y revisadas. Si una traducción no exist
 6. Blog
 7. Contacto
 
+**Trayectoria destacada** (decisión del 2026-12-24): nombre de la sección prevista para lo que antes se pensaba como «experiencias internacionales». Agrupará SUSI 2026, la Primera Feria de Investigación Interuniversitaria Estudiantil en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras) y futuras participaciones. Su ubicación exacta en la navegación (subsección de Experiencias o bloque en Inicio) se definirá en la etapa de diseño.
+
 Rutas orientativas: `/about/`, `/projects/`, `/projects/[slug]/`, `/research/`, `/experiences/`, `/blog/`, `/contact/` y equivalentes bajo `/en/`.
 
 ## Contenido

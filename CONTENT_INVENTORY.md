@@ -23,6 +23,14 @@ Pendiente: título, autores, roles, metodología, resultados autorizados, recono
 
 **Privacidad:** no publicar respuestas individuales, datos identificables ni bases de datos originales.
 
+## Trayectoria destacada
+Nombre aprobado el 2026-12-24 para la sección antes concebida como «experiencias internacionales». Agrupará:
+- SUSI 2026 (ver abajo).
+- Primera Feria de Investigación Interuniversitaria Estudiantil en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras).
+- Futuras participaciones.
+
+Pendiente: confirmar si la feria de la UPNFM corresponde a la «EXPOCIENCIA 2025 en Honduras» mencionada en Investigación 2025 o si es una participación distinta; fecha, tipo de participación y material publicable.
+
 ## SUSI 2026
 Contexto inicial pendiente de verificación: Study of the U.S. Institutes for Student Leaders from the Western Hemisphere, enfoque de participación ciudadana y experiencia vinculada con Amherst/ITD. Se mencionaron actividades o visitas en Denver, Washington, Harvard, UMass, MIT, MSU, OAS y John Jay. Se indicó que Yale no fue visitada.
 Pendiente: confirmar fechas y nombre oficial; distinguir visitas, reuniones y actividades; revisar lista de instituciones; redactar aprendizajes; seleccionar fotos propias/autorizadas.
