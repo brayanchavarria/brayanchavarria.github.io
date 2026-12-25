@@ -1,0 +1,173 @@
+---
+// Visor de fotos con <dialog>. Sin JavaScript, cada foto se abre en su propio enlace.
+import { t } from '../../i18n/ui';
+import type { Lang } from '../../lib/content';
+
+interface Props {
+  lang: Lang;
+}
+
+const { viewer } = t(Astro.props.lang);
+---
+
+<dialog id="lightbox" aria-label={viewer.label}>
+  <div class="bar">
+    <p class="count" aria-live="polite"></p>
+    <button type="button" data-action="close" aria-label={viewer.close}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"></path></svg>
+    </button>
+  </div>
+  <div class="view"><img alt="" /></div>
+  <div class="bar bottom">
+    <button type="button" data-action="previous" aria-label={viewer.previous}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"></path></svg>
+    </button>
+    <p class="caption"></p>
+    <button type="button" data-action="next" aria-label={viewer.next}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"></path></svg>
+    </button>
+  </div>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('#lightbox')!;
+  const image = dialog.querySelector('img')!;
+  const photos = [...document.querySelectorAll<HTMLAnchorElement>('a.photo')];
+  let current = 0;
+
+  function show(index: number) {
+    current = (index + photos.length) % photos.length;
+    const photo = photos[current]!;
+    const alt = photo.querySelector('img')!.alt;
+    image.src = photo.href;
+    // El pie ya describe la foto; así no se lee dos veces.
+    dialog.querySelector('.caption')!.textContent = alt;
+    dialog.querySelector('.count')!.textContent = `${current + 1} / ${photos.length}`;
+  }
+
+  photos.forEach((photo, index) =>
+    photo.addEventListener('click', (event) => {
+      // Ctrl, Cmd o Mayús + clic siguen abriendo la foto en otra pestaña.
+      if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      show(index);
+      dialog.showModal();
+    }),
+  );
+
+  dialog.addEventListener('click', (event) => {
+    const target = event.target as Element;
+    const action = target.closest('button')?.dataset.action;
+    if (action === 'previous') show(current - 1);
+    else if (action === 'next') show(current + 1);
+    else if (action === 'close' || target.matches('.view')) dialog.close();
+  });
+
+  dialog.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  });
+
+  // Al cerrar, la página queda en la última foto vista.
+  dialog.addEventListener('close', () => {
+    image.removeAttribute('src');
+    photos[current]!.focus();
+  });
+</script>
+
+<style>
+  dialog {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: var(--charcoal);
+    color: var(--ivory);
+  }
+
+  dialog[open] {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+  }
+
+  :global(html:has(#lightbox[open])) {
+    overflow: hidden;
+  }
+
+  .view {
+    display: grid;
+    place-items: center;
+    min-height: 0;
+    padding-inline: 0.5rem;
+  }
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    min-height: 0;
+    border-radius: 0.5rem;
+    object-fit: contain;
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+
+  .count {
+    padding-left: 0.5rem;
+  }
+
+  /* Altura fija para que la foto no salte al cambiar de descripción */
+  .bottom {
+    min-height: 6.5rem;
+  }
+
+  .caption {
+    max-width: 44rem;
+    text-align: center;
+  }
+
+  button {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    border: 1px solid var(--sage);
+    border-radius: 50%;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: var(--forest);
+  }
+
+  button:focus-visible {
+    outline-color: var(--sand);
+  }
+
+  svg {
+    width: 1.4rem;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+</style>

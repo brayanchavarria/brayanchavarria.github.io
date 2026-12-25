@@ -2,7 +2,7 @@ import { defineConfig, fontProviders } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 // Incluido con Astro: es su procesador de Markdown por defecto.
 import { satteri } from '@astrojs/markdown-satteri';
-import { publicImages } from './src/lib/markdown-images.mjs';
+import { photoGalleries } from './src/lib/markdown-images.mjs';
 
 export default defineConfig({
   site: 'https://brayanchavarria.github.io',
@@ -16,7 +16,7 @@ export default defineConfig({
     processor: satteri({
       // Evita que dos guiones seguidos se conviertan en un guion largo.
       features: { smartPunctuation: false },
-      hastPlugins: [publicImages],
+      hastPlugins: [photoGalleries],
     }),
   },
   // Las fuentes se descargan al construir y se sirven desde el propio sitio.

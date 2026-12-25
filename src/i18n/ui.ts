@@ -16,6 +16,13 @@ const es = {
   period: 'Periodo',
   recognition: 'Reconocimiento',
   gallery: 'Galería',
+  contents: 'En esta página',
+  viewer: {
+    label: 'Visor de fotos',
+    close: 'Cerrar',
+    previous: 'Foto anterior',
+    next: 'Foto siguiente',
+  },
   nav: {
     home: 'Inicio',
     about: 'Sobre mí',

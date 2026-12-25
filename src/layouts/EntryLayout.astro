@@ -1,5 +1,8 @@
 ---
+import type { MarkdownHeading } from 'astro';
 import type { CollectionEntry } from 'astro:content';
+import Gallery from '../components/content/Gallery.astro';
+import Lightbox from '../components/content/Lightbox.astro';
 import Picture from '../components/content/Picture.astro';
 import { t } from '../i18n/ui';
 import { formatPeriod } from '../lib/content';
@@ -7,9 +10,10 @@ import BaseLayout from './BaseLayout.astro';
 
 interface Props {
   entry: CollectionEntry<'experiences'> | CollectionEntry<'research'>;
+  headings: MarkdownHeading[];
 }
 
-const { entry } = Astro.props;
+const { entry, headings } = Astro.props;
 const { data } = entry;
 const ui = t(data.lang);
 
@@ -29,11 +33,25 @@ const own: [string, string | undefined][] =
 const facts = [...own, [ui.period, data.period && formatPeriod(data.period, data.lang)] as const].filter(
   ([, value]) => value,
 );
+
+const sections = headings.filter(({ depth }) => depth === 2);
+const parent =
+  entry.collection === 'research'
+    ? { label: ui.nav.research, href: '/investigacion/' }
+    : { label: ui.highlightsTitle, href: '/trayectoria/' };
 ---
 
 <BaseLayout title={data.title} description={data.description} lang={data.lang} draft={data.draft}>
-  <article class="reading">
-    <h1>{data.title}</h1>
+  <article>
+    <header>
+      <div>
+        <a class="parent" href={parent.href}>{parent.label}</a>
+        <h1>{data.title}</h1>
+        <p>{data.description}</p>
+      </div>
+      {data.cover && <div class="cover"><Picture src={data.cover} alt={data.coverAlt ?? ''} eager /></div>}
+    </header>
+
     <dl>
       {facts.map(([label, value]) => (
         <div>
@@ -42,31 +60,75 @@ const facts = [...own, [ui.period, data.period && formatPeriod(data.period, data
         </div>
       ))}
     </dl>
-    {data.cover && <Picture src={data.cover} alt={data.coverAlt ?? ''} eager />}
-    <div class="prose"><slot /></div>
-    {data.gallery.length > 0 && (
-      <section>
-        <h2>{ui.gallery}</h2>
-        <div class="gallery">{data.gallery.map((photo) => <Picture {...photo} />)}</div>
-      </section>
+
+    {sections.length > 5 && (
+      <details>
+        <summary>{ui.contents}</summary>
+        <ul>{sections.map(({ slug, text }) => <li><a href={`#${slug}`}>{text}</a></li>)}</ul>
+      </details>
     )}
+
+    <div class="prose">
+      <slot />
+      {data.gallery.length > 0 && (
+        <Fragment>
+          <h2>{ui.gallery}</h2>
+          <Gallery photos={data.gallery} />
+        </Fragment>
+      )}
+    </div>
   </article>
+  <Lightbox lang={data.lang} />
 </BaseLayout>
 
 <style>
-  dl {
-    margin: 0 0 2rem;
-    padding-block: 1rem;
-    border-block: 1px solid var(--sage);
+  article {
+    max-width: 62rem;
+    margin-inline: auto;
   }
 
-  dl div {
+  header {
     display: grid;
-    gap: 0 1rem;
-    padding-block: 0.25rem;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .parent {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  h1 {
+    margin: 0.75rem 0 1rem;
+    font-size: clamp(1.9rem, 4vw, 2.75rem);
+  }
+
+  header p {
+    margin: 0;
+    font-size: 1.0625rem;
+  }
+
+  .cover :global(img) {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 1rem;
+    object-fit: cover;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: 1rem 2rem;
+    margin: 2.5rem 0 0;
+    padding: 1.25rem 1.5rem;
+    border-radius: 1rem;
+    background: var(--mist);
+    font-size: 1rem;
+    line-height: 1.5;
   }
 
   dt {
+    color: var(--forest);
     font-weight: 600;
   }
 
@@ -74,14 +136,36 @@ const facts = [...own, [ui.period, data.period && formatPeriod(data.period, data
     margin: 0;
   }
 
-  .gallery {
-    display: grid;
-    gap: 1.5rem;
+  details {
+    max-width: var(--reading);
+    margin: 2rem auto 0;
+    border-block: 1px solid var(--sage);
   }
 
-  @media (min-width: 40rem) {
-    dl div {
-      grid-template-columns: 9rem 1fr;
+  summary {
+    padding: 0.8rem 0;
+    color: var(--forest);
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0 0 1rem;
+    list-style: none;
+  }
+
+  li a {
+    display: block;
+    padding: 0.35rem 0;
+    line-height: 1.4;
+    text-decoration-color: transparent;
+  }
+
+  @media (min-width: 60rem) {
+    header {
+      grid-template-columns: 1.15fr 1fr;
+      gap: 3rem;
     }
   }
 </style>

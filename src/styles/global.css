@@ -66,31 +66,145 @@ img {
   margin-inline: auto;
 }
 
-/* Contenido que viene de los .md */
-.prose img {
-  width: auto;
-  max-height: 80vh;
-  margin: 2rem auto;
+/* Contenido que viene de los .md: texto en columna de lectura y galerías más anchas */
+.prose > * {
+  max-width: var(--reading);
+  margin-inline: auto;
+}
+
+.prose > .gallery {
+  max-width: none;
+}
+
+.prose h2 {
+  margin-top: 4rem;
+}
+
+.prose h2::before {
+  content: '';
+  display: block;
+  width: 3rem;
+  height: 4px;
+  margin-bottom: 1rem;
+  background: var(--sand);
+}
+
+.prose h3 {
+  margin-block: 2.5rem 0.75rem;
+  font-size: 1.35rem;
+}
+
+.prose li {
+  margin-block: 0.35rem;
+}
+
+.prose li::marker {
+  color: var(--forest);
+  font-weight: 600;
 }
 
 .prose table {
-  display: block;
-  overflow-x: auto;
+  width: 100%;
   border-collapse: collapse;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 .prose th,
 .prose td {
-  padding: 0.6rem 0.9rem;
-  border-bottom: 1px solid var(--sage);
+  padding: 0.6rem 0.9rem 0.6rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--sage) 55%, var(--ivory));
   text-align: left;
   vertical-align: top;
 }
 
+.prose th {
+  color: var(--forest);
+}
+
 .prose blockquote {
-  margin: 2rem 0;
   padding-left: 1.25rem;
   border-left: 3px solid var(--sand);
+}
+
+/* Galerías. En celular, dos columnas: las verticales ocupan una y las horizontales, dos. */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-flow: dense;
+  gap: 0.6rem;
+  margin-block: 2rem;
+}
+
+.gallery-row {
+  display: contents;
+}
+
+.photo {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  border-radius: 0.9rem;
+  background: var(--mist);
+  cursor: zoom-in;
+}
+
+.photo.wide {
+  grid-column: span 2;
+  aspect-ratio: 3 / 2;
+}
+
+.photo.lone {
+  grid-column: span 2;
+  justify-self: center;
+  width: calc(50% - 0.3rem);
+}
+
+.photo.lone:only-child {
+  width: 70%;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 35%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .photo img {
+    transition: scale 0.3s;
+  }
+
+  .photo:hover img {
+    scale: 1.03;
+  }
+}
+
+/* En pantallas anchas, filas completas con la misma altura */
+@media (min-width: 40rem) {
+  .gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-block: 2.5rem;
+  }
+
+  .gallery-row {
+    display: flex;
+    gap: 0.8rem;
+    width: min(100%, var(--units) * 20rem);
+    margin-inline: auto;
+  }
+
+  .gallery .photo {
+    flex: 1 1 0;
+    width: auto;
+  }
+
+  .gallery .photo.wide {
+    flex-grow: 2;
+  }
 }
 
 .skip-link {
