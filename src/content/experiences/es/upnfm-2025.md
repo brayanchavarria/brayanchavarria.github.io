@@ -17,13 +17,13 @@ featured: false
 draft: true
 lang: "es"
 translationKey: "upnfm-2025"
-cover: "/images/experiences/upnfm-2025/cover.webp"   # IMG-110: foto grupal en el escenario del evento
-coverAlt: ""              # pendiente de redactar y aprobar
+cover: "/images/experiences/upnfm-2025/cover.webp"   # IMG-110: ceremonia de clausura de la feria
+coverAlt: "Estudiantes y docentes en el escenario de la ceremonia de clausura de la feria, con las banderas de la Universidad Gerardo Barrios y de El Salvador."
 gallery:
   - src: "/images/experiences/upnfm-2025/presentation.webp"   # IMG-111: Brayan con el póster
-    alt: ""
-  - src: "/images/experiences/upnfm-2025/gallery-01.webp"     # IMG-112: foto grupal en exteriores
-    alt: ""
+    alt: "Brayan Chavarría sostiene el póster de su investigación sobre salud mental en el distrito de Sesori."
+  - src: "/images/experiences/upnfm-2025/gallery-01.webp"     # IMG-112: visita técnica en la Universidad Nacional Autónoma de Honduras (nombre por confirmar)
+    alt: "Grupo de estudiantes y docentes en las gradas de un estadio universitario durante una visita técnica en Honduras, con las banderas de El Salvador y Guatemala."
 links: []
 approval:
   factsVerified: false    # nombre, fechas y rol aportados por Brayan (2026-12-24); falta evidencia documental

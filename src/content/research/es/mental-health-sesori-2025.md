@@ -8,11 +8,11 @@ authors:                  # confirmados por Brayan, con consentimiento (2026-12-
   - "Esmeralda Isabel Cruz Roldán"
   - "Edgar Arnoldo Campillo Orellana"
   - "Francisca del Carmen Bonilla Argueta"
-  - "Brayan Audiel Chavarría Romero"   # forma del póster; confirmar cómo quieres aparecer
+  - "Brayan Audiel Chavarría Romero"   # nombre completo, confirmado por Brayan (2026-12-24)
 faculty:
   - name: "Laura Noemí Chavarría de Cócar"
-    role: "Maestra"      # rol exacto por confirmar (¿asesora del estudio?)
-role: ""                  # Tu rol en el estudio — pendiente
+    role: "Asesora"      # confirmado por Brayan (2026-12-24)
+role: "Uno de los autores"   # confirmado por Brayan (2026-12-24)
 year: 2025
 period:
   start: "2025-01"
@@ -37,7 +37,7 @@ draft: true
 lang: "es"
 translationKey: "mental-health-sesori-2025"
 cover: "/images/experiences/upnfm-2025/presentation.webp"   # reutiliza la foto con el póster (IMG-111); sin duplicar archivo
-coverAlt: ""
+coverAlt: "Brayan Chavarría sostiene el póster de su investigación sobre salud mental en el distrito de Sesori."
 gallery: []
 approval:
   factsVerified: false
@@ -58,7 +58,7 @@ La investigación surge como una respuesta académica y social ante las problem�
 
 ## Mi participación
 
-<!-- Pendiente: tu rol y responsabilidades en el estudio. -->
+<!-- Rol confirmado: uno de los autores. Texto de esta sección pendiente de redactar por Brayan (opcional). -->
 
 ## Resultados
 

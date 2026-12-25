@@ -48,14 +48,16 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Fechas: 23 al 27 de septiembre de 2025.
 - [x] Tipo de participación: representación de la Universidad Gerardo Barrios y de El Salvador; presentación del proyecto de investigación sobre salud mental en el distrito de Sesori.
 - [x] Texto descriptivo recibido — borrador en `src/content/experiences/es/upnfm-2025.md`.
-- [ ] Evidencia documental del nombre del evento (constancia, invitación o publicación oficial). El póster muestra el encabezado de la UPNFM y el logo de EXPOCIENCIA, pero no el nombre completo de la feria.
+- [x] Evidencia documental recibida (2026-12-24): diploma de participación otorgado por la UPNFM (Facultad de Ciencias de la Educación), fechado en Tegucigalpa el 25 de septiembre de 2025. **No se publica** (contiene firmas y sellos oficiales); se conserva fuera del repositorio.
+- [ ] Nombre del evento: el diploma dice **«Feria Interuniversitaria Internacional, Expociencia 2025»**, mientras que los textos actuales usan «Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil – UPNFM 2025». Decidir qué nombre usar en el sitio.
 - [x] Nombre de la universidad: **«Universidad Pedagógica Nacional Francisco Morazán»** (confirmado por Brayan, 2026-12-24). Corregido en los textos de UPNFM 2025 y de la investigación.
 - [x] Estudio presentado: «Diagnóstico del estado de salud mental y preferencias de acceso a la información de los habitantes del distrito de Sesori, municipio San Miguel Norte» (confirmado, 2026-12-24).
 - [x] Ciudad: Tegucigalpa, Honduras.
 - [ ] Aprobación del texto para publicar.
 - [x] Fotografías recibidas (2026-12-24): IMG-110 portada, IMG-111 con el póster, IMG-112 galería.
 - [x] Autoría y permiso de las fotos: tomadas por Brayan con su celular; publicación autorizada (confirmado, 2026-12-24).
-- [ ] Texto alternativo (alt) de las tres fotos en español.
+- [x] Texto alternativo en español de las tres fotos (redactado por Claude por encargo de Brayan, 2026-12-24); descripciones: IMG-110 ceremonia de clausura, IMG-112 visita técnica en la Universidad Nacional Autónoma de Honduras.
+- [ ] Confirmar el nombre de la universidad de la visita técnica (Brayan dijo «Universidad Autónoma de Honduras»; el nombre oficial habitual es «Universidad Nacional Autónoma de Honduras», UNAH).
 
 ### SUSI 2026 (parte de «Trayectoria destacada»)
 - [ ] Nombre oficial del programa e instituto.
@@ -105,8 +107,8 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Muestra: 390 participantes (población adulta del distrito de Sesori).
 - [x] Presentaciones: CIE-UGB (nacional) y Feria UPNFM 2025, Tegucigalpa (internacional).
 - [x] Autores (con consentimiento, confirmado por Brayan): Esmeralda Isabel Cruz Roldán, Edgar Arnoldo Campillo Orellana, Francisca del Carmen Bonilla Argueta y Brayan Audiel Chavarría Romero; docente: Laura Noemí Chavarría de Cócar.
-- [ ] Rol exacto de la maestra Laura Noemí Chavarría de Cócar (¿asesora?) y cómo quieres aparecer tú (nombre completo o «Brayan Chavarría»).
-- [ ] Tu rol en el estudio.
+- [x] Asesora: maestra Laura Noemí Chavarría de Cócar. Nombre de Brayan en la lista de autores: «Brayan Audiel Chavarría Romero» (2026-12-24).
+- [x] Rol de Brayan: uno de los autores (2026-12-24).
 - [ ] Resultados cuantitativos autorizados para publicación (el texto actual los describe solo de forma general).
 - [ ] Reconocimiento exacto (se mencionó segundo lugar, categoría Salud, CIE-UGB — el texto aportado no lo menciona; confirmar con evidencia).
 - [ ] Vínculo con el Semillero de Investigación UGB.
