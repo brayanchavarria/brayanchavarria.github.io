@@ -44,7 +44,7 @@ Evidencia recibida (2026-12-24): diploma de participación de la UPNFM, fechado 
 
 Certificado oficial recibido (2026-12-25, IMG-131): «Study of the U.S. Institute for Student Leaders on Civic Engagement at the Institute for Training and Development», 3 de julio al 7 de agosto de 2026.
 
-Pendiente: los puntos de la sección 19 del borrador (actividades y facilitadores, sede principal y cronología, detalles del servicio comunitario, familia anfitriona, compañeros, aprendizajes específicos). Las 75 fotografías en uso ya tienen permisos, selección y textos alternativos cerrados (2026-12-25).
+Pendiente: los detalles opcionales listados en `CONTENT_GAPS.md` (actividades y facilitadores, sede principal y cronología, detalles del servicio comunitario, familia anfitriona, compañeros, aprendizajes específicos). Las 75 fotografías en uso ya tienen permisos, selección y textos alternativos cerrados (2026-12-25).
 
 ## Liderazgo y voluntariado
 - AIESEC: verificar fechas, nombres oficiales de roles y responsabilidades.

@@ -65,7 +65,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Temática: Participación Ciudadana.
 - [x] Lista de lugares e instituciones revisada por Brayan (tabla de la sección 16 del borrador).
 - [x] Aprendizajes generales (secciones 14, 15 y 18 del borrador).
-- [ ] `description` breve para tarjetas y buscadores.
+- [x] `description` breve para tarjetas y buscadores (texto de Brayan, 2026-12-25).
 - [x] Certificado oficial (IMG-131): confirma el nombre oficial «Study of the U.S. Institute for Student Leaders on Civic Engagement at the Institute for Training and Development» y las fechas. Datos marcados como verificados y publicación autorizada (Brayan, 2026-12-25).
 - [x] Fotografías recibidas (2026-12-25): 75 imágenes en uso, en WebP y sin metadatos (IMG-010 e IMG-131 a IMG-207; IMG-162, IMG-179 e IMG-202 retiradas por decisión de Brayan).
 - [x] Familia anfitriona: autorización por correo electrónico para IMG-200 e IMG-201 (confirmado por Brayan, 2026-12-25).
@@ -73,8 +73,9 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Selección cerrada (2026-12-25): se conserva `session-01`; `service-01` pasó a `lorraines-soup-kitchen-03`; de UMass Amherst solo se usa la foto del letrero.
 - [x] Permisos: Brayan confirmó la autorización de las personas que aparecen en todas las fotos en uso (2026-12-25).
 - [x] Fotos enlazadas en su sección, con textos alternativos en primera persona.
-- [ ] Autoría de las fotos y traducción de los textos alternativos al inglés.
-- [ ] Pendientes de la sección 19 del borrador:
+- [x] Autoría de las fotos: Brayan Chavarría (archivo personal); dato interno, sin crédito visible en la página (2026-12-25).
+- [ ] Traducción de los textos alternativos al inglés.
+- [ ] Detalles opcionales para ampliar el texto (antes en la sección 19 del borrador):
   - [ ] Nombre oficial de cada actividad académica, conferencia, taller y debate.
   - [ ] Facilitadores, docentes y conferencistas.
   - [ ] Sede principal del programa y fechas de estancia en cada lugar.
@@ -89,7 +90,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
   - [ ] Momentos personales especialmente significativos.
   - [ ] Aprendizajes específicos de las sesiones de Participación Ciudadana.
   - [ ] Reconocimientos, certificados y materiales recibidos al finalizar.
-- [ ] Antes de publicar: retirar la sección 19 del texto público (es una nota interna).
+- [x] Sección 19 retirada del texto público (2026-12-25).
 
 ### AIESEC
 - [ ] Nombre oficial de cada rol, comité/sede y periodo.
