@@ -48,7 +48,7 @@ gallery:
   - src: "/images/research/mental-health-sesori-2025/award.webp"          # IMG-073
     alt: "Sonrío con el diploma de segundo lugar del Concurso de Investigación Estudiantil (CIE-UGB) en las manos."
   - src: "/images/research/mental-health-sesori-2025/gallery-01.webp"     # IMG-074
-    alt: "Con mi equipo en el 4.º Concurso de Investigación Estudiantil (CIE-UGB), con el diploma de segundo lugar."
+    alt: "Con mi equipo y la Lic. Laura Noemí Chavarría de Cócar, nuestra asesora, al recibir el segundo lugar en el CIE-UGB."
 approval:
   factsVerified: true     # confirmado por Brayan el 2026-12-25
   coauthorsConsent: true  # confirmado por Brayan (2026-12-24)

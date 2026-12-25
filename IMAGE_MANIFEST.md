@@ -34,8 +34,8 @@ Convenciones de nombre y formato: ver `NAMING_CONVENTIONS.md`.
 
 | ID | Archivo | Carpeta | Uso | Obligatoria | Estado |
 |---|---|---|---|---|---|
-| IMG-001 | `brayan-portrait.webp` | `public/images/profile/` | Inicio (foto principal) | Sí | Pendiente de selección |
-| IMG-002 | `brayan-about.webp` | `public/images/profile/` | Página *Sobre mí* | Recomendada | Pendiente de selección |
+| IMG-001 | `brayan-portrait.webp` | `public/images/profile/` | Inicio y *Sobre mí*: retrato sin fondo (transparente); el fondo se compone con CSS | Sí | Aprobada para publicar (aportada por Brayan, 2026-12-25) |
+| IMG-002 | *(reutilizar)* `brayan-portrait.webp` | `public/images/profile/` | Página *Sobre mí*: se reutiliza IMG-001, sin duplicar | Recomendada | Disponible (IMG-001 aprobada) |
 
 ### Página «Sobre mí» - `public/images/profile/`
 
@@ -43,7 +43,7 @@ Fotografías que podrían acompañar la biografía (`src/content/profile/es/sobr
 
 | ID | Archivo | Carpeta | Bloque / párrafo | Qué podría mostrar | Obligatoria | Precauciones | Estado |
 |---|---|---|---|---|---|---|---|
-| IMG-002 | `brayan-about.webp` | `public/images/profile/` | 00 Introducción (P1) | Retrato de Brayan, distinto al de inicio si es posible | Sí | - | Pendiente de selección |
+| IMG-002 | *(reutilizar)* `brayan-portrait.webp` | `public/images/profile/` | 00 Introducción (P1) | Mismo retrato sin fondo del inicio (IMG-001) | Sí | - | Disponible (IMG-001 aprobada) |
 | IMG-101 | `about-school.webp` | `public/images/profile/` | 01 Origen y formación (P2) | Etapa escolar o graduación de bachillerato | Opcional | Compañeros identificables o menores en la foto | Pendiente de selección |
 | IMG-102 | `about-oportunidades.webp` | `public/images/profile/` | 01 Programa Oportunidades (P3) | Brayan en actividad del Programa Oportunidades / FGK | Opcional | Permiso de la Fundación para uso de su marca o eventos | Pendiente de selección |
 | IMG-103 | `about-growth.webp` | `public/images/profile/` | 02 Evolución personal (P4-P5) | Brayan participando o hablando en una actividad (proyecto, curso, voluntariado u organización) | Opcional | Terceros identificables | Pendiente de selección |
@@ -163,7 +163,7 @@ Fotografías que podrían acompañar la biografía (`src/content/profile/es/sobr
 | IMG-071 | `presentation.webp` | `public/images/research/mental-health-sesori-2025/` | Equipo de investigación con el póster y el diploma en el CIE-UGB (correos del póster difuminados) | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
 | IMG-072 | `poster.webp` | `public/images/research/mental-health-sesori-2025/` | Archivo digital del póster (si es publicable y los coautores lo autorizan) | Opcional | Pendiente de selección |
 | IMG-073 | `award.webp` | `public/images/research/mental-health-sesori-2025/` | Brayan con el diploma de segundo lugar, categoría Ciencias de la Salud (CIE-UGB, 18 de junio de 2025) | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
-| IMG-074 | `gallery-01.webp` | `public/images/research/mental-health-sesori-2025/` | Grupo de cinco personas en el CIE-UGB, con el diploma de segundo lugar | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
+| IMG-074 | `gallery-01.webp` | `public/images/research/mental-health-sesori-2025/` | Equipo de investigación con la Lic. Laura Noemí Chavarría de Cócar, docente asesora (blusa azul con flores), y el diploma de segundo lugar en el CIE-UGB | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
 | IMG-080 | `cover.webp` | `public/images/research/psychology-study-2026/` | Portada investigación 2026 | Sí | Pendiente de selección |
 | IMG-081 | `presentation.webp` | `public/images/research/psychology-study-2026/` | Exposición del estudio | Opcional | Pendiente de selección |
 | IMG-082 | `poster.webp` | `public/images/research/psychology-study-2026/` | Póster académico | Opcional | Pendiente de selección |
@@ -190,8 +190,8 @@ Sin imágenes previstas hasta definir los primeros artículos. Cada artículo us
 
 | ID | Archivo | Carpeta | Descripción | Autoría | Permiso | Personas identificables | Menores | Alt ES | Alt EN | Estado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| IMG-001 | `brayan-portrait.webp` | `profile/` | | | | | | | | Pendiente de selección |
-| IMG-002 | `brayan-about.webp` | `profile/` | | | | | | | | Pendiente de selección |
+| IMG-001 | `brayan-portrait.webp` | `profile/` | Retrato de Brayan con traje gris, recortado sin fondo. No añadir fondo fijo al archivo | Brayan Chavarría (archivo personal) | Propia | No, aparte de Brayan | No | Retrato mío con traje gris y corbata negra, sonriendo a la cámara. | Pendiente (traducción) | Aprobada para publicar |
+| IMG-002 | (reutiliza IMG-001) | `profile/` | Ver IMG-001 | | | | | | | Disponible (IMG-001 aprobada) |
 | IMG-101 | `about-school.webp` | `profile/` | | | | | | | | Pendiente de selección |
 | IMG-102 | `about-oportunidades.webp` | `profile/` | | | | | | | | Pendiente de selección |
 | IMG-103 | `about-growth.webp` | `profile/` | | | | | | | | Pendiente de selección |
@@ -284,9 +284,9 @@ Sin imágenes previstas hasta definir los primeros artículos. Cada artículo us
 | IMG-112 | `gallery-01.webp` | `experiences/upnfm-2025/` | Visita técnica (Universidad Nacional Autónoma de Honduras): grupo en las gradas de un estadio con banderas de El Salvador y Guatemala | Brayan Chavarría (celular) | Propia; personas del grupo y coautores con autorización (confirmado por Brayan, 2026-12-24) | Sí (grupo de unas 15 personas) | Por confirmar | Con estudiantes y docentes en las gradas del estadio durante la visita técnica a la Universidad Nacional Autónoma de Honduras, con las banderas de El Salvador y Guatemala. | Pendiente (traducción) | Aprobada para publicar |
 | IMG-113 | `diploma.webp` | `experiences/upnfm-2025/` | Diploma de participación, fechado en Tegucigalpa el 25 de septiembre de 2025 | UPNFM (documento); digitalización aportada por Brayan | Publicación autorizada (confirmado por Brayan, 2026-12-24) | Contiene firmas y sellos oficiales | No | Diploma de participación que me otorgó la Universidad Pedagógica Nacional Francisco Morazán en la Feria Interuniversitaria Internacional Expociencia 2025. | Pendiente (traducción) | Aprobada para publicar |
 | IMG-070 | (reutiliza IMG-111) | `experiences/upnfm-2025/` | Ver IMG-111 | | | | | | | Depende de IMG-111 |
-| IMG-071 | `presentation.webp` | `research/mental-health-sesori-2025/` | Equipo de investigación con el póster y el diploma en el CIE-UGB (correos del póster difuminados) | Por confirmar | Autorizada por las personas y la universidad (confirmado por Brayan, 2026-12-25) | Sí (con autorización) | No | Con mi equipo de investigación, junto a nuestro póster y el diploma de segundo lugar en el CIE-UGB. | Pendiente (traducción) | Aprobada para publicar |
-| IMG-073 | `award.webp` | `research/mental-health-sesori-2025/` | Brayan con el diploma de segundo lugar, categoría Ciencias de la Salud (CIE-UGB, 18 de junio de 2025) | Por confirmar | Autorizada por las personas y la universidad (confirmado por Brayan, 2026-12-25) | No, aparte de Brayan | No | Sonrío con el diploma de segundo lugar del Concurso de Investigación Estudiantil (CIE-UGB) en las manos. | Pendiente (traducción) | Aprobada para publicar |
-| IMG-074 | `gallery-01.webp` | `research/mental-health-sesori-2025/` | Grupo de cinco personas en el CIE-UGB, con el diploma de segundo lugar | Por confirmar | Autorizada por las personas y la universidad (confirmado por Brayan, 2026-12-25) | Sí (con autorización) | No | Con mi equipo en el 4.º Concurso de Investigación Estudiantil (CIE-UGB), con el diploma de segundo lugar. | Pendiente (traducción) | Aprobada para publicar |
+| IMG-071 | `presentation.webp` | `research/mental-health-sesori-2025/` | Equipo de investigación con el póster y el diploma en el CIE-UGB (correos del póster difuminados) | Brayan Chavarría (celular) | Autorizada por las personas y la universidad (confirmado por Brayan, 2026-12-25) | Sí (con autorización) | No | Con mi equipo de investigación, junto a nuestro póster y el diploma de segundo lugar en el CIE-UGB. | Pendiente (traducción) | Aprobada para publicar |
+| IMG-073 | `award.webp` | `research/mental-health-sesori-2025/` | Brayan con el diploma de segundo lugar, categoría Ciencias de la Salud (CIE-UGB, 18 de junio de 2025) | Brayan Chavarría (celular) | Autorizada por las personas y la universidad (confirmado por Brayan, 2026-12-25) | No, aparte de Brayan | No | Sonrío con el diploma de segundo lugar del Concurso de Investigación Estudiantil (CIE-UGB) en las manos. | Pendiente (traducción) | Aprobada para publicar |
+| IMG-074 | `gallery-01.webp` | `research/mental-health-sesori-2025/` | Equipo de investigación con la Lic. Laura Noemí Chavarría de Cócar, docente asesora (blusa azul con flores), y el diploma de segundo lugar en el CIE-UGB | Brayan Chavarría (celular) | Autorizada por las personas y la universidad (confirmado por Brayan, 2026-12-25) | Sí (con autorización) | No | Con mi equipo y la Lic. Laura Noemí Chavarría de Cócar, nuestra asesora, al recibir el segundo lugar en el CIE-UGB. | Pendiente (traducción) | Aprobada para publicar |
 | IMG-080 | `cover.webp` | `research/psychology-study-2026/` | | | | | | | | Pendiente de selección |
 | IMG-090 | `cover.webp` | `projects/chibi-animation/` | | | | | | | | Pendiente de selección |
 

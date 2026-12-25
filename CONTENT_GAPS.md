@@ -18,7 +18,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 
 ## 1. Inicio
 
-- [ ] Fotografía principal (IMG-001).
+- [x] Fotografía principal (IMG-001): retrato sin fondo recibido el 2026-12-25.
 - [ ] Frase de presentación / titular (redactada o aprobada por Brayan).
 - [ ] Qué experiencias, proyectos e investigaciones destacar (`featured`).
 
@@ -38,7 +38,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [ ] Otras formaciones o certificaciones que quieras incluir (nombre, institución, fecha).
 - [ ] Idiomas y nivel, si deseas mostrarlos.
 - [ ] Habilidades técnicas y creativas que quieras listar (solo las que puedas respaldar).
-- [ ] Fotografía secundaria (IMG-002).
+- [x] Fotografía de «Sobre mí» (IMG-002): se reutiliza el retrato IMG-001 (2026-12-25).
 
 ## 3. Experiencias
 
