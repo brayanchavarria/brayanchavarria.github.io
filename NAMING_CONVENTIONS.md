@@ -31,7 +31,7 @@ Convención única para todos los recursos del portafolio. Complementa la secci�
 | Experiencias | `save-the-children` | Nombre del programa |
 | Experiencias | `semillero-ugb` | Nombre oficial |
 | Experiencias | `upnfm-2025` | Nombre completo de la universidad (Trayectoria destacada) |
-| Investigación | `health-study-2025` | Título real del estudio |
+| Investigación | `mental-health-sesori-2025` | Antes `health-study-2025`; título confirmado (ver entrada de investigación) |
 | Investigación | `psychology-study-2026` | Título real del estudio |
 | Proyectos | `chibi-animation` | Nombre real del proyecto |
 
@@ -55,8 +55,8 @@ public/images/{seccion}/{slug}/{descriptor}-{NN}.{ext}
 | `cover` | Imagen principal de la tarjeta y cabecera. Una por slug. | `experiences/susi-2026/cover.webp` |
 | `gallery-NN` | Galería ordenada | `experiences/aflatoun/gallery-01.webp` |
 | `activity-NN` | Actividades (voluntariado, talleres) | `experiences/save-the-children/activity-01.webp` |
-| `presentation` | Exposición o ponencia | `research/health-study-2025/presentation.webp` |
-| `poster` | Póster o cartel académico | `research/health-study-2025/poster.webp` |
+| `presentation` | Exposición o ponencia | `research/mental-health-sesori-2025/presentation.webp` |
+| `poster` | Póster o cartel académico | `research/mental-health-sesori-2025/poster.webp` |
 | `award` | Fotografía de reconocimiento | `research/psychology-study-2026/award.webp` |
 | `screenshot-NN` | Capturas de proyectos digitales | `projects/chibi-animation/screenshot-01.webp` |
 | `{lugar}` | Lugar concreto, cuando aporte contexto | `experiences/susi-2026/amherst-campus.webp` |
@@ -80,7 +80,7 @@ public/documents/{tipo}/{slug}-{documento}-{lang}.pdf
 | Tipo | Ejemplo |
 |---|---|
 | `cv` | `cv/brayan-chavarria-cv-es.pdf`, `cv/brayan-chavarria-cv-en.pdf` |
-| `research` | `research/health-study-2025-poster-es.pdf`, `research/psychology-study-2026-abstract-es.pdf` |
+| `research` | `research/mental-health-sesori-2025-poster-es.pdf`, `research/psychology-study-2026-abstract-es.pdf` |
 
 - `{lang}`: `es` o `en`. Omitir solo si el documento no depende del idioma.
 - Antes de publicar: revisar metadatos del PDF (autor, ruta local, comentarios) y retirar datos privados.

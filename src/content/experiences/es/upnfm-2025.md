@@ -12,14 +12,18 @@ period:
   start: "2025-09-23"
   end: "2025-09-27"
 year: 2025
-relatedResearch: ""       # slug del estudio presentado (salud mental en el distrito de Sesori) — pendiente de confirmar
+relatedResearch: "mental-health-sesori-2025"   # confirmado por Brayan (2026-12-24)
 featured: false
 draft: true
 lang: "es"
 translationKey: "upnfm-2025"
-cover: ""                 # /images/experiences/upnfm-2025/cover.webp
-coverAlt: ""
-gallery: []
+cover: "/images/experiences/upnfm-2025/cover.webp"   # IMG-110: foto grupal en el escenario del evento
+coverAlt: ""              # pendiente de redactar y aprobar
+gallery:
+  - src: "/images/experiences/upnfm-2025/presentation.webp"   # IMG-111: Brayan con el póster
+    alt: ""
+  - src: "/images/experiences/upnfm-2025/gallery-01.webp"     # IMG-112: foto grupal en exteriores
+    alt: ""
 links: []
 approval:
   factsVerified: false    # nombre, fechas y rol aportados por Brayan (2026-12-24); falta evidencia documental

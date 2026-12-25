@@ -48,11 +48,14 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Fechas: 23 al 27 de septiembre de 2025.
 - [x] Tipo de participación: representación de la Universidad Gerardo Barrios y de El Salvador; presentación del proyecto de investigación sobre salud mental en el distrito de Sesori.
 - [x] Texto descriptivo recibido — borrador en `src/content/experiences/es/upnfm-2025.md`.
-- [ ] Evidencia documental del nombre oficial (constancia, invitación o publicación oficial).
-- [ ] Nombre completo de la universidad: el texto dice «Universidad Nacional Pedagógica Francisco Morazán»; la sigla UPNFM corresponde a «Universidad Pedagógica Nacional Francisco Morazán». Confirmar cuál usar.
-- [ ] Confirmar qué estudio se presentó: el inventario describe Investigación 2025 como «estudio relacionado con salud» y la de 2026 como vinculada con Psicología; el proyecto presentado es sobre salud mental en Sesori.
+- [ ] Evidencia documental del nombre del evento (constancia, invitación o publicación oficial). El póster muestra el encabezado de la UPNFM y el logo de EXPOCIENCIA, pero no el nombre completo de la feria.
+- [ ] Nombre completo de la universidad: los textos aportados dicen «Universidad Nacional Pedagógica Francisco Morazán», pero el encabezado del póster dice **«Universidad Pedagógica Nacional Francisco Morazán»**. Recomendado: corregir los textos a la forma del póster. Pendiente de la decisión de Brayan.
+- [x] Estudio presentado: «Diagnóstico del Estado de Salud Mental y las Preferencias de Acceso a la Información en el Distrito de Sesori…» (confirmado, 2026-12-24).
+- [x] Ciudad: Tegucigalpa, Honduras.
 - [ ] Aprobación del texto para publicar.
-- [ ] Fotografías (IMG-110, IMG-111) y documentos publicables.
+- [x] Fotografías recibidas (2026-12-24): IMG-110 portada, IMG-111 con el póster, IMG-112 galería.
+- [ ] Permiso de publicación de las fotos grupales (IMG-110 e IMG-112: unas 15 personas identificables cada una) y autoría de las fotos.
+- [ ] Texto alternativo (alt) de las tres fotos en español.
 
 ### SUSI 2026 (parte de «Trayectoria destacada»)
 - [ ] Nombre oficial del programa e instituto.
@@ -94,17 +97,21 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 
 ## 4. Investigación
 
-### Investigación 2025 (área de salud — provisional)
-- [ ] Título oficial.
-- [ ] Autores y asesor, y su consentimiento para ser nombrados.
-- [ ] Tu rol.
-- [ ] Metodología e instrumento.
-- [ ] Tamaño de muestra publicable (se mencionaron 390 encuestas — confirmar).
-- [ ] Resultados autorizados para publicación.
-- [ ] Reconocimiento exacto (se mencionó segundo lugar, categoría Salud, CIE-UGB — confirmar nombre del evento, categoría y año).
-- [ ] Participación en EXPOCIENCIA 2025, Honduras — mismo evento que la participación en la UPNFM (confirmado, 2026-12-24). Pendiente: nombre oficial exacto con evidencia documental y tipo de participación (ver «Trayectoria destacada»).
-- [ ] Evidencia de respaldo (constancia, diploma, publicación).
-- [ ] Documentos publicables (póster, resumen) y fotografías (IMG-070 a IMG-073).
+### Investigación 2025 — Salud mental en Sesori (`mental-health-sesori-2025`)
+- [x] Título — recibido el 2026-12-24. Borrador: `src/content/research/es/mental-health-sesori-2025.md`.
+- [ ] Título: el póster usa una forma distinta («Estado de Salud Mental y Preferencias de Acceso a Información en la Población del Distrito de Sesori…»). Confirmar cuál es el oficial.
+- [x] Periodo: enero – junio de 2025.
+- [x] Metodología e instrumento: cuantitativo, exploratorio y descriptivo; cuestionarios estructurados digitales y presenciales.
+- [x] Muestra: 390 participantes (población adulta del distrito de Sesori).
+- [x] Presentaciones: CIE-UGB (nacional) y Feria UPNFM 2025, Tegucigalpa (internacional).
+- [ ] Autores y asesor, y su consentimiento para ser nombrados (el póster lista cuatro autores).
+- [ ] Tu rol en el estudio.
+- [ ] Resultados cuantitativos autorizados para publicación (el texto actual los describe solo de forma general).
+- [ ] Reconocimiento exacto (se mencionó segundo lugar, categoría Salud, CIE-UGB — el texto aportado no lo menciona; confirmar con evidencia).
+- [ ] Vínculo con el Semillero de Investigación UGB.
+- [ ] Revisar el tratamiento de la mención a casos de suicidio (tono y forma de presentación).
+- [ ] Documentos publicables (póster digital, resumen).
+- [x] Portada: se reutiliza la foto con el póster (IMG-111).
 
 ### Investigación 2026 (vinculada con Psicología UGB — provisional)
 - [ ] Título oficial.
