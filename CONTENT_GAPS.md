@@ -25,7 +25,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Datos del bloque verde: 21 años, 7.º ciclo en la UGB, trayectoria 2023-2027 (Brayan, 2026-12-25).
 - [ ] Frase de presentación / titular (redactada o aprobada por Brayan).
 - [ ] Qué experiencias, proyectos e investigaciones destacar (`featured`).
-- [ ] Textos de la banda arena y de las tres tarjetas: propuestos el 2026-12-25 en `src/i18n/ui.ts`, por aprobar.
+- [x] Textos de la banda arena y de las tres tarjetas: definidos por Brayan el 2026-12-25, en `src/i18n/ui.ts`.
 - [ ] Datos públicos para «Contacto» (correo, LinkedIn u otros).
 
 ## 2. Sobre mí

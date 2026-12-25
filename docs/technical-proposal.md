@@ -1,6 +1,6 @@
 # Propuesta técnica - Astro y GitHub Pages
 
-Estado: **aprobada por Brayan el 2026-12-25**. Etapa 1 (base) implementada en local. Etapa 2 (portada) construida, con textos por aprobar. Las demás, pendientes.
+Estado: **aprobada por Brayan el 2026-12-25**. Etapa 1 (base) implementada en local. Etapa 2 (portada) construida, en revisión final. Las demás, pendientes.
 Cada etapa empieza solo con la aprobación de Brayan.
 
 ## 1. Versiones y dependencias

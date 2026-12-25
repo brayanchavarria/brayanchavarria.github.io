@@ -39,20 +39,22 @@ const es = {
       community: 'Tecnología & Comunidad',
       service: 'Trayectoria & Servicio',
     },
-    // Banda y tarjetas: propuesta del 2026-12-25, pendiente de aprobación de Brayan.
+    // Banda y tarjetas: textos definidos por Brayan el 2026-12-25.
     pause: 'Pausar movimiento',
     play: 'Reanudar movimiento',
     band: [
-      'Estudio sistemas y redes',
-      'Me formo en ciberseguridad',
-      'Investigo sobre salud mental',
-      'Creo diseño gráfico',
-      'Hago voluntariado',
-      'Viví SUSI 2026',
-      'Soy de Sesori',
+      'Ingeniería en Sistemas',
+      'Ciberseguridad',
+      'Investigación',
+      'Diseño Gráfico',
+      'Voluntariado',
+      'Servicio Comunitario',
+      'SUSI 2026',
+      'AIESEC en El Salvador',
+      'UGB',
     ],
     cardsKicker: 'Trayectoria destacada & Proyectos',
-    cardsTitle: 'Iniciativas que marcan el camino',
+    cardsTitle: 'Lo que hago',
     cards: [
       {
         icon: 'code',
