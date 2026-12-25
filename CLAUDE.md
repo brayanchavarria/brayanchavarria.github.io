@@ -28,9 +28,9 @@ Use exactly:
 Editorial + technological: clear hierarchy, whitespace, real photography, restrained interface details and subtle motion. Do not create a generic developer dashboard or use stock photos to represent Brayan's personal experiences.
 
 ## Technical rules
-- Proposed stack: Astro + TypeScript + Tailwind CSS if appropriate.
+- Stack: Astro + TypeScript + Markdown. Plain CSS with custom properties for the Forest Editorial palette; no Tailwind CSS (decided 2026-12-24).
 - Verify current official documentation and installed versions before configuring.
-- Use Markdown/MDX for authored content.
+- Use plain Markdown for authored content; no MDX (decided 2026-12-24).
 - Generate a static site suitable for GitHub Pages.
 - Do not add a database, authentication, comments or backend without a clear requirement.
 - Optimize images and use descriptive paths under `public/images/`.

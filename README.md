@@ -4,7 +4,7 @@ Portafolio personal, académico, tecnológico y creativo.
 
 - Identidad: Forest Editorial
 - Idiomas: español e inglés
-- Stack propuesto: Astro + TypeScript + Tailwind CSS (validar antes de instalar)
+- Stack: Astro + TypeScript + Markdown, con CSS propio (sin Tailwind CSS ni MDX; decisión del 2026-12-24)
 - Publicación prevista: GitHub Pages
 - URL prevista: https://brayanchavarria.github.io
 
