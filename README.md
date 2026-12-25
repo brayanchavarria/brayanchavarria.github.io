@@ -1,4 +1,4 @@
-# Brayan Chavarría — Personal Portfolio
+# Brayan Chavarría - Personal Portfolio
 
 Portafolio personal, académico, tecnológico y creativo.
 

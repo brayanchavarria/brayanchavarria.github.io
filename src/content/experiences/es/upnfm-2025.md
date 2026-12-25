@@ -1,6 +1,6 @@
 ---
-title: "Participación en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil – UPNFM 2025"
-description: "Representación de la Universidad Gerardo Barrios y de El Salvador en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil 2025, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Honduras."
+title: "Participación en la Feria Interuniversitaria Internacional Expociencia 2025"
+description: "Representación de la Universidad Gerardo Barrios y de El Salvador en la Feria Interuniversitaria Internacional Expociencia 2025, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Honduras."
 category: "experiences"
 subcategory: "international"
 highlight: true           # aparece en «Trayectoria destacada»
@@ -18,15 +18,17 @@ draft: true
 lang: "es"
 translationKey: "upnfm-2025"
 cover: "/images/experiences/upnfm-2025/cover.webp"   # IMG-110: ceremonia de clausura de la feria
-coverAlt: "Estudiantes y docentes en el escenario de la ceremonia de clausura de la feria, con las banderas de la Universidad Gerardo Barrios y de El Salvador."
+coverAlt: "Con compañeros y docentes en el escenario de la ceremonia de clausura de la feria, sosteniendo las banderas de la Universidad Gerardo Barrios y de El Salvador."
 gallery:
   - src: "/images/experiences/upnfm-2025/presentation.webp"   # IMG-111: Brayan con el póster
-    alt: "Brayan Chavarría sostiene el póster de su investigación sobre salud mental en el distrito de Sesori."
-  - src: "/images/experiences/upnfm-2025/gallery-01.webp"     # IMG-112: visita técnica en la Universidad Nacional Autónoma de Honduras (nombre por confirmar)
-    alt: "Grupo de estudiantes y docentes en las gradas de un estadio universitario durante una visita técnica en Honduras, con las banderas de El Salvador y Guatemala."
+    alt: "Sostengo el póster de nuestra investigación sobre salud mental en el distrito de Sesori."
+  - src: "/images/experiences/upnfm-2025/gallery-01.webp"     # IMG-112: visita técnica en la Universidad Nacional Autónoma de Honduras
+    alt: "Con estudiantes y docentes en las gradas del estadio durante la visita técnica a la Universidad Nacional Autónoma de Honduras, con las banderas de El Salvador y Guatemala."
+  - src: "/images/experiences/upnfm-2025/diploma.webp"        # IMG-113: diploma de participación (publicación autorizada)
+    alt: "Diploma de participación que me otorgó la Universidad Pedagógica Nacional Francisco Morazán en la Feria Interuniversitaria Internacional Expociencia 2025."
 links: []
 approval:
-  factsVerified: false    # nombre, fechas y rol aportados por Brayan (2026-12-24); falta evidencia documental
+  factsVerified: true     # respaldado por el diploma de participación (25 de septiembre de 2025)
   textApproved: false
   imagesApproved: false
   translationReviewed: false
@@ -35,7 +37,7 @@ source: "Texto aportado por Brayan Chavarría el 2026-12-24. Único cambio aprob
 
 ## Contexto
 
-Representación de la Universidad Gerardo Barrios y de El Salvador en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil 2025, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Honduras.
+Representación de la Universidad Gerardo Barrios y de El Salvador en la Feria Interuniversitaria Internacional Expociencia 2025, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Honduras.
 
 ## Mi participación
 

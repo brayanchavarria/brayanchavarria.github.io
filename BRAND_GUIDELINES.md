@@ -1,4 +1,4 @@
-# Brand Guidelines — Forest Editorial
+# Brand Guidelines - Forest Editorial
 
 ## Identidad
 **Marca:** Brayan Chavarría  
@@ -48,6 +48,9 @@ Ejemplos:
 
 ## Tono editorial
 Profesional, cercano, claro y honesto. Diferenciar participación, colaboración, coordinación y liderazgo. No exagerar habilidades ni resultados.
+
+- Escribir en **primera persona**, como un blog personal, incluidos los textos alternativos de las fotos (decisión del 2026-12-24).
+- **No usar guiones largos ni semilargos** (raya). Usar solo el guion normal (-) o reformular con comas o dos puntos (decisión del 2026-12-24).
 
 ## Bilingüismo
 Español como idioma inicial y fuente de referencia. Inglés con traducción revisada. Mantener nombres oficiales, fechas y cifras consistentes. No publicar traducciones sin revisión.

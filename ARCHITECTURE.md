@@ -1,4 +1,4 @@
-# Architecture — Brayan Chavarría Portfolio
+# Architecture - Brayan Chavarría Portfolio
 
 ## Objetivo
 Sitio estático, bilingüe y basado en contenido, mantenido en GitHub y publicado mediante GitHub Pages. No requiere inicialmente base de datos ni servidor propio.
@@ -29,7 +29,7 @@ Las traducciones deben ser equivalentes y revisadas. Si una traducción no exist
 7. Blog
 8. Contacto
 
-**Trayectoria destacada** (decisión del 2026-12-24): sección propia de la navegación principal, nombre de lo que antes se pensaba como «experiencias internacionales». Agrupará SUSI 2026, la participación en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras) — que corresponde a EXPOCIENCIA 2025 — y futuras participaciones.
+**Trayectoria destacada** (decisión del 2026-12-24): sección propia de la navegación principal, nombre de lo que antes se pensaba como «experiencias internacionales». Agrupará SUSI 2026, la Feria Interuniversitaria Internacional Expociencia 2025 en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras) y futuras participaciones.
 - En la barra superior puede mostrarse abreviada como **«Trayectoria»** para cuidar el espacio; el título de la sección y de la página sigue siendo **«Trayectoria destacada»**.
 - Las entradas pueden vivir en sus colecciones de origen (`experiences`, `research`) y enlazarse desde esta sección, sin duplicar contenido.
 

@@ -25,11 +25,11 @@ results: []               # Resultados cuantitativos del póster: publicar solo 
 presentedAt:
   - event: "Concurso de Investigación Estudiantil de la Universidad Gerardo Barrios (CIE-UGB)"
     scope: "nacional"
-  - event: "Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil – UPNFM 2025"
+  - event: "Feria Interuniversitaria Internacional Expociencia 2025"
     scope: "internacional"
     location: "Tegucigalpa, Honduras"
     related: "upnfm-2025"   # entrada en «Trayectoria destacada»
-recognition: []           # Segundo lugar en CIE-UGB (categoría Salud) mencionado en el inventario — pendiente de confirmar con evidencia
+recognition: []           # Segundo lugar en CIE-UGB (categoría Salud) mencionado en el inventario - pendiente de confirmar con evidencia
 documents: []
 highlight: false
 featured: false
@@ -37,7 +37,7 @@ draft: true
 lang: "es"
 translationKey: "mental-health-sesori-2025"
 cover: "/images/experiences/upnfm-2025/presentation.webp"   # reutiliza la foto con el póster (IMG-111); sin duplicar archivo
-coverAlt: "Brayan Chavarría sostiene el póster de su investigación sobre salud mental en el distrito de Sesori."
+coverAlt: "Sostengo el póster de nuestra investigación sobre salud mental en el distrito de Sesori."
 gallery: []
 approval:
   factsVerified: false
@@ -66,4 +66,4 @@ Los resultados permitieron identificar síntomas emocionales frecuentes, barrera
 
 ## Presentaciones
 
-La investigación ha sido presentada a nivel nacional e internacional, en el Concurso de Investigación Estudiantil de la Universidad Gerardo Barrios (CIE-UGB) y en la Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Tegucigalpa, Honduras.
+La investigación ha sido presentada a nivel nacional e internacional, en el Concurso de Investigación Estudiantil de la Universidad Gerardo Barrios (CIE-UGB) y en la Feria Interuniversitaria Internacional Expociencia 2025, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Tegucigalpa, Honduras.

@@ -1,12 +1,12 @@
 ---
 title: "Sobre mí"
-description: ""            # Resumen breve para buscadores y redes — pendiente de redactar y aprobar por Brayan
+description: ""            # Resumen breve para buscadores y redes - pendiente de redactar y aprobar por Brayan
 category: "profile"
 draft: true
 lang: "es"
 translationKey: "sobre-mi"
 shortBio: "Estudiante de Ingeniería en Sistemas y Redes Informáticas en la Universidad Gerardo Barrios y de formación en Ciberseguridad en ESIT. Combino desarrollo tecnológico, investigación, diseño gráfico y liderazgo en distintas organizaciones e iniciativas, como AIESEC en El Salvador, SUSI 2026 y espacios de voluntariado."
-seoDescription: "Brayan Chavarría — Estudiante de Ingeniería en Sistemas y Redes Informáticas (UGB) y de formación en Ciberseguridad (ESIT). Portafolio de tecnología, investigación, diseño gráfico, liderazgo y servicio comunitario."
+seoDescription: "Brayan Chavarría - Estudiante de Ingeniería en Sistemas y Redes Informáticas (UGB) y de formación en Ciberseguridad (ESIT). Portafolio de tecnología, investigación, diseño gráfico, liderazgo y servicio comunitario."
 portrait: ""               # /images/profile/brayan-about.webp (ver IMAGE_MANIFEST.md, IMG-002)
 portraitAlt: ""
 closingQuote: "El conocimiento solo cobra sentido cuando se pone al servicio de los demás."

@@ -34,7 +34,7 @@ src/content/
 ## Cómo agregar una entrada
 
 1. Copiar la plantilla de la colección dentro de `es/` con el nombre `{slug}.md` (ver `NAMING_CONVENTIONS.md`).
-2. Completar **solo** los datos confirmados. Lo desconocido queda vacío (`""`, `null` o `[]`) — nunca se rellena por suposición.
+2. Completar **solo** los datos confirmados. Lo desconocido queda vacío (`""`, `null` o `[]`) - nunca se rellena por suposición.
 3. Mantener `draft: true` hasta que Brayan apruebe el texto, los datos y las imágenes.
 4. Después de aprobar el español, crear la versión `en/{slug}.md` con el mismo `translationKey`.
 5. Registrar las imágenes usadas en `IMAGE_MANIFEST.md`.
@@ -50,7 +50,7 @@ src/content/
 | Campo | Tipo | Obligatorio para publicar | Notas |
 |---|---|---|---|
 | `title` | texto | Sí | Nombre oficial cuando exista |
-| `description` | texto | Sí | 1–2 frases verificables |
+| `description` | texto | Sí | 1-2 frases verificables |
 | `year` / `period` | número / texto | Sí | Solo fechas confirmadas |
 | `category` | texto | Sí | Nombre de la colección o subcategoría |
 | `featured` | booleano | No | Destacar en inicio |

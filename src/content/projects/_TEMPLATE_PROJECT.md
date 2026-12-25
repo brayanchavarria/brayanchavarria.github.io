@@ -1,10 +1,10 @@
 ---
-# PLANTILLA — Proyecto (tecnología, redes, ciberseguridad, diseño, animación 3D)
+# PLANTILLA - Proyecto (tecnología, redes, ciberseguridad, diseño, animación 3D)
 # Copiar a src/content/projects/es/{slug}.md
 # Dejar vacío lo que no esté confirmado. No inferir datos.
 
 title: ""                 # Nombre del proyecto
-description: ""           # 1–2 frases verificables
+description: ""           # 1-2 frases verificables
 category: "projects"
 subcategory: ""           # programming | networking | cybersecurity | graphic-design | 3d-animation | visual-communication
 context: ""               # Personal | académico (curso/institución) | voluntariado | otro

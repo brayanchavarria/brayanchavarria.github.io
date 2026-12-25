@@ -1,4 +1,4 @@
-# CLAUDE.md — Project Instructions
+# CLAUDE.md - Project Instructions
 
 ## Project
 Build Brayan Chavarría's bilingual personal portfolio. Read `README.md`, `BRAND_GUIDELINES.md`, `ARCHITECTURE.md` and `CONTENT_INVENTORY.md` before substantial work.
@@ -16,6 +16,8 @@ The site combines professional, academic, technological and creative work. Visua
 8. Never publish private information, credentials, participant datasets or unapproved photos.
 9. Keep the site fast, responsive, accessible and maintainable.
 10. Prefer simple solutions over unnecessary dependencies.
+11. Never use em dashes or en dashes (long dashes) in any file, content, commit message or reply; use the normal hyphen (-) or rephrase. Brayan considers them a sign of AI-written text (rule set 2026-12-24).
+12. Write portfolio content (bio, descriptions, alt text) in first person, like a personal blog (rule set 2026-12-24).
 
 ## Visual system
 Use exactly:

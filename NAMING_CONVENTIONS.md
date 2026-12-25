@@ -1,4 +1,4 @@
-# Naming Conventions — Fotografías, documentos y contenido
+# Naming Conventions - Fotografías, documentos y contenido
 
 Convención única para todos los recursos del portafolio. Complementa la sección *Imágenes* de `BRAND_GUIDELINES.md` y los ejemplos que allí aparecen.
 
@@ -57,6 +57,7 @@ public/images/{seccion}/{slug}/{descriptor}-{NN}.{ext}
 | `activity-NN` | Actividades (voluntariado, talleres) | `experiences/save-the-children/activity-01.webp` |
 | `presentation` | Exposición o ponencia | `research/mental-health-sesori-2025/presentation.webp` |
 | `poster` | Póster o cartel académico | `research/mental-health-sesori-2025/poster.webp` |
+| `diploma` | Diploma o constancia (solo con permiso de publicación) | `experiences/upnfm-2025/diploma.webp` |
 | `award` | Fotografía de reconocimiento | `research/psychology-study-2026/award.webp` |
 | `screenshot-NN` | Capturas de proyectos digitales | `projects/chibi-animation/screenshot-01.webp` |
 | `{lugar}` | Lugar concreto, cuando aporte contexto | `experiences/susi-2026/amherst-campus.webp` |

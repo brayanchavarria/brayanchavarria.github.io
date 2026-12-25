@@ -1,20 +1,20 @@
-# Content Inventory — Brayan Chavarría
+# Content Inventory - Brayan Chavarría
 
 Este documento registra contenido potencial y pendientes. Es contexto provisional, no prueba documental ni autorización automática para publicar.
 
 Estados: `Por recopilar`, `Recopilado`, `Por verificar`, `Aprobado para publicar`, `Publicado`, `No publicar`.
 
 ## Perfil
-- Fotografía principal — por recopilar; elegir foto profesional y autorizada.
-- Biografía breve y extendida en español — por redactar y aprobar.
-- Versión inglesa — traducir después de aprobar español.
-- Formación UGB en Ingeniería en Sistemas y Redes Informáticas — verificar datos y fechas.
-- Formación en ciberseguridad — verificar nombre oficial, institución y fechas.
-- CV PDF público — crear versión sin datos privados.
-- LinkedIn, GitHub y correo público — confirmar enlaces.
+- Fotografía principal - por recopilar; elegir foto profesional y autorizada.
+- Biografía breve y extendida en español - por redactar y aprobar.
+- Versión inglesa - traducir después de aprobar español.
+- Formación UGB en Ingeniería en Sistemas y Redes Informáticas - verificar datos y fechas.
+- Formación en ciberseguridad - verificar nombre oficial, institución y fechas.
+- CV PDF público - crear versión sin datos privados.
+- LinkedIn, GitHub y correo público - confirmar enlaces.
 
 ## Investigación 2025
-**Actualizado (2026-12-24):** estudio confirmado como «Diagnóstico del estado de salud mental y preferencias de acceso a la información de los habitantes del distrito de Sesori, municipio San Miguel Norte» (ene.–jun. 2025; 390 participantes). Borrador: `src/content/research/es/mental-health-sesori-2025.md`. Contexto inicial aún por verificar: participación en Semillero UGB; se mencionó segundo lugar en categoría Salud en CIE-UGB y participación en EXPOCIENCIA 2025 en Honduras (mismo evento que la participación en la UPNFM; ver «Trayectoria destacada»).
+**Actualizado (2026-12-24):** estudio confirmado como «Diagnóstico del estado de salud mental y preferencias de acceso a la información de los habitantes del distrito de Sesori, municipio San Miguel Norte» (ene.-jun. 2025; 390 participantes). Borrador: `src/content/research/es/mental-health-sesori-2025.md`. Contexto inicial aún por verificar: participación en Semillero UGB; se mencionó segundo lugar en categoría Salud en CIE-UGB y participación en EXPOCIENCIA 2025 en Honduras (mismo evento que la participación en la UPNFM; ver «Trayectoria destacada»).
 Pendiente: tu rol, consentimiento de coautores, resultados autorizados, reconocimiento exacto en CIE-UGB, vínculo con el Semillero UGB y documentos publicables.
 
 ## Investigación 2026
@@ -26,13 +26,13 @@ Pendiente: título, autores, roles, metodología, resultados autorizados, recono
 ## Trayectoria destacada
 Nombre aprobado el 2026-12-24 para la sección antes concebida como «experiencias internacionales». Es la tercera sección de la navegación principal (después de *Sobre mí*); en la barra superior puede mostrarse como «Trayectoria», manteniendo «Trayectoria destacada» como título de sección. Agrupará:
 - SUSI 2026 (ver abajo).
-- Participación en la **Primera Feria de Investigación Interuniversitaria a Nivel Estudiantil – UPNFM 2025** (Honduras) — estado: `Recopilado`. Borrador: `src/content/experiences/es/upnfm-2025.md`.
+- Participación en la **Feria Interuniversitaria Internacional Expociencia 2025** (Honduras) - estado: `Recopilado`. Borrador: `src/content/experiences/es/upnfm-2025.md`.
 - Futuras participaciones.
 
 **Confirmado por Brayan (2026-12-24):** la participación en la UPNFM y la «EXPOCIENCIA 2025 en Honduras» mencionada en Investigación 2025 son **el mismo evento**.
 
 **Aportado por Brayan (2026-12-24):** nombre del evento (arriba); fechas del 23 al 27 de septiembre de 2025; representación de la Universidad Gerardo Barrios y de El Salvador; presentación del proyecto de investigación sobre salud mental en el distrito de Sesori.
-Evidencia recibida (2026-12-24): diploma de participación de la UPNFM, fechado el 25 de septiembre de 2025 (no se publica). El diploma nombra el evento «Feria Interuniversitaria Internacional, Expociencia 2025»; pendiente decidir qué nombre usar en el sitio. Resuelto el 2026-12-24: nombre de la universidad confirmado como «Universidad Pedagógica Nacional Francisco Morazán»; el estudio presentado es el de salud mental en Sesori (ver Investigación 2025) y se recibieron tres fotografías (IMG-110 a IMG-112), tomadas por Brayan y con publicación autorizada.
+Evidencia recibida (2026-12-24): diploma de participación de la UPNFM, fechado el 25 de septiembre de 2025 (se publica con permiso, IMG-113). El diploma nombra el evento «Feria Interuniversitaria Internacional, Expociencia 2025»; nombre adoptado en todos los textos (2026-12-24). Resuelto el 2026-12-24: nombre de la universidad confirmado como «Universidad Pedagógica Nacional Francisco Morazán»; el estudio presentado es el de salud mental en Sesori (ver Investigación 2025) y se recibieron tres fotografías (IMG-110 a IMG-112), tomadas por Brayan y con publicación autorizada.
 
 ## SUSI 2026
 Contexto inicial pendiente de verificación: Study of the U.S. Institutes for Student Leaders from the Western Hemisphere, enfoque de participación ciudadana y experiencia vinculada con Amherst/ITD. Se mencionaron actividades o visitas en Denver, Washington, Harvard, UMass, MIT, MSU, OAS y John Jay. Se indicó que Yale no fue visitada.

@@ -1,14 +1,14 @@
 ---
-# PLANTILLA — Investigación
+# PLANTILLA - Investigación
 # Copiar a src/content/research/es/{slug}.md
 # Dejar vacío lo que no esté confirmado. No inferir datos.
 # PRIVACIDAD: nunca publicar respuestas individuales, datos identificables ni bases de datos.
 
 title: ""                 # Título oficial del estudio
-description: ""           # 1–2 frases verificables
+description: ""           # 1-2 frases verificables
 category: "research"
-field: ""                 # Área (p. ej. salud, psicología) — confirmar
-institution: ""           # Institución / programa (p. ej. Semillero) — confirmar
+field: ""                 # Área (p. ej. salud, psicología) - confirmar
+institution: ""           # Institución / programa (p. ej. Semillero) - confirmar
 authors: []               # Solo autores que autoricen ser nombrados
 role: ""                  # Tu rol real en el estudio
 year: null

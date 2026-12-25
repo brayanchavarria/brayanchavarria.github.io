@@ -1,5 +1,5 @@
 ---
-# PLANTILLA — Artículo de blog
+# PLANTILLA - Artículo de blog
 # Copiar a src/content/blog/es/{slug}.md
 
 title: ""

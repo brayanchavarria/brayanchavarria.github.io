@@ -1,10 +1,10 @@
 ---
-# PLANTILLA — Experiencia (liderazgo, voluntariado, programas, intercambios)
+# PLANTILLA - Experiencia (liderazgo, voluntariado, programas, intercambios)
 # Copiar a src/content/experiences/es/{slug}.md
 # Dejar vacío lo que no esté confirmado. No inferir datos.
 
 title: ""                 # Nombre oficial de la experiencia o programa
-description: ""           # 1–2 frases verificables
+description: ""           # 1-2 frases verificables
 category: "experiences"
 subcategory: ""           # leadership | volunteering | international | academic (elegir una)
 highlight: false          # true = aparece en «Trayectoria destacada»
