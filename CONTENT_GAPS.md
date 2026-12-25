@@ -13,12 +13,16 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Sin MDX: Markdown puro (decisión del 2026-12-24).
 - [x] Sección «Experiencias internacionales» renombrada a **«Trayectoria destacada»** (2026-12-24): agrupará SUSI 2026, la Feria Interuniversitaria Internacional Expociencia 2025 en la UPNFM (Honduras) y futuras participaciones. Ver `ARCHITECTURE.md` y `CONTENT_INVENTORY.md`.
 - [x] Ubicación de «Trayectoria destacada» (2026-12-24): tercera sección de la navegación principal, después de *Sobre mí*; en la barra superior puede mostrarse como «Trayectoria». Ver `ARCHITECTURE.md`.
+- [x] Menú superior (2026-12-25): Inicio, Sobre mí, Formación, Trayectoria, Investigación, Proyectos, Blog y Contacto.
+- [ ] Contenido de la página «Formación»: aprobar textos y fechas.
 - [ ] Confirmar descriptor de marca definitivo (actual provisional: *Technology · Research · Creativity · Leadership*).
 - [ ] Aprobar slugs provisionales (ver `NAMING_CONVENTIONS.md` §2).
 
 ## 1. Inicio
 
 - [x] Fotografía principal (IMG-001): retrato sin fondo recibido el 2026-12-25.
+- [x] Segunda fotografía (IMG-208) para el círculo del bloque verde: recibida el 2026-12-25.
+- [x] Datos del bloque verde: 21 años, 7.º ciclo en la UGB, trayectoria 2023-2027 (Brayan, 2026-12-25).
 - [ ] Frase de presentación / titular (redactada o aprobada por Brayan).
 - [ ] Qué experiencias, proyectos e investigaciones destacar (`featured`).
 
@@ -174,7 +178,8 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [ ] URL de LinkedIn.
 - [ ] URL de GitHub.
 - [ ] Otras redes que quieras mostrar.
-- [ ] CV público sin datos privados, en español e inglés (`public/documents/cv/`).
+- [x] CV público en español: `public/documents/cv/brayan-chavarria-cv-es.pdf` (2026-12-25). Revisado: sin dirección exacta, teléfono ni DUI.
+- [ ] CV público en inglés.
 
 ## 8. Traducción al inglés
 

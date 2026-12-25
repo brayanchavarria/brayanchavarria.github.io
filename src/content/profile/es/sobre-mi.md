@@ -9,6 +9,13 @@ shortBio: "Estudiante de Ingeniería en Sistemas y Redes Informáticas en la Uni
 seoDescription: "Brayan Chavarría - Estudiante de Ingeniería en Sistemas y Redes Informáticas (UGB) y de formación en Ciberseguridad (ESIT). Portafolio de tecnología, investigación, diseño gráfico, liderazgo y servicio comunitario."
 portrait: "/images/profile/brayan-portrait.webp"   # IMG-001, sin fondo; el fondo se compone con CSS
 portraitAlt: "Retrato mío con traje gris y corbata negra, sonriendo a la cámara."
+homePhoto: "/images/profile/brayan-speaking.webp"   # IMG-208, círculo del bloque verde de la portada
+homePhotoAlt: "Hablo con un micrófono entre las manos, con una camisa azul oscuro."
+homeFacts:                 # datos del bloque verde, confirmados por Brayan el 2026-12-25
+  age: 21                  # actualizar a mano cuando cambie
+  ugbTerm: "7.º ciclo"     # actualizar a mano cada ciclo
+  trajectory: "2023-2027"
+cv: "/documents/cv/brayan-chavarria-cv-es.pdf"   # activa el botón «Descargar CV»
 closingQuote: "El conocimiento solo cobra sentido cuando se pone al servicio de los demás."
 approval:
   textApproved: true      # aprobado por Brayan el 2026-12-25

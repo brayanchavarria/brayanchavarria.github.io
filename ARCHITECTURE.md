@@ -29,6 +29,8 @@ Las traducciones deben ser equivalentes y revisadas. Si una traducción no exist
 7. Blog
 8. Contacto
 
+**Menú superior** (decisión del 2026-12-25): Inicio · Sobre mí · Formación · Trayectoria · Investigación · Proyectos · Blog · Contacto. «Trayectoria» enlaza a «Trayectoria destacada». «Formación» es una página nueva. «Experiencias» sigue en el mapa, pero no aparece en el menú.
+
 **Trayectoria destacada** (decisión del 2026-12-24): sección propia de la navegación principal, nombre de lo que antes se pensaba como «experiencias internacionales». Agrupará SUSI 2026, la Feria Interuniversitaria Internacional Expociencia 2025 en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM, Honduras) y futuras participaciones.
 - En la barra superior puede mostrarse abreviada como **«Trayectoria»** para cuidar el espacio; el título de la sección y de la página sigue siendo **«Trayectoria destacada»**.
 - Las entradas pueden vivir en sus colecciones de origen (`experiences`, `research`) y enlazarse desde esta sección, sin duplicar contenido.

@@ -10,7 +10,7 @@ Estados: `Por recopilar`, `Recopilado`, `Por verificar`, `Aprobado para publicar
 - Versión inglesa - traducir después de aprobar español.
 - Formación UGB en Ingeniería en Sistemas y Redes Informáticas - verificar datos y fechas.
 - Formación en ciberseguridad - verificar nombre oficial, institución y fechas.
-- CV PDF público - crear versión sin datos privados.
+- CV PDF público en español: `public/documents/cv/brayan-chavarria-cv-es.pdf` (2026-12-25). Pendiente la versión en inglés.
 - LinkedIn, GitHub y correo público - confirmar enlaces.
 
 ## Investigación 2025
