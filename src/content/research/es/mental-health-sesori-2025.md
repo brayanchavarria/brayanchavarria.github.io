@@ -50,15 +50,11 @@ source: "Texto aportado por Brayan Chavarría el 2026-12-24. Único cambio aprob
 
 ## Descripción
 
-Proyecto de investigación con enfoque cuantitativo, exploratorio y descriptivo, orientado a analizar el estado de la salud mental de la población adulta del distrito de Sesori, así como sus preferencias y limitaciones para acceder a información relacionada con esta temática.
+Estudiamos la salud mental de la población adulta del distrito de Sesori, así como sus preferencias y limitaciones para acceder a información sobre el tema, con un enfoque cuantitativo, exploratorio y descriptivo.
 
 ## Contexto y metodología
 
 La investigación surge como una respuesta académica y social ante las problemáticas de salud mental presentes en la comunidad, donde únicamente en enero de 2025 se registraron tres casos de suicidio, evidenciando una situación crítica que requiere atención, comprensión y acción. El estudio se desarrolló con una muestra de 390 participantes, mediante cuestionarios estructurados aplicados de forma digital y presencial.
-
-## Mi participación
-
-<!-- Rol confirmado: uno de los autores. Texto de esta sección pendiente de redactar por Brayan (opcional). -->
 
 ## Resultados
 
@@ -66,4 +62,4 @@ Los resultados permitieron identificar síntomas emocionales frecuentes, barrera
 
 ## Presentaciones
 
-La investigación ha sido presentada a nivel nacional e internacional, en el Concurso de Investigación Estudiantil de la Universidad Gerardo Barrios (CIE-UGB) y en la Feria Interuniversitaria Internacional Expociencia 2025, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Tegucigalpa, Honduras.
+La presentamos a nivel nacional e internacional, en el Concurso de Investigación Estudiantil de la Universidad Gerardo Barrios (CIE-UGB) y en la Feria Interuniversitaria Internacional Expociencia 2025, realizada en la Universidad Pedagógica Nacional Francisco Morazán (UPNFM), Tegucigalpa, Honduras.

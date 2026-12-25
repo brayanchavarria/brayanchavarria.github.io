@@ -29,7 +29,7 @@ Uno de los momentos que marcó un antes y un después en mi formación fue forma
 
 Cuando ingresé a la universidad era una persona bastante tímida y reservada. Me costaba expresar mis opiniones, conversar con otras personas y participar con seguridad. Poco a poco comencé a involucrarme en proyectos, cursos, diplomados, voluntariados y organizaciones estudiantiles. Cada experiencia me permitió aprender algo nuevo, conocer personas y desarrollar habilidades que antes no imaginaba que podía fortalecer.
 
-En ese proceso también hubo personas que vieron en mí capacidades que todavía no lograba reconocer. Recuerdo especialmente una conversación con el Lic. Héctor Argueta, director del Programa Oportunidades en San Miguel, quien me expresó que veía liderazgo en mí, aunque todavía estaba escondido. También guardo un especial agradecimiento por docentes y otras personas que me acompañaron y creyeron en mis capacidades. Sus palabras y acciones han sido parte importante de mi crecimiento.
+En ese proceso también hubo personas que vieron en mí capacidades que todavía no lograba reconocer. Recuerdo especialmente una conversación con el Lic. Héctor Argueta, director del Programa Oportunidades en San Miguel, quien me expresó que veía liderazgo en mí, aunque todavía estaba escondido. También guardo un especial agradecimiento por docentes y otras personas que me acompañaron y creyeron en mis capacidades.
 
 Ser de Sesori también ha influido en la manera en que veo las oportunidades y los desafíos. Me siento orgulloso de mis raíces, de mi familia y de la comunidad de la que vengo. Al mismo tiempo, he conocido algunas de las barreras que pueden existir para quienes vivimos lejos de los principales centros urbanos. Por ejemplo, trasladarme hasta San Miguel para asistir a la universidad implica varias horas de viaje, lo que puede limitar el acceso a otras actividades, espacios de formación y oportunidades. A esto se suman las dificultades económicas que mi familia y yo hemos tenido que afrontar.
 
@@ -49,7 +49,7 @@ Más allá de las actividades y los reconocimientos, valoro especialmente las pe
 
 Todavía estoy construyendo mi camino y tengo muchas áreas en las que quiero seguir aprendiendo. Me gustaría desarrollarme profesionalmente en el ámbito tecnológico, continuar vinculado a la investigación, participar en experiencias internacionales y fortalecer mis conocimientos en diferentes ramas de la tecnología. También quiero mejorar mi inglés hasta alcanzar un nivel avanzado que me permita comunicarme con mayor seguridad y acceder a nuevas oportunidades.
 
-Sin embargo, mis aspiraciones no se limitan al crecimiento profesional. Me gustaría que, en algún momento, pudiera crear una iniciativa, organización o emprendimiento que acerque oportunidades de formación en STEM a jóvenes de distintos contextos, especialmente a quienes enfrentan dificultades para acceder a ellas.
+Me gustaría crear, en algún momento, una iniciativa, organización o emprendimiento que acerque oportunidades de formación en STEM a jóvenes de distintos contextos, especialmente a quienes enfrentan dificultades para acceder a ellas.
 
 Quisiera que ese espacio no se enfocara únicamente en enseñar tecnología. También me gustaría contribuir al desarrollo de habilidades como la comunicación efectiva, la expresión de ideas, la oratoria, el liderazgo y la confianza personal. Considero que estas capacidades son tan importantes como los conocimientos técnicos y que todos los jóvenes deberían tener la oportunidad de desarrollarlas.
 
@@ -57,7 +57,7 @@ Esta idea también nace de mi propia experiencia. Sé lo que significa tener dif
 
 Aún no tengo definido cómo será ese proyecto ni cuál será su forma definitiva, pero sí tengo claro que quiero mantenerme cerca de la tecnología, la investigación y el servicio a los demás. Me gustaría devolver, de alguna manera, parte de las oportunidades que he recibido y contribuir a que otras personas también puedan encontrar las suyas.
 
-Hay una frase que representa mucho mi manera de entender este propósito:
+Hay una frase que me representa:
 
 **«El conocimiento solo cobra sentido cuando se pone al servicio de los demás».**
 
