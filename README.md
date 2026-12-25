@@ -16,6 +16,13 @@ Este es un paquete inicial de planificación y estructura. El sitio aún no est�
 - CONTENT_INVENTORY.md: inventario de contenido.
 - CLAUDE.md: instrucciones para Claude Code.
 
+## Documentos de preparación de contenido
+- IMAGE_MANIFEST.md: registro y lista de fotografías pendientes.
+- NAMING_CONVENTIONS.md: convención de nombres de fotografías, documentos y archivos de contenido.
+- CONTENT_GAPS.md: información pendiente por sección.
+- src/content/README.md: guía de colecciones y plantillas.
+- docs/about-page-plan.md: propuesta visual de la página «Sobre mí» (sin implementar).
+
 ## Reglas
 - No inventar fechas, cifras, cargos, resultados ni responsabilidades.
 - Publicar solo imágenes con autorización y adecuadas para difusión pública.
