@@ -4,7 +4,7 @@ import { imageSize } from '../../lib/image-size.mjs';
 interface Props {
   src: string;
   alt: string;
-  /** Para la foto principal, que se ve al abrir la página. */
+  /** Para la foto principal: se carga primero y se dibuja junto con el texto. */
   eager?: boolean;
 }
 
@@ -12,4 +12,12 @@ const { src, alt, eager = false } = Astro.props;
 const { width, height } = await imageSize(src);
 ---
 
-<img src={src} alt={alt} width={width} height={height} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+<img
+  src={src}
+  alt={alt}
+  width={width}
+  height={height}
+  loading={eager ? 'eager' : 'lazy'}
+  decoding={eager ? 'sync' : 'async'}
+  fetchpriority={eager ? 'high' : undefined}
+/>

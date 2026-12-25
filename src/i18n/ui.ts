@@ -34,7 +34,7 @@ const es = {
     primary: 'Ver portafolio',
     secondary: 'Saber más',
     tags: {
-      place: 'Sesori, El Salvador',
+      place: 'El Salvador',
       schools: 'UGB | ESIT',
       community: 'Tecnología & Comunidad',
       service: 'Trayectoria & Servicio',
@@ -52,6 +52,8 @@ const es = {
       'SUSI 2026',
       'AIESEC en El Salvador',
       'UGB',
+      'ESIT',
+      'Liderazgo Juvenil',
     ],
     cardsKicker: 'Trayectoria destacada & Proyectos',
     cardsTitle: 'Lo que hago',
