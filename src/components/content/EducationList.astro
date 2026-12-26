@@ -1,8 +1,9 @@
 ---
-// Listas de «Formación». El logo y el diploma son opcionales: sin logo se muestra un icono.
+// Listas de «Formación». Logo y fotos son opcionales: sin ellos se muestra un icono.
 import type { CollectionEntry } from 'astro:content';
 import { formatPeriod, type Lang } from '../../lib/content';
 import Icon, { type IconName } from '../Icon.astro';
+import Gallery from './Gallery.astro';
 import Picture from './Picture.astro';
 
 interface Props {
@@ -14,21 +15,27 @@ interface Props {
 }
 
 const { items, lang, icon, layout } = Astro.props;
+// "a *b* c" -> los trozos impares van en cursiva
+const parts = (text: string) => text.split('*');
 ---
 
 <ul class={layout}>
-  {items.map(({ name, institution, period, text, logo, diploma }) => (
-    <li>
-      <div class:list={['mark', { logo }]}>
-        {logo ? <Picture src={logo} alt="" /> : <Icon name={icon} size="1.75rem" />}
-      </div>
+  {items.map(({ name, institution, period, highlight, text, logo, cover, gallery }) => (
+    <li class:list={{ illustrated: cover }}>
+      {cover && <a class="photo cover" href={cover.src}><Picture src={cover.src} alt={cover.alt} /></a>}
+      {(logo || !cover) && (
+        <div class:list={['mark', { logo }]}>
+          {logo ? <Picture src={logo} alt="" /> : <Icon name={icon} size="1.75rem" />}
+        </div>
+      )}
       <div class="text">
         <h3>{name}</h3>
         {institution && <p class="institution">{institution}</p>}
         {period && <p class="period">{formatPeriod(period, lang)}</p>}
-        {text && <p>{text}</p>}
+        {highlight && <p class="highlight">{highlight}</p>}
+        {text && <p>{parts(text).map((part, index) => (index % 2 ? <em>{part}</em> : part))}</p>}
       </div>
-      {diploma && <a class="photo" href={diploma.src}><Picture src={diploma.src} alt={diploma.alt} /></a>}
+      {gallery.length > 0 && <div class="photos"><Gallery photos={gallery} /></div>}
     </li>
   ))}
 </ul>
@@ -110,21 +117,47 @@ const { items, lang, icon, layout } = Astro.props;
     text-transform: uppercase;
   }
 
-  .photo {
+  .highlight {
+    text-wrap: balance;
+    width: fit-content;
+    margin-top: 0.9rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 0.6rem;
+    background: var(--accent);
+    font-weight: 600;
+  }
+
+  .highlight + p {
+    margin-top: 0.9rem;
+  }
+
+  /* Con foto: la imagen, el texto y la galería ocupan todo el ancho en celular */
+  .illustrated > .cover,
+  .illustrated > .text,
+  .photos {
     grid-column: 1 / -1;
   }
 
-  @media (min-width: 48rem) {
-    .cards {
-      grid-template-columns: 1fr 1fr;
+  .photos :global(.gallery) {
+    margin-block: 0;
+  }
+
+  @media (min-width: 52rem) {
+    .illustrated {
+      grid-template-columns: 22rem 1fr;
+      gap: 1.5rem 2rem;
     }
 
-    .rows li {
-      grid-template-columns: auto 1fr 12rem;
+    .illustrated > .cover {
+      grid-column: 1;
     }
 
-    .rows .photo {
-      grid-column: 3;
+    .illustrated > .text {
+      grid-column: 2;
+    }
+
+    .rows .illustrated {
+      grid-template-columns: 14rem 1fr;
     }
   }
 </style>

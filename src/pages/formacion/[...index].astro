@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 
 const { data } = Astro.props;
 const { education } = t(data.lang);
-const hasDiplomas = [...data.main, ...data.programs].some((item) => item.diploma);
+const hasPhotos = [...data.main, ...data.programs].some((item) => item.cover || item.gallery.length > 0);
 ---
 
 <BaseLayout title={data.title} description={data.description || undefined} draft={data.draft}>
@@ -30,7 +30,7 @@ const hasDiplomas = [...data.main, ...data.programs].some((item) => item.diploma
       </section>
     )}
   </div>
-  {hasDiplomas && <Lightbox lang={data.lang} />}
+  {hasPhotos && <Lightbox lang={data.lang} />}
 </BaseLayout>
 
 <style>

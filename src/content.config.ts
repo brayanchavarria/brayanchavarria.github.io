@@ -17,7 +17,8 @@ const optionalFile = z.union([z.literal(''), publicFile]).optional().transform((
 
 const date = z.string().regex(/^\d{4}(-\d{2}){0,2}$/, 'Usar AAAA, AAAA-MM o AAAA-MM-DD, entre comillas');
 const period = z.object({ start: date, end: z.union([z.literal(''), date]).optional() }).optional();
-const gallery = z.array(z.object({ src: publicFile, alt: z.string().min(1) })).default([]);
+const photo = z.object({ src: publicFile, alt: z.string().min(1) });
+const gallery = z.array(photo).default([]);
 
 // Para la tarjeta de los listados, cuando conviene otra foto o un texto más breve.
 const card = z
@@ -69,9 +70,11 @@ const educationItem = z.object({
   name: z.string().min(1),
   institution: optionalText,
   period,
+  highlight: optionalText,
   text: optionalText,
   logo: optionalFile,
-  diploma: z.object({ src: publicFile, alt: z.string().min(1) }).optional(),
+  cover: photo.optional(),
+  gallery,
 });
 
 const education = defineCollection({

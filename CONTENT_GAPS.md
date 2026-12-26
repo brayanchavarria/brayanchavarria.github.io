@@ -16,7 +16,8 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Menú superior (2026-12-25): Inicio, Sobre mí, Formación, Trayectoria, Investigación, Proyectos, Blog y Contacto.
 - [x] Base de la página «Formación» creada en borrador (2026-12-25): `src/content/education/es/formacion.md`.
 - [ ] «Formación»: fechas exactas, logos o diplomas (con permiso) y descripción para buscadores.
-- [ ] «Formación»: confirmar el nombre del bachillerato (tomado del CV) y la institución de Global Citizens Challenge.
+- [x] «Formación»: Instituto Nacional de Sesori completo, con texto y fotos IMG-211 a IMG-214 (2026-12-25). El diploma de bachiller usa otro nombre: «Bachiller Técnico Vocacional Comercial, Opción Contaduría».
+- [ ] «Formación»: institución de Global Citizens Challenge.
 - [ ] Confirmar descriptor de marca definitivo (actual provisional: *Technology · Research · Creativity · Leadership*).
 - [ ] Aprobar slugs provisionales (ver `NAMING_CONVENTIONS.md` §2).
 

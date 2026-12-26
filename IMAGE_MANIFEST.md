@@ -172,6 +172,15 @@ Fotografías que podrían acompañar la biografía (`src/content/profile/es/sobr
 | IMG-082 | `gallery-01.webp` | `public/images/research/psychology-support-sesori-2026/` | Brayan de pie junto al póster durante la presentación | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
 | IMG-083 | `diploma.webp` | `public/images/research/psychology-support-sesori-2026/` | Diploma de Mención Honorífica, Expociencia Estudiantil 2026 (16 de junio de 2026) | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
 
+### Formación - `public/images/education/`
+
+| ID | Archivo | Carpeta | Uso | Requerida | Estado |
+|---|---|---|---|---|---|
+| IMG-211 | `cover.webp` | `public/images/education/instituto-nacional-sesori/` | Brayan con toga y sus dos diplomas; imagen principal | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
+| IMG-212 | `award.webp` | `public/images/education/instituto-nacional-sesori/` | Entrega del diploma de primer lugar | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
+| IMG-213 | `gallery-01.webp` | `public/images/education/instituto-nacional-sesori/` | Brayan durante la ceremonia, con el público al fondo | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
+| IMG-214 | `group.webp` | `public/images/education/instituto-nacional-sesori/` | Foto grupal de la graduación | Opcional | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
+
 ### Proyectos - `public/images/projects/`
 
 | ID | Archivo | Carpeta | Uso | Obligatoria | Estado |
@@ -297,6 +306,10 @@ Sin imágenes previstas hasta definir los primeros artículos. Cada artículo us
 | IMG-081 | `presentation.webp` | `research/psychology-support-sesori-2026/` | Brayan explica la investigación al jurado | Aportada por Brayan Chavarría | Autorizada (confirmado por Brayan, 2026-12-25) | Sí (una persona del jurado de perfil) | No | Explico los resultados de nuestra investigación al jurado, junto al póster. | Pendiente (traducción) | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
 | IMG-082 | `gallery-01.webp` | `research/psychology-support-sesori-2026/` | Brayan de pie junto al póster durante la presentación | Aportada por Brayan Chavarría | Autorizada (confirmado por Brayan, 2026-12-25) | No reconocibles, aparte de Brayan | No | De pie junto al póster, durante la presentación de nuestra investigación ante el jurado. | Pendiente (traducción) | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
 | IMG-083 | `diploma.webp` | `research/psychology-support-sesori-2026/` | Diploma de Mención Honorífica, Expociencia Estudiantil 2026 (16 de junio de 2026) | Aportada por Brayan Chavarría | Autorizada (confirmado por Brayan, 2026-12-25) | Contiene firma y sello oficiales | No | Diploma de Mención Honorífica de la Expociencia Estudiantil 2026, otorgado por la Universidad Gerardo Barrios. | Pendiente (traducción) | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
+| IMG-211 | `cover.webp` | `education/instituto-nacional-sesori/` | Brayan con toga y sus dos diplomas; imagen principal | Aportada por Brayan Chavarría | Autorizada (confirmado por Brayan, 2026-12-25) | No, aparte de Brayan; nombres y firmas en los diplomas | No | Con toga y birrete azules, sostengo mi diploma de bachiller y el de primer lugar en rendimiento académico. | Pendiente (traducción) | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
+| IMG-212 | `award.webp` | `education/instituto-nacional-sesori/` | Entrega del diploma de primer lugar | Aportada por Brayan Chavarría | Autorizada (confirmado por Brayan, 2026-12-25) | Sí (docentes e invitados) | No | Recibo el diploma de primer lugar en rendimiento académico durante la ceremonia de graduación. | Pendiente (traducción) | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
+| IMG-213 | `gallery-01.webp` | `education/instituto-nacional-sesori/` | Brayan durante la ceremonia, con el público al fondo | Aportada por Brayan Chavarría | Autorizada (confirmado por Brayan, 2026-12-25) | Sí (público y graduados al fondo) | No | Camino con toga y birrete durante la ceremonia de graduación. | Pendiente (traducción) | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
+| IMG-214 | `group.webp` | `education/instituto-nacional-sesori/` | Foto grupal de la graduación | Aportada por Brayan Chavarría | Autorizada (confirmado por Brayan, 2026-12-25) | Sí (grupo; nombres en los diplomas) | No | Con mi grupo de bachillerato el día de la graduación en el Instituto Nacional de Sesori. | Pendiente (traducción) | Aprobada para publicar (permisos confirmados por Brayan, 2026-12-25) |
 | IMG-090 | `cover.webp` | `projects/chibi-animation/` | | | | | | | | Pendiente de selección |
 
 Añadir una fila por cada imagen de galería cuando se seleccione.

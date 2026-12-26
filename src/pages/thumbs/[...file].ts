@@ -6,7 +6,7 @@ import sharp from 'sharp';
 import { THUMB_WIDTH } from '../../lib/gallery.mjs';
 
 const root = path.join(process.cwd(), 'public', 'images');
-const folders = ['experiences', 'research'];
+const folders = ['education', 'experiences', 'research'];
 
 export async function getStaticPaths() {
   const files = await Promise.all(
