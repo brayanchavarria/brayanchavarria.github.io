@@ -14,7 +14,9 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Sección «Experiencias internacionales» renombrada a **«Trayectoria destacada»** (2026-12-24): agrupará SUSI 2026, la Feria Interuniversitaria Internacional Expociencia 2025 en la UPNFM (Honduras) y futuras participaciones. Ver `ARCHITECTURE.md` y `CONTENT_INVENTORY.md`.
 - [x] Ubicación de «Trayectoria destacada» (2026-12-24): tercera sección de la navegación principal, después de *Sobre mí*; en la barra superior puede mostrarse como «Trayectoria». Ver `ARCHITECTURE.md`.
 - [x] Menú superior (2026-12-25): Inicio, Sobre mí, Formación, Trayectoria, Investigación, Proyectos, Blog y Contacto.
-- [ ] Contenido de la página «Formación»: aprobar textos y fechas.
+- [x] Base de la página «Formación» creada en borrador (2026-12-25): `src/content/education/es/formacion.md`.
+- [ ] «Formación»: fechas exactas, logos o diplomas (con permiso) y descripción para buscadores.
+- [ ] «Formación»: confirmar el nombre del bachillerato (tomado del CV) y la institución de Global Citizens Challenge.
 - [ ] Confirmar descriptor de marca definitivo (actual provisional: *Technology · Research · Creativity · Leadership*).
 - [ ] Aprobar slugs provisionales (ver `NAMING_CONVENTIONS.md` §2).
 

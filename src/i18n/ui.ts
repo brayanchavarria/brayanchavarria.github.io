@@ -53,6 +53,10 @@ const es = {
       { name: 'LinkedIn', url: 'https://www.linkedin.com/in/brayanchavarria' },
     ],
   },
+  education: {
+    main: 'Educación principal',
+    programs: 'Programas, cursos y certificaciones',
+  },
   highlightsTitle: 'Trayectoria destacada',
   home: {
     greeting: 'Hola, soy Brayan',

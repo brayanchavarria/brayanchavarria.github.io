@@ -1,0 +1,68 @@
+---
+// Ruta dinámica para que la página no se genere mientras sea borrador.
+import EducationList from '../../components/content/EducationList.astro';
+import Lightbox from '../../components/content/Lightbox.astro';
+import { t } from '../../i18n/ui';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getEntries } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const entries = await getEntries('education', 'es');
+  return entries.map((entry) => ({ params: { index: undefined }, props: { data: entry.data } }));
+}
+
+const { data } = Astro.props;
+const { education } = t(data.lang);
+const hasDiplomas = [...data.main, ...data.programs].some((item) => item.diploma);
+---
+
+<BaseLayout title={data.title} description={data.description || undefined} draft={data.draft}>
+  <div class="page">
+    <h1>{data.title}</h1>
+    <section aria-labelledby="principal">
+      <h2 id="principal">{education.main}</h2>
+      <EducationList items={data.main} lang={data.lang} icon="cap" layout="cards" />
+    </section>
+    {data.programs.length > 0 && (
+      <section aria-labelledby="programas">
+        <h2 id="programas">{education.programs}</h2>
+        <EducationList items={data.programs} lang={data.lang} icon="books" layout="rows" />
+      </section>
+    )}
+  </div>
+  {hasDiplomas && <Lightbox lang={data.lang} />}
+</BaseLayout>
+
+<style>
+  .page {
+    max-width: 62rem;
+    margin-inline: auto;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4.5vw, 2.75rem);
+  }
+
+  section {
+    margin-top: 2.5rem;
+  }
+
+  section + section {
+    margin-top: 4.5rem;
+  }
+
+  h2 {
+    margin: 0 0 1.75rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+
+  h2::before {
+    content: '';
+    display: block;
+    width: 3rem;
+    height: 4px;
+    margin-bottom: 1rem;
+    background: var(--accent);
+  }
+</style>

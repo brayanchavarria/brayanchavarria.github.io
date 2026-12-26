@@ -64,6 +64,27 @@ const profile = defineCollection({
   }),
 });
 
+// Un elemento de «Formación». Solo el nombre es obligatorio.
+const educationItem = z.object({
+  name: z.string().min(1),
+  institution: optionalText,
+  period,
+  text: optionalText,
+  logo: optionalFile,
+  diploma: z.object({ src: publicFile, alt: z.string().min(1) }).optional(),
+});
+
+const education = defineCollection({
+  loader: load('education'),
+  schema: z
+    .object({
+      ...common,
+      main: z.array(educationItem).min(1),
+      programs: z.array(educationItem).default([]),
+    })
+    .refine(ready, readyMessage),
+});
+
 const experiences = defineCollection({
   loader: load('experiences'),
   schema: z
@@ -163,4 +184,4 @@ const blog = defineCollection({
     .refine(ready, readyMessage),
 });
 
-export const collections = { profile, experiences, research, projects, blog };
+export const collections = { profile, education, experiences, research, projects, blog };

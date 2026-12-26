@@ -12,13 +12,14 @@ export async function getNav(lang: Lang): Promise<NavItem[]> {
   const { nav } = t(lang);
   const has = {
     profile: (await getEntries('profile', lang)).length > 0,
+    education: (await getEntries('education', lang)).length > 0,
     highlights: (await getHighlights(lang)).length > 0,
     research: (await getEntries('research', lang)).length > 0,
   };
   const items: NavItem[] = [
     { label: nav.home, href: '/' },
     { label: nav.about, href: has.profile ? '/sobre-mi/' : undefined },
-    { label: nav.education },
+    { label: nav.education, href: has.education ? '/formacion/' : undefined },
     { label: nav.highlights, href: has.highlights ? '/trayectoria/' : undefined },
     { label: nav.research, href: has.research ? '/investigacion/' : undefined },
     { label: nav.projects },

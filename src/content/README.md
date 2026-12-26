@@ -23,6 +23,9 @@ src/content/
 │   ├── _TEMPLATE_POST.md
 │   ├── es/
 │   └── en/
+├── education/                    ← página «Formación» (un solo archivo con dos listas)
+│   └── es/
+│       └── formacion.md
 └── profile/                      ← páginas de perfil (no son listados)
     ├── es/
     │   └── sobre-mi.md           ← biografía original de Brayan (borrador)
