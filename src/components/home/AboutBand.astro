@@ -20,7 +20,7 @@ const facts = [
 
 <section>
   <div class="container layout">
-    <div class="photo">
+    <div class="portrait">
       <Picture src={profile.homePhoto} alt={profile.homePhotoAlt} />
       <ul>
         <li class="pill ugb"><Icon name="cap" />UGB</li>
@@ -64,18 +64,25 @@ const facts = [
     align-items: center;
   }
 
-  .photo {
+  /* Sin recorte: las etiquetas sobresalen de la foto */
+  .portrait {
     position: relative;
+    overflow: visible;
     width: min(100%, 23rem);
+    aspect-ratio: 3 / 4;
     margin-inline: auto;
     padding: 0.6rem;
     border: 2px solid var(--sage);
     border-radius: 50%;
+    background: var(--mist);
   }
 
-  .photo :global(img) {
+  .portrait :global(img) {
     width: 100%;
+    height: 100%;
     border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 35%;
   }
 
   ul {
@@ -86,6 +93,7 @@ const facts = [
 
   li {
     position: absolute;
+    z-index: 1;
   }
 
   .ugb {
