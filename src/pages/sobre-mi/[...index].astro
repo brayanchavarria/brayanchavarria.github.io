@@ -20,17 +20,16 @@ const { Content } = await render(entry);
 
 <BaseLayout title={title} description={seoDescription} draft={draft}>
   <article>
-    <div class="photo-side">
-      <div class="stage"><Picture src={photo.src} alt={photo.alt} eager /></div>
-    </div>
+    <div class="stage"><Picture src={photo.src} alt={photo.alt} eager /></div>
     <div class="prose"><Content /></div>
   </article>
 </BaseLayout>
 
 <style>
   article {
-    display: grid;
-    gap: 2.5rem;
+    --reading: 48rem;
+    max-width: var(--reading);
+    margin-inline: auto;
   }
 
   /* Arco Sand con contorno Sage detrás de una foto sin fondo */
@@ -40,7 +39,7 @@ const { Content } = await render(entry);
     align-items: flex-end;
     width: min(100%, 22rem);
     aspect-ratio: 5 / 6;
-    margin-inline: auto;
+    margin: 0 auto 2.5rem;
     border-bottom: 4px solid var(--forest);
   }
 
@@ -80,20 +79,12 @@ const { Content } = await render(entry);
     margin-top: 0;
   }
 
-  /* El texto a la izquierda: en la foto miro hacia él */
-  @media (min-width: 60rem) {
-    article {
-      grid-template-columns: minmax(0, var(--reading)) minmax(0, 22rem);
-      justify-content: space-between;
-    }
-
-    .photo-side {
-      order: 1;
-    }
-
+  /* Arriba a la derecha: en la foto miro hacia el texto, que sigue por debajo a todo el ancho */
+  @media (min-width: 48rem) {
     .stage {
-      position: sticky;
-      top: 2rem;
+      float: right;
+      width: 19rem;
+      margin: 0.5rem 0 2rem 2.5rem;
     }
   }
 </style>
