@@ -139,22 +139,23 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Autores (con consentimiento, confirmado por Brayan): Esmeralda Isabel Cruz Roldán, Edgar Arnoldo Campillo Orellana, Francisca del Carmen Bonilla Argueta y Brayan Audiel Chavarría Romero; docente: Laura Noemí Chavarría de Cócar.
 - [x] Asesora: maestra Laura Noemí Chavarría de Cócar. Nombre de Brayan en la lista de autores: «Brayan Audiel Chavarría Romero» (2026-12-24).
 - [x] Rol de Brayan: uno de los autores (2026-12-24).
-- [ ] Resultados cuantitativos autorizados para publicación (el texto actual los describe solo de forma general).
+- [x] Resultados cuantitativos autorizados (2026-12-25): cuatro síntomas y cuatro barreras, tomados del brochure.
 - [x] Reconocimiento: segundo lugar, categoría Ciencias de la Salud, 4.º Concurso de Investigación Estudiantil (CIE-UGB), 18 de junio de 2025. Evidencia: diploma en IMG-073.
 - [x] Datos de la entrada confirmados como correctos (Brayan, 2026-12-25).
 - [x] Fotografías del CIE-UGB recibidas y aprobadas: IMG-071, IMG-073 e IMG-074 (2026-12-25).
 - [ ] Vínculo con el Semillero de Investigación UGB.
 - [x] Mención a los casos de suicidio: se mantiene como está (decidido por Brayan, 2026-12-25).
-- [ ] Documentos publicables (póster digital, resumen).
+- [x] Documento publicable (2026-12-25): brochure en PDF. La investigación completa no se publica.
+- [ ] El código QR del brochure abre «Poster salud mental - Sesori.pdf» en un OneDrive de la UGB: comprobar que abra sin iniciar sesión y decidir si se queda.
 - [x] Portada: se reutiliza la foto con el póster (IMG-111).
 
-### Investigación 2026 (vinculada con Psicología UGB - provisional)
-- [ ] Título oficial.
-- [ ] Autores, asesor y consentimiento.
-- [ ] Tu rol.
-- [ ] Metodología e instrumento.
-- [ ] Tamaño de muestra publicable (se mencionaron 277 respuestas - confirmar).
-- [ ] Resultados autorizados.
+### Investigación 2026 - Apoyo psicológico en Sesori (`psychology-support-sesori-2026`)
+- [x] Título, periodo (febrero - junio de 2026), metodología, muestra (277), resultados y brochure (2026-12-25).
+- [x] Autores: los cinco integrantes del brochure (2026-12-25).
+- [ ] Consentimiento de los cuatro coautores para publicar sus nombres.
+- [ ] Asesor, si lo hubo.
+- [ ] Aprobación del texto.
+- [ ] Periodo: el CV dice enero a julio de 2026.
 - [ ] Reconocimiento exacto (se mencionó mención honorífica en Expociencia Estudiantil 2026 - confirmar).
 - [ ] Evidencia, documentos y fotografías (IMG-080 a IMG-083).
 

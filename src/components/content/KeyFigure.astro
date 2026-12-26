@@ -1,0 +1,39 @@
+---
+// Dato clave de una investigación: ocupa el lugar de la portada cuando no hay foto.
+interface Props {
+  value: string;
+  label: string;
+}
+
+const { value, label } = Astro.props;
+---
+
+<p><strong>{value}</strong><span>{label}</span></p>
+
+<style>
+  p {
+    display: grid;
+    align-content: center;
+    gap: 0.75rem;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 2rem;
+    background: var(--primary);
+    color: var(--paper);
+    text-align: center;
+  }
+
+  strong {
+    color: var(--accent);
+    font: 700 clamp(3rem, 8vw, 4.25rem) / 1 var(--font-title);
+  }
+
+  span {
+    max-width: 16rem;
+    margin-inline: auto;
+    font-size: 1.125rem;
+    line-height: 1.45;
+  }
+</style>

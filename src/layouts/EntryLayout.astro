@@ -2,11 +2,13 @@
 import type { MarkdownHeading } from 'astro';
 import type { CollectionEntry } from 'astro:content';
 import Gallery from '../components/content/Gallery.astro';
+import KeyFigure from '../components/content/KeyFigure.astro';
 import Lightbox from '../components/content/Lightbox.astro';
+import Icon from '../components/Icon.astro';
 import StudyFacts from '../components/content/StudyFacts.astro';
 import Picture from '../components/content/Picture.astro';
 import { t } from '../i18n/ui';
-import { formatPeriod } from '../lib/content';
+import { formatPeriod, keepRanges } from '../lib/content';
 import BaseLayout from './BaseLayout.astro';
 
 interface Props {
@@ -28,6 +30,7 @@ const facts =
       ].filter(([, value]) => value)
     : [];
 const documents = entry.collection === 'research' ? entry.data.documents : [];
+const figure = entry.collection === 'research' ? entry.data.keyFigure : undefined;
 
 const sections = headings.filter(({ depth }) => depth === 2);
 const parent =
@@ -41,10 +44,14 @@ const parent =
     <header>
       <div>
         <a class="parent" href={parent.href}>{parent.label}</a>
-        <h1 class:list={{ long: data.title.length > 90 }}>{data.title}</h1>
+        <h1 class:list={{ long: data.title.length > 90 }}>{keepRanges(data.title)}</h1>
         <p>{data.description}</p>
+        {documents.map(({ label, file }) => (
+          <a class="button document" href={file}>{label}<Icon name="arrow" size="0.9rem" /></a>
+        ))}
       </div>
       {data.cover && <div class="cover"><Picture src={data.cover} alt={data.coverAlt ?? ''} eager /></div>}
+      {!data.cover && figure && <div class="cover figure"><KeyFigure {...figure} /></div>}
     </header>
 
     {entry.collection === 'research' && <StudyFacts data={entry.data} />}
@@ -68,12 +75,6 @@ const parent =
 
     <div class="prose">
       <slot />
-      {documents.length > 0 && (
-        <Fragment>
-          <h2>{ui.documents}</h2>
-          <ul>{documents.map(({ label, file }) => <li><a href={file}>{label}</a></li>)}</ul>
-        </Fragment>
-      )}
       {data.gallery.length > 0 && (
         <Fragment>
           <h2>{ui.gallery}</h2>
@@ -114,6 +115,16 @@ const parent =
   header p {
     margin: 0;
     font-size: 1.0625rem;
+  }
+
+  .document {
+    margin-top: 1.5rem;
+  }
+
+  .figure {
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    border-radius: 1rem;
   }
 
   .cover :global(img) {

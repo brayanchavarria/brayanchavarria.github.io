@@ -20,8 +20,8 @@ period:
 methodology: "Enfoque cuantitativo, exploratorio y descriptivo."
 instrument: "Cuestionarios estructurados aplicados de forma digital y presencial."
 sampleSize: 390
-population: "Población adulta del distrito de Sesori."
-results: []               # Resultados cuantitativos del póster: publicar solo los autorizados
+population: "Personas mayores de 18 años del distrito de Sesori."
+results: []               # los autorizados por Brayan (2026-12-25) están en el texto
 presentedAt:
   - event: "Concurso de Investigación Estudiantil de la Universidad Gerardo Barrios (CIE-UGB)"
     scope: "nacional"
@@ -34,7 +34,9 @@ recognition:
     event: "4.º Concurso de Investigación Estudiantil (CIE-UGB)"
     year: 2025
     evidence: "Diploma visible en IMG-073; concurso del 18 de junio de 2025"
-documents: []
+documents:
+  - label: "Ver brochure / infografía (PDF)"
+    file: "/documents/research/mental-health-sesori-2025-brochure-es.pdf"
 highlight: false
 featured: false
 draft: true
@@ -69,6 +71,20 @@ La investigación surge como una respuesta académica y social ante las problem�
 ## Resultados
 
 Los resultados permitieron identificar síntomas emocionales frecuentes, barreras como el estigma, la desinformación y la falta de acceso a servicios psicológicos, así como una disposición positiva de la población hacia el aprendizaje y la búsqueda de apoyo. Esta y las demás investigaciones forman parte de un proceso orientado al diseño posterior de un plan de acción, con el objetivo de contribuir al bienestar emocional y a la atención de las necesidades de esta población.
+
+### Síntomas más frecuentes
+
+- Alteraciones del sueño: **87%**.
+- Evitación por ansiedad: **83%**.
+- Pensamientos negativos: **79%**.
+- Ansiedad frecuente: **57%**.
+
+### Barreras para acceder a orientación psicológica
+
+- Falta de tiempo: **157 personas**.
+- Falta de acceso a internet: **79 personas**.
+- Costos: **65 personas**.
+- Lejanía geográfica: **61 personas**.
 
 ## Presentaciones
 

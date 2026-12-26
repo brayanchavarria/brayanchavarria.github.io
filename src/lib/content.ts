@@ -13,6 +13,9 @@ export async function getEntries<C extends CollectionKey>(collection: C, lang: L
 /** "es/susi-2026" -> "susi-2026" */
 export const slugOf = (entry: { id: string }) => entry.id.split('/').pop()!;
 
+/** Evita que un rango como 2020-2025 se parta entre dos líneas. */
+export const keepRanges = (text: string) => text.replace(/(\d)-(?=\d)/g, '$1\u2060-\u2060');
+
 /** Fecha legible a partir de AAAA, AAAA-MM o AAAA-MM-DD. */
 export function formatDate(value: string, lang: Lang): string {
   const [year, month, day] = value.split('-').map(Number);

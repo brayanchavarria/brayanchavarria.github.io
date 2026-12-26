@@ -21,7 +21,6 @@ const es = {
   population: 'Población',
   sample: 'Muestra',
   participants: (count: number) => `${count} participantes`,
-  documents: 'Documentos',
   gallery: 'Galería',
   contents: 'En esta página',
   viewer: {

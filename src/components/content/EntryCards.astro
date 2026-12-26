@@ -1,7 +1,8 @@
 ---
 // Listados de Trayectoria e Investigación. Toda la tarjeta enlaza a su página.
 import type { CollectionEntry } from 'astro:content';
-import { formatPeriod, slugOf } from '../../lib/content';
+import { formatPeriod, keepRanges, slugOf } from '../../lib/content';
+import KeyFigure from './KeyFigure.astro';
 import Picture from './Picture.astro';
 
 interface Props {
@@ -18,9 +19,10 @@ const cards = entries.map((entry) => {
   const { data } = entry;
   return {
     href: `${base}${slugOf(entry)}/`,
-    title: data.title,
+    title: keepRanges(data.title),
     date: data.period ? formatPeriod(data.period, data.lang) : String(data.year),
     text: data.card?.text ?? data.description,
+    figure: 'keyFigure' in data ? data.keyFigure : undefined,
     cover: data.card?.cover ?? data.cover,
     coverAlt: (data.card?.cover ? data.card.coverAlt : data.coverAlt) ?? '',
   };
@@ -33,7 +35,11 @@ const cards = entries.map((entry) => {
     {cards.map((card, index) => (
       <li>
         <div class="cover">
-          {card.cover && <Picture src={card.cover} alt={card.coverAlt} eager={index < 2} />}
+          {card.cover ? (
+            <Picture src={card.cover} alt={card.coverAlt} eager={index < 2} />
+          ) : (
+            card.figure && <KeyFigure {...card.figure} />
+          )}
         </div>
         <div class="text">
           <h2><a href={card.href}>{card.title}</a></h2>
