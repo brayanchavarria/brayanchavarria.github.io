@@ -8,8 +8,8 @@
 
 body {
   margin: 0;
-  background: var(--ivory);
-  color: var(--charcoal);
+  background: var(--paper);
+  color: var(--ink);
   font: 1.125rem/1.7 var(--font-body);
   overflow-wrap: break-word;
 }
@@ -17,7 +17,7 @@ body {
 h1,
 h2,
 h3 {
-  color: var(--forest);
+  color: var(--primary);
   font-family: var(--font-title);
   font-weight: 600;
   line-height: 1.2;
@@ -35,8 +35,8 @@ h2 {
 }
 
 a {
-  color: var(--forest);
-  text-decoration-color: var(--sand);
+  color: var(--primary);
+  text-decoration-color: var(--accent);
   text-decoration-thickness: 0.15em;
   text-underline-offset: 0.2em;
 }
@@ -46,7 +46,7 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 3px solid var(--forest);
+  outline: 3px solid var(--primary);
   outline-offset: 3px;
 }
 
@@ -82,7 +82,7 @@ img {
   width: 3rem;
   height: 4px;
   margin-bottom: 1rem;
-  background: var(--sand);
+  background: var(--accent);
 }
 
 .prose h3 {
@@ -95,7 +95,7 @@ img {
 }
 
 .prose li::marker {
-  color: var(--forest);
+  color: var(--primary);
   font-weight: 600;
 }
 
@@ -109,18 +109,18 @@ img {
 .prose th,
 .prose td {
   padding: 0.6rem 0.9rem 0.6rem 0;
-  border-bottom: 1px solid color-mix(in srgb, var(--sage) 55%, var(--ivory));
+  border-bottom: 1px solid color-mix(in srgb, var(--secondary) 40%, var(--paper));
   text-align: left;
   vertical-align: top;
 }
 
 .prose th {
-  color: var(--forest);
+  color: var(--primary);
 }
 
 .prose blockquote {
   padding-left: 1.25rem;
-  border-left: 3px solid var(--sand);
+  border-left: 3px solid var(--accent);
 }
 
 /* Galerías: columnas iguales y todas las miniaturas en 4:3 */
@@ -136,7 +136,7 @@ img {
   overflow: hidden;
   aspect-ratio: 4 / 3;
   border-radius: 0.75rem;
-  background: var(--mist);
+  background: var(--tint);
   cursor: zoom-in;
 }
 
@@ -178,8 +178,8 @@ img {
   position: absolute;
   left: -100vw;
   padding: 0.75rem 1rem;
-  background: var(--forest);
-  color: var(--ivory);
+  background: var(--primary);
+  color: var(--paper);
 }
 
 .skip-link:focus {
@@ -191,11 +191,11 @@ html {
   scroll-padding-top: 1rem;
 }
 
-/* Marco Sage de la referencia, solo donde sobra ancho */
+/* Marco de la referencia, solo donde sobra ancho */
 @media (min-width: 64rem) {
   body {
     min-height: 100dvh;
-    border: 0.75rem solid var(--sage);
+    border: 0.75rem solid var(--primary);
   }
 }
 
@@ -216,14 +216,20 @@ html {
   box-sizing: content-box;
   padding: 0.25rem;
   border-radius: 50%;
-  background: var(--sand);
-  color: var(--forest);
+  background: var(--accent);
+  color: var(--primary);
 }
 
 .button.solid {
-  border-color: var(--forest);
-  background: var(--forest);
-  color: var(--ivory);
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--paper);
+}
+
+.button:hover {
+  border-color: var(--secondary);
+  background: var(--secondary);
+  color: var(--paper);
 }
 
 .pill {
@@ -231,10 +237,10 @@ html {
   align-items: center;
   gap: 0.4rem;
   padding: 0.3rem 0.8rem;
-  border: 1px solid var(--sage);
+  border: 1px solid var(--secondary);
   border-radius: 2rem;
-  background: var(--mist);
-  color: var(--charcoal);
+  background: var(--paper);
+  color: var(--ink);
   font-size: clamp(0.8rem, 2.4vw, 0.95rem);
   line-height: 1.4;
   white-space: nowrap;

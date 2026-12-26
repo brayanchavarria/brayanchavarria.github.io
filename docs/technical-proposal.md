@@ -3,6 +3,8 @@
 Estado: **aprobada por Brayan el 2026-12-25**. Etapa 1 (base) implementada en local. Etapa 2 (portada) construida, en revisión final. Las demás, pendientes.
 Cada etapa empieza solo con la aprobación de Brayan.
 
+> Los colores de este documento son los de la paleta anterior. La vigente está en `BRAND_GUIDELINES.md` (cambio del 2026-12-25).
+
 ## 1. Versiones y dependencias
 
 Versiones consultadas en npm el 2026-12-25. Se volverán a comprobar el día de la instalación.

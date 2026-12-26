@@ -84,8 +84,8 @@ const { viewer } = t(Astro.props.lang);
     margin: 0;
     padding: 0;
     border: 0;
-    background: var(--charcoal);
-    color: var(--ivory);
+    background: var(--ink);
+    color: var(--paper);
   }
 
   dialog[open] {
@@ -147,7 +147,7 @@ const { viewer } = t(Astro.props.lang);
     width: 3rem;
     height: 3rem;
     padding: 0;
-    border: 1px solid var(--sage);
+    border: 1px solid var(--accent);
     border-radius: 50%;
     background: none;
     color: inherit;
@@ -155,11 +155,11 @@ const { viewer } = t(Astro.props.lang);
   }
 
   button:hover {
-    background: var(--forest);
+    background: var(--secondary);
   }
 
   button:focus-visible {
-    outline-color: var(--sand);
+    outline-color: var(--accent);
   }
 
   svg {

@@ -42,12 +42,12 @@ const copies = [0, 1, 2, 3];
     margin-block: -1.25rem;
   }
 
-  /* Franja Sage inclinada que asoma detrás de la banda */
+  /* Franja arena inclinada que asoma detrás de la banda */
   .ticker::before {
     content: '';
     position: absolute;
     inset: 1.25rem 0;
-    background: var(--sage);
+    background: var(--accent);
     transform: skewY(-1.2deg);
   }
 
@@ -55,7 +55,8 @@ const copies = [0, 1, 2, 3];
     position: relative;
     display: flex;
     align-items: center;
-    background: var(--sand);
+    background: var(--secondary);
+    color: var(--paper);
   }
 
   .window {
@@ -89,7 +90,7 @@ const copies = [0, 1, 2, 3];
   li::before {
     content: '✦' / '';
     margin-inline: 1.25rem;
-    color: var(--forest);
+    color: var(--accent);
   }
 
   button {
@@ -104,11 +105,16 @@ const copies = [0, 1, 2, 3];
     cursor: pointer;
   }
 
+  button:focus-visible {
+    outline-color: var(--paper);
+    outline-offset: -4px;
+  }
+
   button::before {
     content: '';
     width: 0.7rem;
     height: 0.8rem;
-    border-inline: 0.22rem solid var(--forest);
+    border-inline: 0.22rem solid var(--paper);
   }
 
   .paused button::before {
@@ -116,7 +122,7 @@ const copies = [0, 1, 2, 3];
     height: 0;
     border-block: 0.45rem solid transparent;
     border-right: 0;
-    border-left: 0.7rem solid var(--forest);
+    border-left: 0.7rem solid var(--paper);
   }
 
   @keyframes slide {

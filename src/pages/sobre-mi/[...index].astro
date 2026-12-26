@@ -32,7 +32,7 @@ const { Content } = await render(entry);
     margin-inline: auto;
   }
 
-  /* Arco Sand con contorno Sage detrás de una foto sin fondo */
+  /* Arco arena con contorno detrás de una foto sin fondo */
   .stage {
     position: relative;
     display: flex;
@@ -40,7 +40,7 @@ const { Content } = await render(entry);
     width: min(100%, 22rem);
     aspect-ratio: 5 / 6;
     margin: 0 auto 2.5rem;
-    border-bottom: 4px solid var(--forest);
+    border-bottom: 4px solid var(--primary);
   }
 
   .stage::before,
@@ -55,13 +55,13 @@ const { Content } = await render(entry);
   }
 
   .stage::before {
-    background: var(--sand);
+    background: var(--accent);
   }
 
   .stage::after {
     left: 23%;
     height: 100%;
-    border: 1.5px solid var(--sage);
+    border: 1.5px solid var(--secondary);
     border-bottom: 0;
   }
 

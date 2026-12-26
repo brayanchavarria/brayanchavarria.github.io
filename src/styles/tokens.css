@@ -1,11 +1,11 @@
-/* Forest Editorial */
+/* Paleta del sitio (2026-12-25). Contrastes en BRAND_GUIDELINES.md. */
 :root {
-  --forest: #173b35;
-  --sage: #6f8f83; /* solo líneas y texto grande: 3.16:1 sobre Ivory */
-  --sand: #d6c7a1; /* sobre Ivory, solo decoración */
-  --ivory: #f4f2ea;
-  --charcoal: #252b2a;
-  --mist: color-mix(in srgb, var(--sage) 14%, var(--ivory)); /* tinte de la paleta */
+  --primary: #163b43; /* títulos, botones, bloques oscuros y bordes principales */
+  --secondary: #426b70; /* banda, líneas y estados hover */
+  --accent: #b9a58a; /* sobre --paper, solo decoración: no usar para texto */
+  --paper: #f3f0e8; /* páginas y tarjetas */
+  --ink: #242a2d; /* texto */
+  --tint: color-mix(in srgb, var(--secondary) 14%, var(--paper)); /* espacio de una foto mientras carga */
 
   --font-title: var(--font-playfair), Georgia, serif;
   --font-body: var(--font-source-sans), Arial, sans-serif;

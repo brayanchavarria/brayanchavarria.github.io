@@ -3,7 +3,7 @@
 ## Project
 Build Brayan Chavarría's bilingual personal portfolio. Read `README.md`, `BRAND_GUIDELINES.md`, `ARCHITECTURE.md` and `CONTENT_INVENTORY.md` before substantial work.
 
-The site combines professional, academic, technological and creative work. Visual direction: **Forest Editorial**.
+The site combines professional, academic, technological and creative work. Visual direction: editorial + technological (palette below).
 
 ## Working principles
 1. Inspect the repository before changing files.
@@ -20,17 +20,17 @@ The site combines professional, academic, technological and creative work. Visua
 12. Write portfolio content (bio, descriptions, alt text) in first person, like a personal blog (rule set 2026-12-24).
 
 ## Visual system
-Use exactly:
-- Forest Green `#173B35`
-- Sage Green `#6F8F83`
-- Muted Sand `#D6C7A1`
-- Ivory `#F4F2EA`
-- Charcoal `#252B2A`
+Use exactly (palette set by Brayan on 2026-12-25, replaces Forest Editorial):
+- Primary dark `#163B43`
+- Secondary `#426B70`
+- Sand accent `#B9A58A` (decoration only on the background, never text)
+- Background `#F3F0E8`
+- Text `#242A2D`
 
 Editorial + technological: clear hierarchy, whitespace, real photography, restrained interface details and subtle motion. Do not create a generic developer dashboard or use stock photos to represent Brayan's personal experiences.
 
 ## Technical rules
-- Stack: Astro + TypeScript + Markdown. Plain CSS with custom properties for the Forest Editorial palette; no Tailwind CSS (decided 2026-12-24).
+- Stack: Astro + TypeScript + Markdown. Plain CSS with custom properties for the site palette; no Tailwind CSS (decided 2026-12-24).
 - Verify current official documentation and installed versions before configuring.
 - Use plain Markdown for authored content; no MDX (decided 2026-12-24).
 - Generate a static site suitable for GitHub Pages.
@@ -62,4 +62,4 @@ Before full implementation:
 2. Verify current Astro and GitHub Pages deployment guidance.
 3. Propose final structure and minimal dependencies.
 4. Wait for Brayan's approval before initializing the app.
-5. Build a first responsive homepage prototype using Forest Editorial.
+5. Build a first responsive homepage prototype using the site palette.

@@ -62,7 +62,7 @@ const cards = entries.map((entry) => {
     width: 3rem;
     height: 4px;
     margin-top: 1rem;
-    background: var(--sand);
+    background: var(--accent);
   }
 
   ul {
@@ -84,19 +84,19 @@ const cards = entries.map((entry) => {
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    border: 1px solid color-mix(in srgb, var(--sage) 55%, var(--ivory));
+    border: 1px solid color-mix(in srgb, var(--secondary) 40%, var(--paper));
     border-radius: 1rem;
-    background: var(--mist);
+    background: var(--paper);
   }
 
   li:hover {
-    border-color: var(--forest);
+    border-color: var(--secondary);
   }
 
   .cover {
     overflow: hidden;
     aspect-ratio: 4 / 3;
-    background: var(--sand);
+    background: var(--accent);
   }
 
   .cover :global(img) {
@@ -121,7 +121,7 @@ const cards = entries.map((entry) => {
   }
 
   li:hover h2 a {
-    text-decoration: underline 0.08em var(--sand);
+    text-decoration: underline 0.08em var(--accent);
     text-underline-offset: 0.2em;
   }
 
@@ -137,7 +137,7 @@ const cards = entries.map((entry) => {
   }
 
   li:has(a:focus-visible) {
-    outline: 3px solid var(--forest);
+    outline: 3px solid var(--primary);
     outline-offset: 3px;
   }
 
@@ -149,7 +149,7 @@ const cards = entries.map((entry) => {
 
   .date {
     margin-top: 0.6rem;
-    color: var(--forest);
+    color: var(--primary);
     font-size: 1rem;
     font-weight: 600;
   }

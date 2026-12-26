@@ -6,7 +6,7 @@ Sitio estático, bilingüe y basado en contenido, mantenido en GitHub y publicad
 ## Stack propuesto
 - Astro: framework y generación estática.
 - TypeScript: tipado y lógica cuando se necesite.
-- CSS propio: variables CSS para la paleta Forest Editorial y estilos por componente. Sin Tailwind CSS (decisión del 2026-12-24).
+- CSS propio: variables CSS para la paleta del sitio (`BRAND_GUIDELINES.md`) y estilos por componente. Sin Tailwind CSS (decisión del 2026-12-24).
 - Markdown (sin MDX): perfil, proyectos, experiencias, investigaciones y blog.
 - GitHub: código, historial y recursos públicos.
 - GitHub Pages: alojamiento estático.

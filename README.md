@@ -2,7 +2,7 @@
 
 Portafolio personal, académico, tecnológico y creativo.
 
-- Identidad: Forest Editorial
+- Identidad: editorial y tecnológica (`BRAND_GUIDELINES.md`)
 - Idiomas: español e inglés
 - Stack: Astro + TypeScript + Markdown, con CSS propio (sin Tailwind CSS ni MDX; decisión del 2026-12-24)
 - Publicación prevista: GitHub Pages

@@ -3,6 +3,8 @@
 Estado: **propuesta, sin implementar**. Fuente del texto: `src/content/profile/es/sobre-mi.md`.
 Nada de este plan añade, elimina ni reescribe contenido: solo define cómo se presenta el texto original.
 
+> Los colores de este documento son los de la paleta anterior. La vigente está en `BRAND_GUIDELINES.md` (cambio del 2026-12-25).
+
 ## 1. Principios
 
 - **Página editorial**, no tarjeta: columna de lectura cómoda (~65 caracteres, máx. ~680 px) alternada con bandas a todo el ancho, fotografías y citas destacadas.

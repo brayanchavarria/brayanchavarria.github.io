@@ -1,4 +1,4 @@
-# Brand Guidelines - Forest Editorial
+# Brand Guidelines
 
 ## Identidad
 **Marca:** Brayan Chavarría  
@@ -9,15 +9,27 @@ La identidad debe transmitir curiosidad, rigor, creatividad, crecimiento y vocac
 
 ## Paleta oficial
 
-| Nombre | HEX | Uso |
-|---|---|---|
-| Forest Green | `#173B35` | Identidad principal, navegación y fondos destacados |
-| Sage Green | `#6F8F83` | Detalles, innovación y estados interactivos |
-| Muted Sand | `#D6C7A1` | Acentos cálidos y etiquetas |
-| Ivory | `#F4F2EA` | Fondo principal |
-| Charcoal | `#252B2A` | Texto y contraste |
+Elegida por Brayan el 2026-12-25. Reemplaza a la paleta anterior, Forest Editorial.
 
-Ivory debe predominar en lectura; Charcoal en texto; Forest Green en identidad; Sage Green y Muted Sand como acentos. Mantener contraste accesible.
+| Color | HEX | Variable | Uso |
+|---|---|---|---|
+| Principal oscuro | `#163B43` | `--primary` | Títulos, botones, bloque «¿Quién es Brayan Chavarría?» y bordes principales |
+| Secundario | `#426B70` | `--secondary` | Banda, líneas, acentos y estados hover |
+| Arena | `#B9A58A` | `--accent` | Subrayados, forma detrás del retrato, arco de «Sobre mí» y detalles sutiles |
+| Fondo | `#F3F0E8` | `--paper` | Páginas y tarjetas |
+| Texto | `#242A2D` | `--ink` | Texto principal |
+
+### Contraste (WCAG AA pide 4.5 para texto normal)
+
+| Combinación | Contraste | Uso |
+|---|---|---|
+| Texto sobre Fondo | 12.77 | Lectura |
+| Principal sobre Fondo, y al revés | 10.59 | Títulos, botones y bloque oscuro |
+| Texto sobre Arena | 6.10 | Franja de borrador y reconocimientos |
+| Secundario sobre Fondo, y al revés | 5.17 | Banda y estados hover |
+| Arena sobre Principal, y al revés | 5.06 | Datos del bloque oscuro e iconos |
+| Arena sobre Secundario | 2.47 | Solo decoración |
+| Arena sobre Fondo | 2.09 | Solo decoración, nunca texto |
 
 ## Dirección visual
 Editorial + tecnológica:

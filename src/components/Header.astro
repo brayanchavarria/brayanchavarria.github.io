@@ -74,7 +74,7 @@ const isCurrent = (href: string) => (href === '/' ? Astro.url.pathname === '/' :
     width: 2.5rem;
     aspect-ratio: 1;
     border-radius: 50%;
-    background: var(--sand);
+    background: var(--accent);
   }
 
   button {
@@ -83,10 +83,10 @@ const isCurrent = (href: string) => (href === '/' ? Astro.url.pathname === '/' :
     gap: 0.6rem;
     min-height: 2.75rem;
     padding: 0 1rem;
-    border: 1px solid var(--forest);
+    border: 1px solid var(--primary);
     border-radius: 2rem;
     background: none;
-    color: var(--forest);
+    color: var(--primary);
     font: 600 1rem var(--font-body);
     cursor: pointer;
   }
@@ -108,7 +108,7 @@ const isCurrent = (href: string) => (href === '/' ? Astro.url.pathname === '/' :
   ul {
     margin: 1rem 0 0;
     padding: 0;
-    border-top: 1px solid var(--sage);
+    border-top: 1px solid var(--secondary);
     list-style: none;
   }
 
@@ -116,7 +116,7 @@ const isCurrent = (href: string) => (href === '/' ? Astro.url.pathname === '/' :
     display: block;
     padding: 0.7rem 0;
     white-space: nowrap;
-    color: var(--charcoal);
+    color: var(--ink);
     text-decoration: none;
   }
 
@@ -125,10 +125,17 @@ const isCurrent = (href: string) => (href === '/' ? Astro.url.pathname === '/' :
     cursor: default;
   }
 
+  li a:hover {
+    color: var(--secondary);
+  }
+
+  li [aria-current] {
+    color: var(--primary);
+  }
+
   li a:hover,
   li [aria-current] {
-    color: var(--forest);
-    text-decoration: underline 0.15em var(--sand);
+    text-decoration: underline 0.15em var(--accent);
     text-underline-offset: 0.4em;
   }
 
@@ -140,10 +147,16 @@ const isCurrent = (href: string) => (href === '/' ? Astro.url.pathname === '/' :
     margin-top: 0.5rem;
     padding: 0.5rem 1.25rem;
     border-radius: 2rem;
-    background: var(--forest);
-    color: var(--ivory);
+    background: var(--primary);
+    color: var(--paper);
     text-align: center;
     opacity: 1;
+  }
+
+  .contact > a:hover {
+    background: var(--secondary);
+    color: var(--paper);
+    text-decoration: none;
   }
 
   @media (min-width: 70rem) {

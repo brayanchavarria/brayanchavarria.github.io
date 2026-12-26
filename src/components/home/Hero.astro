@@ -27,11 +27,11 @@ const { home } = ui;
   <div class="stage">
     <svg class="shapes" viewBox="0 0 400 400" aria-hidden="true">
       <path
-        fill="var(--sand)"
+        fill="var(--accent)"
         d="M75 178c28-34 72-28 104-66 30-36 78-70 128-48 54 24 62 92 50 150-12 60-8 118-50 160H92c-34-40-52-150-17-196Z"></path>
       <g fill="none" stroke-width="1.5">
-        <ellipse stroke="var(--sand)" cx="176" cy="196" rx="138" ry="126" transform="rotate(-28 176 196)"></ellipse>
-        <ellipse stroke="var(--sage)" cx="212" cy="232" rx="166" ry="128" transform="rotate(-16 212 232)"></ellipse>
+        <ellipse stroke="var(--accent)" cx="176" cy="196" rx="138" ry="126" transform="rotate(-28 176 196)"></ellipse>
+        <ellipse stroke="var(--secondary)" cx="212" cy="232" rx="166" ry="128" transform="rotate(-16 212 232)"></ellipse>
       </g>
     </svg>
     <Picture src={profile.portrait} alt={profile.portraitAlt} eager />
@@ -53,11 +53,11 @@ const { home } = ui;
 
   .greeting {
     /* Cuatro esquinas, como un marco de selección */
-    --corner: linear-gradient(var(--sand) 0 0);
+    --corner: linear-gradient(var(--accent) 0 0);
     display: inline-block;
     margin: 0 0 1.5rem;
     padding: 0.4rem 0.9rem;
-    border: 1px solid var(--sand);
+    border: 1px solid var(--accent);
     background:
       var(--corner) 0 0,
       var(--corner) 100% 0,
@@ -76,13 +76,13 @@ const { home } = ui;
 
   .degree {
     margin: 0.5rem 0 1.5rem;
-    color: var(--forest);
+    color: var(--primary);
     font: 500 clamp(1.5rem, 3.4vw, 2.35rem) / 1.35 var(--font-title);
     text-wrap: balance;
   }
 
   .degree span {
-    text-decoration: underline 0.12em var(--sand);
+    text-decoration: underline 0.12em var(--accent);
     text-underline-offset: 0.18em;
   }
 

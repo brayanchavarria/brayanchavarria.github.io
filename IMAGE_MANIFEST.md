@@ -61,14 +61,14 @@ Fotografías que podrían acompañar la biografía (`src/content/profile/es/sobr
 
 | ID | Archivo | Carpeta | Uso | Obligatoria | Estado |
 |---|---|---|---|---|---|
-| IMG-003 | `og-image.jpg` | `public/images/site/` | Vista previa al compartir en redes (1200×630, JPG por compatibilidad) | Recomendada | Pendiente (se puede diseñar con la identidad Forest Editorial y tu retrato aprobado) |
+| IMG-003 | `og-image.jpg` | `public/images/site/` | Vista previa al compartir en redes (1200×630, JPG por compatibilidad) | Recomendada | Pendiente (se puede diseñar con la identidad del sitio y tu retrato aprobado) |
 
 ### Experiencias - `public/images/experiences/`
 
 | ID | Archivo | Carpeta | Uso | Obligatoria | Estado |
 |---|---|---|---|---|---|
 | IMG-010 | `cover.webp` | `public/images/experiences/susi-2026/` | Portada SUSI 2026: yo con el certificado de finalización frente a una estantería de libros (recorte horizontal 3:2 de `cover.jpeg`) | Sí | Aprobada para publicar (confirmado por Brayan, 2026-12-25) |
-| IMG-210 | `card.webp` | `public/images/experiences/susi-2026/` | Tarjeta de SUSI 2026 en *Trayectoria*: la misma foto de IMG-010 con encuadre más abierto (recorte 4:3 de `cover.jpeg`) | Sí | Pendiente de revisar el encuadre (Brayan) |
+| IMG-210 | `card.webp` | `public/images/experiences/susi-2026/` | Tarjeta de SUSI 2026 en *Trayectoria*: la misma foto de IMG-010 con encuadre más abierto (recorte 4:3 de `cover.jpeg`) | Sí | Aprobada para publicar (confirmada por Brayan, 2026-12-25) |
 | IMG-131 | `certificate.webp` | `public/images/experiences/susi-2026/` | Certificado oficial de finalización: «Study of the U.S. Institute for Student Leaders on Civic Engagement at the Institute for Training and Development», 3 de julio al 7 de agosto de 2026 | Sí | Aprobada para publicar (certificado oficial y permiso confirmados por Brayan, 2026-12-25) |
 | IMG-132 | `amherst-college-01.webp` | `public/images/experiences/susi-2026/` | Yo junto al letrero de Amherst College | Opcional | Aprobada para publicar (confirmado por Brayan, 2026-12-25) |
 | IMG-133 | `umass-amherst-01.webp` | `public/images/experiences/susi-2026/` | Letrero de University of Massachusetts Amherst | Opcional | Aprobada para publicar (confirmado por Brayan, 2026-12-25) |
@@ -205,7 +205,7 @@ Sin imágenes previstas hasta definir los primeros artículos. Cada artículo us
 | IMG-106 | `about-research.webp` | `profile/` | | | | | | | | Pendiente de selección |
 | IMG-108 | `about-future.webp` | `profile/` | | | | | | | | Pendiente de selección |
 | IMG-010 | `cover.webp` | `experiences/susi-2026/` | Yo con el certificado de finalización frente a una estantería de libros | Brayan Chavarría (archivo personal) | Uso autorizado (confirmado por Brayan, 2026-12-25) | No, aparte de Brayan | No | Sonrío con mi certificado de SUSI 2026 en las manos, frente a una estantería de libros. | Pendiente (traducción) | Aprobada para publicar |
-| IMG-210 | `card.webp` | `experiences/susi-2026/` | Misma toma de IMG-010, con encuadre más abierto | Brayan Chavarría (archivo personal) | Uso autorizado (misma foto de IMG-010) | No, aparte de Brayan | No | Sonrío con mi certificado de SUSI 2026 en las manos, frente a una estantería de libros. | Pendiente (traducción) | Pendiente de revisar el encuadre |
+| IMG-210 | `card.webp` | `experiences/susi-2026/` | Misma toma de IMG-010, con encuadre más abierto | Brayan Chavarría (archivo personal) | Uso autorizado (misma foto de IMG-010) | No, aparte de Brayan | No | Sonrío con mi certificado de SUSI 2026 en las manos, frente a una estantería de libros. | Pendiente (traducción) | Aprobada para publicar |
 | IMG-131 | `certificate.webp` | `experiences/susi-2026/` | Certificado oficial de finalización: «Study of the U.S. Institute for Student Leaders on Civic Engagement at the Institute for Training and Development», 3 de julio al 7 de agosto de 2026 | Brayan Chavarría (archivo personal) | Uso autorizado (confirmado por Brayan, 2026-12-25) | No, aparte de Brayan si aparece | No | Mi certificado de finalización del Study of the U.S. Institute for Student Leaders on Civic Engagement, del 3 de julio al 7 de agosto de 2026. | Pendiente (traducción) | Aprobada para publicar |
 | IMG-132 | `amherst-college-01.webp` | `experiences/susi-2026/` | Yo junto al letrero de Amherst College | Brayan Chavarría (archivo personal) | Uso autorizado (confirmado por Brayan, 2026-12-25) | No, aparte de Brayan si aparece | No | De pie junto al letrero de Amherst College en un día soleado. | Pendiente (traducción) | Aprobada para publicar |
 | IMG-133 | `umass-amherst-01.webp` | `experiences/susi-2026/` | Letrero de University of Massachusetts Amherst | Brayan Chavarría (archivo personal) | Uso autorizado (confirmado por Brayan, 2026-12-25) | No, aparte de Brayan si aparece | No | Letrero de la Universidad de Massachusetts en Amherst, rodeado de árboles. | Pendiente (traducción) | Aprobada para publicar |
