@@ -1,19 +1,14 @@
 ---
-import { galleryRows, tileClasses } from '../../lib/gallery.mjs';
+import { galleryClasses, galleryTiles } from '../../lib/gallery.mjs';
 
 interface Props {
   photos: { src: string; alt: string }[];
 }
 
-const rows = await galleryRows(Astro.props.photos);
+const { photos } = Astro.props;
+const tiles = await galleryTiles(photos);
 ---
 
-<div class="gallery">
-  {rows.map(({ tiles, units }) => (
-    <div class="gallery-row" style={`--units:${units}`}>
-      {tiles.map((tile) => (
-        <a class:list={tileClasses(tile)} href={tile.href}><img {...tile.img} /></a>
-      ))}
-    </div>
-  ))}
+<div class:list={galleryClasses(photos.length)}>
+  {tiles.map(({ href, img }) => <a class="photo" href={href}><img {...img} /></a>)}
 </div>

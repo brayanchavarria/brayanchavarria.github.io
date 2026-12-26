@@ -1,4 +1,4 @@
-import { galleryRows, tileClasses } from './gallery.mjs';
+import { galleryClasses, galleryTiles } from './gallery.mjs';
 import { imageSize } from './image-size.mjs';
 
 /** @typedef {import('hast').Element} Element */
@@ -27,22 +27,11 @@ const element = (tagName, properties, children = []) => ({ type: 'element', tagN
 
 /** @param {{ src: string, alt: string }[]} photos */
 async function gallery(photos) {
-  const rows = await galleryRows(photos);
+  const tiles = await galleryTiles(photos);
   return element(
     'div',
-    { className: ['gallery'] },
-    rows.map(({ tiles, units }) =>
-      element(
-        'div',
-        { className: ['gallery-row'], style: `--units:${units}` },
-        tiles.map((tile) => {
-          const { srcset, ...img } = tile.img;
-          return element('a', { className: tileClasses(tile), href: tile.href }, [
-            element('img', { ...img, srcSet: srcset }),
-          ]);
-        }),
-      ),
-    ),
+    { className: galleryClasses(photos.length) },
+    tiles.map(({ href, img }) => element('a', { className: ['photo'], href }, [element('img', img)])),
   );
 }
 
