@@ -153,7 +153,8 @@ const isCurrent = (href: string) => (href === '/' ? Astro.url.pathname === '/' :
     opacity: 1;
   }
 
-  .contact > a:hover {
+  .contact > a:hover,
+  .contact > a[aria-current] {
     background: var(--secondary);
     color: var(--paper);
     text-decoration: none;

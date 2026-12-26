@@ -23,7 +23,7 @@ export async function getNav(lang: Lang): Promise<NavItem[]> {
     { label: nav.research, href: has.research ? '/investigacion/' : undefined },
     { label: nav.projects },
     { label: nav.blog },
-    { label: nav.contact },
+    { label: nav.contact, href: '/contacto/' },
   ];
   return items.filter((item) => import.meta.env.DEV || item.href);
 }

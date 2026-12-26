@@ -26,7 +26,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [ ] Frase de presentación / titular (redactada o aprobada por Brayan).
 - [ ] Qué experiencias, proyectos e investigaciones destacar (`featured`).
 - [x] Textos de la banda arena y de las tres tarjetas: definidos por Brayan el 2026-12-25, en `src/i18n/ui.ts`.
-- [ ] Datos públicos para «Contacto» (correo, LinkedIn u otros).
+- [x] Datos públicos para «Contacto» (2026-12-25): correo, LinkedIn, GitHub y CV. Sin teléfono, dirección exacta ni DUI.
 
 ## 2. Sobre mí
 
@@ -176,9 +176,9 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 
 ## 7. Contacto
 
-- [ ] Correo público (puede ser distinto del personal).
-- [ ] URL de LinkedIn.
-- [ ] URL de GitHub.
+- [x] Correo público: brayanchavarriaromero@gmail.com (2026-12-25).
+- [x] URL de LinkedIn: la del CV, linkedin.com/in/brayanchavarria (2026-12-25).
+- [x] URL de GitHub: github.com/brayanchavarria (2026-12-25).
 - [ ] Otras redes que quieras mostrar.
 - [x] CV público en español: `public/documents/cv/brayan-chavarria-cv-es.pdf` (2026-12-25). Revisado: sin dirección exacta, teléfono ni DUI.
 - [ ] CV público en inglés.

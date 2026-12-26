@@ -40,6 +40,20 @@ const es = {
     blog: 'Blog',
     contact: 'Contacto',
   },
+  // Datos públicos aprobados por Brayan el 2026-12-25. Sin teléfono ni dirección.
+  contact: {
+    invitation:
+      'Escríbeme si tienes una oportunidad académica, un proyecto tecnológico o una idea en la que podamos colaborar. Con gusto te leo.',
+    email: 'Correo',
+    address: 'brayanchavarriaromero@gmail.com',
+    copy: 'Copiar correo',
+    copied: 'Correo copiado',
+    copyFailed: 'No se pudo copiar. Selecciona el correo y cópialo a mano.',
+    profiles: [
+      { name: 'LinkedIn', url: 'https://www.linkedin.com/in/brayanchavarria' },
+      { name: 'GitHub', url: 'https://github.com/brayanchavarria' },
+    ],
+  },
   highlightsTitle: 'Trayectoria destacada',
   home: {
     greeting: 'Hola, soy Brayan',

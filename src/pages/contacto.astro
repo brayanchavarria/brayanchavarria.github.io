@@ -1,0 +1,145 @@
+---
+import Icon from '../components/Icon.astro';
+import { t } from '../i18n/ui';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getEntries } from '../lib/content';
+
+const ui = t('es');
+const { contact } = ui;
+const cv = (await getEntries('profile', 'es')).find(({ data }) => data.cv)?.data.cv;
+---
+
+<BaseLayout title={ui.nav.contact} description={contact.invitation}>
+  <div class="layout">
+    <div>
+      <h1>{ui.nav.contact}</h1>
+      <p class="invitation">{contact.invitation}</p>
+      {cv && <a class="button" href={cv} download>{ui.home.cv}<Icon name="download" size="0.9rem" /></a>}
+    </div>
+    <ul>
+      <li>
+        <h2>{contact.email}</h2>
+        <a href={`mailto:${contact.address}`}>{contact.address}</a>
+        <p class="copy">
+          <button class="button solid" type="button" data-address={contact.address} hidden>{contact.copy}</button>
+          <span role="status" data-done={contact.copied} data-failed={contact.copyFailed}></span>
+        </p>
+      </li>
+      {contact.profiles.map(({ name, url }) => (
+        <li>
+          <h2>{name}</h2>
+          <a href={url} rel="me">{url.replace('https://', '').replace('www.', '')}</a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('.copy button')!;
+  const status = document.querySelector<HTMLElement>('.copy [role="status"]')!;
+  let timer = 0;
+
+  // Sin JavaScript no se muestra: el enlace del correo basta.
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    let message = status.dataset.done!;
+    try {
+      await navigator.clipboard.writeText(button.dataset.address!);
+    } catch {
+      message = status.dataset.failed!;
+    }
+    status.textContent = message;
+    clearTimeout(timer);
+    timer = window.setTimeout(() => (status.textContent = ''), 4000);
+  });
+</script>
+
+<style>
+  .layout {
+    display: grid;
+    gap: 2.5rem;
+    max-width: 62rem;
+    margin-inline: auto;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4.5vw, 2.75rem);
+  }
+
+  h1::after {
+    content: '';
+    display: block;
+    width: 3rem;
+    height: 4px;
+    margin-top: 1rem;
+    background: var(--accent);
+  }
+
+  .invitation {
+    max-width: 30rem;
+    margin: 1.75rem 0;
+    font-size: 1.25rem;
+    line-height: 1.6;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0.5rem clamp(1rem, 5vw, 2rem);
+    border: 1px solid color-mix(in srgb, var(--secondary) 40%, var(--paper));
+    border-radius: 1rem;
+    list-style: none;
+  }
+
+  li {
+    padding-block: 1.4rem;
+  }
+
+  li + li {
+    border-top: 1px solid color-mix(in srgb, var(--secondary) 40%, var(--paper));
+  }
+
+  h2 {
+    margin: 0 0 0.35rem;
+    font: 600 1rem/1.4 var(--font-body);
+    color: var(--secondary);
+  }
+
+  li a {
+    font-size: clamp(0.9rem, 4.8vw, 1.125rem);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  li a:hover {
+    color: var(--secondary);
+  }
+
+  .copy {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin: 1rem 0 0;
+    font-size: 1rem;
+  }
+
+  .copy button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  .copy button[hidden] {
+    display: none;
+  }
+
+  @media (min-width: 52rem) {
+    .layout {
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+      padding-top: 2rem;
+    }
+  }
+</style>

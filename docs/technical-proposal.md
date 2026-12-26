@@ -75,7 +75,7 @@ brayanchavarria.github.io/
 | Investigación | `/investigacion/` | Estudio de Sesori |
 | Proyectos | `/proyectos/` | Sin entradas |
 | Blog | `/blog/` | Sin entradas |
-| Contacto | `/contacto/` | Falta decidir qué datos se muestran |
+| Contacto | `/contacto/` | Lista (2026-12-25): correo, LinkedIn, GitHub y CV |
 
 Las rutas en español se definieron el 2026-12-25, a partir de `/sobre-mi/`. En local, el menú muestra las ocho secciones y deja en gris las que aún no tienen contenido. En el sitio publicado solo salen las que lo tengan. En celular se convierte en un menú desplegable.
 
