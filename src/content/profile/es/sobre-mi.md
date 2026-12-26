@@ -2,7 +2,7 @@
 title: "Sobre mí"
 description: ""            # Resumen breve para buscadores y redes - pendiente de redactar y aprobar por Brayan
 category: "profile"
-draft: true
+draft: false
 lang: "es"
 translationKey: "sobre-mi"
 shortBio: "Estudiante de Ingeniería en Sistemas y Redes Informáticas en la Universidad Gerardo Barrios y de formación en Ciberseguridad en ESIT. Combino desarrollo tecnológico, investigación, diseño gráfico y liderazgo en distintas organizaciones e iniciativas, como AIESEC en El Salvador, SUSI 2026 y espacios de voluntariado."

@@ -26,6 +26,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [ ] Frase de presentación / titular (redactada o aprobada por Brayan).
 - [ ] Qué experiencias, proyectos e investigaciones destacar (`featured`).
 - [x] Textos de la banda arena y de las tres tarjetas: definidos por Brayan el 2026-12-25, en `src/i18n/ui.ts`.
+- [ ] Antes de publicar el sitio: «Sobre mí» enlaza a SUSI 2026 y al estudio de 2025, que siguen en borrador. Publicarlos a la vez o quitar esos enlaces.
 - [x] Datos públicos para «Contacto» (2026-12-25): correo, LinkedIn y CV. Sin teléfono, dirección exacta ni DUI.
 
 ## 2. Sobre mí
@@ -146,21 +147,21 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [ ] Vínculo con el Semillero de Investigación UGB.
 - [x] Mención a los casos de suicidio: se mantiene como está (decidido por Brayan, 2026-12-25).
 - [x] Documento publicable (2026-12-25): brochure en PDF. La investigación completa no se publica.
-- [ ] El código QR del brochure abre «Poster salud mental - Sesori.pdf» en un OneDrive de la UGB: comprobar que abra sin iniciar sesión y decidir si se queda.
+- [x] Código QR del brochure: abre el póster del estudio y se queda (comprobado por Brayan, 2026-12-25).
 - [x] Portada: se reutiliza la foto con el póster (IMG-111).
 
 ### Investigación 2026 - Apoyo psicológico en Sesori (`psychology-support-sesori-2026`)
 - [x] Título, periodo (febrero - junio de 2026), metodología, muestra (277), resultados y brochure (2026-12-25).
 - [x] Autores: los cinco integrantes del brochure (2026-12-25).
-- [ ] Consentimiento de los cuatro coautores para publicar sus nombres.
+- [x] Consentimiento de los cuatro coautores para publicar sus nombres (confirmado por Brayan, 2026-12-25).
 - [ ] Asesor, si lo hubo.
 - [ ] Aprobación del texto.
 - [ ] Periodo: el CV dice enero a julio de 2026.
 - [x] Reconocimiento: Mención Honorífica, modalidad de póster, Expociencia Estudiantil 2026 (UGB, 16 de junio de 2026). Evidencia: diploma (IMG-083).
 - [x] Presentación ante el jurado: individual, a cargo de Brayan (2026-12-25).
 - [x] Fotografías recibidas (2026-12-25): IMG-080 a IMG-083. Correos del póster difuminados.
-- [ ] Permiso de la persona del jurado que aparece de perfil en IMG-081.
-- [ ] Muestreo: el brochure dice «aleatorio simple» y el póster dice «por conveniencia». Definir cuál es correcto.
+- [x] Permiso de la persona del jurado que aparece de perfil en IMG-081 (confirmado por Brayan, 2026-12-25).
+- [x] Muestreo: «aleatorio simple», decidido por Brayan (2026-12-25). El póster dice «por conveniencia».
 
 ## 5. Proyectos
 

@@ -20,7 +20,7 @@ Actualizado (2026-12-25): resultados del brochure autorizados y brochure en PDF 
 
 ## Investigación 2026
 **Actualizado (2026-12-25):** entrada creada con los datos de Brayan y su brochure (feb.-jun. 2026; 277 participantes). Borrador: `src/content/research/es/psychology-support-sesori-2026.md`.
-Pendiente: consentimiento de coautores, asesor y tipo de muestreo. Mención Honorífica en Expociencia Estudiantil 2026 confirmada con diploma (16 de junio de 2026).
+Pendiente: asesor. Mención Honorífica en Expociencia Estudiantil 2026 confirmada con diploma (16 de junio de 2026).
 
 **Privacidad:** no publicar respuestas individuales, datos identificables ni bases de datos originales.
 

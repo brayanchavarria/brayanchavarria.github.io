@@ -49,9 +49,9 @@ gallery:
     alt: "Diploma de Mención Honorífica de la Expociencia Estudiantil 2026, otorgado por la Universidad Gerardo Barrios."
 approval:
   factsVerified: true     # datos dados por Brayan y comparados con el brochure (2026-12-25)
-  coauthorsConsent: false # falta confirmar
+  coauthorsConsent: true  # confirmado por Brayan el 2026-12-25
   textApproved: false
-  imagesApproved: false   # falta confirmar el permiso del jurado que aparece
+  imagesApproved: true    # permisos confirmados por Brayan el 2026-12-25
   translationReviewed: false
 source: "Brochure «Nivel de interés 2026» y datos aportados por Brayan Chavarría el 2026-12-25."
 ---
