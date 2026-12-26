@@ -35,7 +35,8 @@ Convenciones de nombre y formato: ver `NAMING_CONVENTIONS.md`.
 | ID | Archivo | Carpeta | Uso | Obligatoria | Estado |
 |---|---|---|---|---|---|
 | IMG-001 | `brayan-portrait.webp` | `public/images/profile/` | Inicio y *Sobre mí*: retrato sin fondo (transparente); el fondo se compone con CSS | Sí | Aprobada para publicar (aportada por Brayan, 2026-12-25) |
-| IMG-002 | *(reutilizar)* `brayan-portrait.webp` | `public/images/profile/` | Página *Sobre mí*: se reutiliza IMG-001, sin duplicar | Recomendada | Disponible (IMG-001 aprobada) |
+| IMG-002 | *(reutilizar)* `brayan-portrait.webp` | `public/images/profile/` | Página *Sobre mí*: se reutiliza IMG-001, sin duplicar (alternativa a IMG-209) | Recomendada | Disponible (IMG-001 aprobada) |
+| IMG-209 | `brayan-brooklyn.webp` | `public/images/profile/` | Página *Sobre mí*: foto del puente de Brooklyn sin fondo (transparente); el fondo se compone con CSS | Opcional | En prueba (aportada por Brayan, 2026-12-25); alternativa: IMG-001 |
 | IMG-208 | `brayan-speaking.webp` | `public/images/profile/` | Portada: círculo del bloque verde «¿Quién es Brayan Chavarría?» | Sí | Aprobada para publicar (aportada por Brayan, 2026-12-25) |
 
 ### Página «Sobre mí» - `public/images/profile/`
@@ -194,6 +195,7 @@ Sin imágenes previstas hasta definir los primeros artículos. Cada artículo us
 | IMG-001 | `brayan-portrait.webp` | `profile/` | Retrato de Brayan con traje gris, recortado sin fondo. No añadir fondo fijo al archivo | Brayan Chavarría (archivo personal) | Propia | No, aparte de Brayan | No | Retrato mío con traje gris y corbata negra, sonriendo a la cámara. | Pendiente (traducción) | Aprobada para publicar |
 | IMG-002 | (reutiliza IMG-001) | `profile/` | Ver IMG-001 | | | | | | | Disponible (IMG-001 aprobada) |
 | IMG-208 | `brayan-speaking.webp` | `profile/` | Brayan hablando con un micrófono en un salón. Recorte cuadrado de la foto original | Por confirmar | Aportada por Brayan para este uso (2026-12-25) | No, aparte de Brayan | No | Hablo con un micrófono entre las manos, con una camisa azul oscuro. | Pendiente (traducción) | Aprobada para publicar |
+| IMG-209 | `brayan-brooklyn.webp` | `profile/` | Brayan de perfil en el puente de Brooklyn, con camisa negra, recortado sin fondo a partir de la misma toma de IMG-150. No añadir fondo fijo al archivo | Brayan Chavarría (archivo personal) | Aportada por Brayan para este uso (2026-12-25) | No, aparte de Brayan | No | Retrato mío de perfil, con camisa negra y las manos juntas, sonriendo mientras miro a lo lejos. | Pendiente (traducción) | En prueba, pendiente de confirmar por Brayan |
 | IMG-101 | `about-school.webp` | `profile/` | | | | | | | | Pendiente de selección |
 | IMG-102 | `about-oportunidades.webp` | `profile/` | | | | | | | | Pendiente de selección |
 | IMG-103 | `about-growth.webp` | `profile/` | | | | | | | | Pendiente de selección |

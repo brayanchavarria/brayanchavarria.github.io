@@ -3,6 +3,7 @@ import type { MarkdownHeading } from 'astro';
 import type { CollectionEntry } from 'astro:content';
 import Gallery from '../components/content/Gallery.astro';
 import Lightbox from '../components/content/Lightbox.astro';
+import StudyFacts from '../components/content/StudyFacts.astro';
 import Picture from '../components/content/Picture.astro';
 import { t } from '../i18n/ui';
 import { formatPeriod } from '../lib/content';
@@ -17,22 +18,16 @@ const { entry, headings } = Astro.props;
 const { data } = entry;
 const ui = t(data.lang);
 
-const own: [string, string | undefined][] =
-  entry.collection === 'research'
+const facts =
+  entry.collection === 'experiences'
     ? [
-        [ui.institution, entry.data.institution],
-        [ui.authors, entry.data.authors.join(', ')],
-        ...entry.data.faculty.map(({ role, name }): [string, string] => [role, name]),
-        ...entry.data.recognition.map(({ name, event }): [string, string] => [ui.recognition, `${name}. ${event}`]),
-      ]
-    : [
         [ui.organization, entry.data.organization],
         [ui.location, entry.data.location],
         [ui.role, entry.data.role],
-      ];
-const facts = [...own, [ui.period, data.period && formatPeriod(data.period, data.lang)] as const].filter(
-  ([, value]) => value,
-);
+        [ui.period, data.period && formatPeriod(data.period, data.lang)],
+      ].filter(([, value]) => value)
+    : [];
+const documents = entry.collection === 'research' ? entry.data.documents : [];
 
 const sections = headings.filter(({ depth }) => depth === 2);
 const parent =
@@ -46,20 +41,23 @@ const parent =
     <header>
       <div>
         <a class="parent" href={parent.href}>{parent.label}</a>
-        <h1>{data.title}</h1>
+        <h1 class:list={{ long: data.title.length > 90 }}>{data.title}</h1>
         <p>{data.description}</p>
       </div>
       {data.cover && <div class="cover"><Picture src={data.cover} alt={data.coverAlt ?? ''} eager /></div>}
     </header>
 
-    <dl>
-      {facts.map(([label, value]) => (
-        <div>
-          <dt>{label}</dt>
-          <dd>{value}</dd>
-        </div>
-      ))}
-    </dl>
+    {entry.collection === 'research' && <StudyFacts data={entry.data} />}
+    {facts.length > 0 && (
+      <dl>
+        {facts.map(([label, value]) => (
+          <div>
+            <dt>{label}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+    )}
 
     {sections.length > 5 && (
       <details>
@@ -70,6 +68,12 @@ const parent =
 
     <div class="prose">
       <slot />
+      {documents.length > 0 && (
+        <Fragment>
+          <h2>{ui.documents}</h2>
+          <ul>{documents.map(({ label, file }) => <li><a href={file}>{label}</a></li>)}</ul>
+        </Fragment>
+      )}
       {data.gallery.length > 0 && (
         <Fragment>
           <h2>{ui.gallery}</h2>
@@ -101,6 +105,10 @@ const parent =
   h1 {
     margin: 0.75rem 0 1rem;
     font-size: clamp(1.9rem, 4vw, 2.75rem);
+  }
+
+  h1.long {
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
   }
 
   header p {
@@ -149,13 +157,13 @@ const parent =
     cursor: pointer;
   }
 
-  ul {
+  details ul {
     margin: 0;
     padding: 0 0 1rem;
     list-style: none;
   }
 
-  li a {
+  details li a {
     display: block;
     padding: 0.35rem 0;
     line-height: 1.4;

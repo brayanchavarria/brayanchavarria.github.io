@@ -153,6 +153,11 @@ img {
   }
 }
 
+/* Una sola foto, tan ancha como el texto */
+.gallery.full {
+  display: block;
+}
+
 @media (min-width: 40rem) {
   .gallery.three {
     grid-template-columns: repeat(3, 1fr);
@@ -189,6 +194,7 @@ html {
 /* Marco Sage de la referencia, solo donde sobra ancho */
 @media (min-width: 64rem) {
   body {
+    min-height: 100dvh;
     border: 0.75rem solid var(--sage);
   }
 }

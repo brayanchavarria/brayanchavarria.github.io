@@ -1,0 +1,105 @@
+---
+// Ficha de una investigación. Cada dato aparece solo si está en su archivo .md.
+import type { CollectionEntry } from 'astro:content';
+import { t } from '../../i18n/ui';
+import { formatPeriod } from '../../lib/content';
+
+interface Props {
+  data: CollectionEntry<'research'>['data'];
+}
+
+const { data } = Astro.props;
+const ui = t(data.lang);
+const facts = [
+  [ui.institution, data.institution],
+  [ui.period, data.period && formatPeriod(data.period, data.lang)],
+  [ui.methodology, data.methodology],
+  [ui.instrument, data.instrument],
+  [ui.population, data.population],
+  [ui.sample, data.sampleSize && ui.participants(data.sampleSize)],
+].filter(([, value]) => value);
+---
+
+<section aria-labelledby="ficha">
+  <h2 id="ficha">{ui.studyFacts}</h2>
+  {data.recognition.map(({ name, event }) => (
+    <p class="award"><strong>{name}</strong><br />{event}</p>
+  ))}
+  <dl>
+    {facts.map(([label, value]) => (
+      <div>
+        <dt>{label}</dt>
+        <dd>{value}</dd>
+      </div>
+    ))}
+    {data.authors.length > 0 && (
+      <div>
+        <dt>{ui.authors}</dt>
+        {data.authors.map((name) => <dd>{name}</dd>)}
+      </div>
+    )}
+    {data.faculty.map(({ name, role }) => (
+      <div>
+        <dt>{role}</dt>
+        <dd>{name}</dd>
+      </div>
+    ))}
+  </dl>
+</section>
+
+<style>
+  section {
+    max-width: var(--reading);
+    margin: 3rem auto 0;
+    padding: clamp(1.25rem, 4vw, 2rem);
+    border-radius: 1rem;
+    background: var(--mist);
+  }
+
+  h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.5rem;
+  }
+
+  .award {
+    margin: 0 0 1.25rem;
+    padding: 0.9rem 1.1rem;
+    border-radius: 0.6rem;
+    background: var(--sand);
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
+
+  dl {
+    display: grid;
+    gap: 0 2rem;
+    margin: 0;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
+
+  dl div {
+    padding-block: 0.8rem;
+    border-top: 1px solid color-mix(in srgb, var(--sage) 55%, var(--ivory));
+  }
+
+  dt {
+    color: var(--forest);
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  dd::first-letter {
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 40rem) {
+    dl {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

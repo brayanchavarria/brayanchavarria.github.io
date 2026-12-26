@@ -1,21 +1,17 @@
 ---
 // Ruta dinámica para que la página no se genere mientras no haya entradas publicadas.
-import EntryList from '../../components/content/EntryList.astro';
+import EntryCards from '../../components/content/EntryCards.astro';
 import { t } from '../../i18n/ui';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getEntries, slugOf } from '../../lib/content';
+import { getEntries } from '../../lib/content';
 
 export async function getStaticPaths() {
-  const entries = await getEntries('research', 'es');
+  const entries = (await getEntries('research', 'es')).sort((a, b) => b.data.year - a.data.year);
   return entries.length > 0 ? [{ params: { index: undefined }, props: { entries } }] : [];
 }
 
 const title = t('es').nav.research;
-const entries = Astro.props.entries.map((entry) => ({
-  href: `/investigacion/${slugOf(entry)}/`,
-  title: entry.data.title,
-  description: entry.data.description,
-}));
+const { entries } = Astro.props;
 ---
 
-<BaseLayout title={title}><EntryList title={title} entries={entries} /></BaseLayout>
+<BaseLayout title={title}><EntryCards title={title} base="/investigacion/" entries={entries} layout="rows" /></BaseLayout>

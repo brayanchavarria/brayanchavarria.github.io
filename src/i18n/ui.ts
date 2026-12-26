@@ -15,6 +15,13 @@ const es = {
   role: 'Rol',
   period: 'Periodo',
   recognition: 'Reconocimiento',
+  studyFacts: 'Datos del estudio',
+  methodology: 'Metodología',
+  instrument: 'Instrumento',
+  population: 'Población',
+  sample: 'Muestra',
+  participants: (count: number) => `${count} participantes`,
+  documents: 'Documentos',
   gallery: 'Galería',
   contents: 'En esta página',
   viewer: {

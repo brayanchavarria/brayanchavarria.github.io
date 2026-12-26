@@ -2,19 +2,21 @@ import { galleryClasses, galleryTiles } from './gallery.mjs';
 import { imageSize } from './image-size.mjs';
 
 /** @typedef {import('hast').Element} Element */
+/** @typedef {{ src: string, alt: string, full: boolean }} Photo */
 
 /**
  * La foto de un párrafo que solo contiene una foto de `public/images/`.
  * @param {import('hast').RootContent} node
- * @returns {{ src: string, alt: string } | undefined}
+ * @returns {Photo | undefined}
  */
 function onlyPhoto(node) {
   if (node.type !== 'element' || node.tagName !== 'p' || node.children.length !== 1) return;
   const [img] = node.children;
   if (img?.type !== 'element' || img.tagName !== 'img') return;
-  const { src, alt } = img.properties;
+  const { src, alt, title } = img.properties;
   if (typeof src !== 'string' || !src.startsWith('/images/')) return;
-  return { src, alt: String(alt ?? '') };
+  // ![texto](/images/foto.webp "ancho-completo"): una foto sola, tan ancha como el texto.
+  return { src, alt: String(alt ?? ''), full: title === 'ancho-completo' };
 }
 
 /**
@@ -25,13 +27,17 @@ function onlyPhoto(node) {
  */
 const element = (tagName, properties, children = []) => ({ type: 'element', tagName, properties, children });
 
-/** @param {{ src: string, alt: string }[]} photos */
+/** @param {Photo[]} photos */
 async function gallery(photos) {
+  const full = photos.length === 1 && photos[0]?.full;
   const tiles = await galleryTiles(photos);
   return element(
     'div',
-    { className: galleryClasses(photos.length) },
-    tiles.map(({ href, img }) => element('a', { className: ['photo'], href }, [element('img', img)])),
+    { className: full ? ['gallery', 'full'] : galleryClasses(photos.length) },
+    tiles.map(({ href, img }) => element('a', { className: ['photo'], href }, [
+        // A todo el ancho, la miniatura se vería borrosa.
+        element('img', full ? { ...img, src: href } : img),
+      ])),
   );
 }
 
@@ -44,7 +50,7 @@ async function gallery(photos) {
 export const photoGalleries = {
   name: 'photo-galleries',
   async before(root, ctx) {
-    /** @type {{ node: import('hast').RootContent, photo: { src: string, alt: string } }[]} */
+    /** @type {{ node: import('hast').RootContent, photo: Photo }[]} */
     let run = [];
     const flush = async () => {
       const [first, ...rest] = run;

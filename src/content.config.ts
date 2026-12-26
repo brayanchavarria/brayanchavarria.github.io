@@ -19,6 +19,13 @@ const date = z.string().regex(/^\d{4}(-\d{2}){0,2}$/, 'Usar AAAA, AAAA-MM o AAAA
 const period = z.object({ start: date, end: z.union([z.literal(''), date]).optional() }).optional();
 const gallery = z.array(z.object({ src: publicFile, alt: z.string().min(1) })).default([]);
 
+// Para la tarjeta de los listados, cuando conviene otra foto o un texto más breve.
+const card = z
+  .object({ cover: publicFile, coverAlt: z.string().min(1), text: z.string().min(1) })
+  .partial()
+  .refine((value) => !value.cover || !!value.coverAlt, { error: 'La foto de la tarjeta necesita coverAlt' })
+  .optional();
+
 const common = {
   title: z.string().min(1),
   description: z.string(),
@@ -46,6 +53,9 @@ const profile = defineCollection({
     seoDescription: z.string().min(1),
     portrait: publicFile,
     portraitAlt: z.string().min(1),
+    // Foto de «Sobre mí»; si falta, se usa `portrait`.
+    aboutPhoto: optionalFile,
+    aboutPhotoAlt: optionalText,
     homePhoto: publicFile,
     homePhotoAlt: z.string().min(1),
     homeFacts: z.object({ age: z.number().int(), ugbTerm: z.string(), trajectory: z.string() }),
@@ -59,6 +69,7 @@ const experiences = defineCollection({
   schema: z
     .object({
       ...common,
+      card,
       subcategory: optionalText,
       highlight: z.boolean().default(false),
       organization: z.string(),
@@ -79,6 +90,7 @@ const research = defineCollection({
   schema: z
     .object({
       ...common,
+      card,
       field: optionalText,
       institution: optionalText,
       authors: z.array(z.string()).default([]),

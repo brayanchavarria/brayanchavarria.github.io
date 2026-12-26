@@ -19,6 +19,9 @@ lang: "es"
 translationKey: "upnfm-2025"
 cover: "/images/experiences/upnfm-2025/cover.webp"   # IMG-110: ceremonia de clausura de la feria
 coverAlt: "Con compañeros y docentes en el escenario de la ceremonia de clausura de la feria, sosteniendo las banderas de la Universidad Gerardo Barrios y de El Salvador."
+card:                     # tarjeta de «Trayectoria»: foto con el póster (IMG-111)
+  cover: "/images/experiences/upnfm-2025/presentation.webp"
+  coverAlt: "Sostengo el póster de nuestra investigación sobre salud mental en el distrito de Sesori."
 gallery:
   - src: "/images/experiences/upnfm-2025/presentation.webp"   # IMG-111: Brayan con el póster
     alt: "Sostengo el póster de nuestra investigación sobre salud mental en el distrito de Sesori."

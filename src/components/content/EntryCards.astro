@@ -1,0 +1,188 @@
+---
+// Listados de Trayectoria e Investigación. Toda la tarjeta enlaza a su página.
+import type { CollectionEntry } from 'astro:content';
+import { formatPeriod, slugOf } from '../../lib/content';
+import Picture from './Picture.astro';
+
+interface Props {
+  title: string;
+  /** Carpeta de las páginas, por ejemplo "/experiencias/". */
+  base: string;
+  entries: (CollectionEntry<'experiences'> | CollectionEntry<'research'>)[];
+  /** "rows" pone la foto al lado: mejor para títulos largos y listas que crecen. */
+  layout?: 'grid' | 'rows';
+}
+
+const { title, base, entries, layout = 'grid' } = Astro.props;
+const cards = entries.map((entry) => {
+  const { data } = entry;
+  return {
+    href: `${base}${slugOf(entry)}/`,
+    title: data.title,
+    date: data.period ? formatPeriod(data.period, data.lang) : String(data.year),
+    text: data.card?.text ?? data.description,
+    cover: data.card?.cover ?? data.cover,
+    coverAlt: (data.card?.cover ? data.card.coverAlt : data.coverAlt) ?? '',
+  };
+});
+---
+
+<div class="listing">
+  <h1>{title}</h1>
+  <ul class={layout}>
+    {cards.map((card, index) => (
+      <li>
+        <div class="cover">
+          {card.cover && <Picture src={card.cover} alt={card.coverAlt} eager={index < 2} />}
+        </div>
+        <div class="text">
+          <h2><a href={card.href}>{card.title}</a></h2>
+          <p class="date">{card.date}</p>
+          <p>{card.text}</p>
+        </div>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .listing {
+    max-width: 62rem;
+    margin-inline: auto;
+  }
+
+  h1 {
+    margin: 0 0 2rem;
+    font-size: clamp(2rem, 4.5vw, 2.75rem);
+  }
+
+  h1::after {
+    content: '';
+    display: block;
+    width: 3rem;
+    height: 4px;
+    margin-top: 1rem;
+    background: var(--sand);
+  }
+
+  ul {
+    display: grid;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (min-width: 40rem) {
+    .grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  li {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--sage) 55%, var(--ivory));
+    border-radius: 1rem;
+    background: var(--mist);
+  }
+
+  li:hover {
+    border-color: var(--forest);
+  }
+
+  .cover {
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    background: var(--sand);
+  }
+
+  .cover :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 20%;
+  }
+
+  .text {
+    padding: 1.5rem;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: clamp(1.25rem, 2.4vw, 1.5rem);
+    line-height: 1.3;
+  }
+
+  h2 a {
+    text-decoration: none;
+  }
+
+  li:hover h2 a {
+    text-decoration: underline 0.08em var(--sand);
+    text-underline-offset: 0.2em;
+  }
+
+  /* Extiende el enlace del título a toda la tarjeta */
+  h2 a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+
+  h2 a:focus-visible {
+    outline: none;
+  }
+
+  li:has(a:focus-visible) {
+    outline: 3px solid var(--forest);
+    outline-offset: 3px;
+  }
+
+  p {
+    margin: 0.75rem 0 0;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  .date {
+    margin-top: 0.6rem;
+    color: var(--forest);
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .date::first-letter {
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 52rem) {
+    .rows li {
+      display: grid;
+      grid-template-columns: 24rem 1fr;
+      align-items: center;
+    }
+
+    .rows .cover {
+      height: 100%;
+      min-height: 18rem;
+      aspect-ratio: auto;
+    }
+
+    .rows .text {
+      padding: 2rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .cover :global(img) {
+      transition: scale 0.3s;
+    }
+
+    li:hover .cover :global(img) {
+      scale: 1.03;
+    }
+  }
+</style>

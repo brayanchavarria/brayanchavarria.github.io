@@ -13,21 +13,87 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
-const { title, seoDescription, draft, portrait, portraitAlt } = entry.data;
+const { title, seoDescription, draft, portrait, portraitAlt, aboutPhoto, aboutPhotoAlt } = entry.data;
+const photo = aboutPhoto ? { src: aboutPhoto, alt: aboutPhotoAlt ?? '' } : { src: portrait, alt: portraitAlt };
 const { Content } = await render(entry);
 ---
 
 <BaseLayout title={title} description={seoDescription} draft={draft}>
-  <article class="reading">
-    <div class="portrait"><Picture src={portrait} alt={portraitAlt} eager /></div>
+  <article>
+    <div class="photo-side">
+      <div class="stage"><Picture src={photo.src} alt={photo.alt} eager /></div>
+    </div>
     <div class="prose"><Content /></div>
   </article>
 </BaseLayout>
 
 <style>
-  .portrait {
-    width: min(100%, 18rem);
-    margin-bottom: 2rem;
-    border-bottom: 4px solid var(--sand);
+  article {
+    display: grid;
+    gap: 2.5rem;
+  }
+
+  /* Arco Sand con contorno Sage detrás de una foto sin fondo */
+  .stage {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    width: min(100%, 22rem);
+    aspect-ratio: 5 / 6;
+    margin-inline: auto;
+    border-bottom: 4px solid var(--forest);
+  }
+
+  .stage::before,
+  .stage::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 17%;
+    width: 72%;
+    height: 94%;
+    border-radius: 50% 50% 0 0 / 40% 40% 0 0;
+  }
+
+  .stage::before {
+    background: var(--sand);
+  }
+
+  .stage::after {
+    left: 23%;
+    height: 100%;
+    border: 1.5px solid var(--sage);
+    border-bottom: 0;
+  }
+
+  .stage :global(img) {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: bottom;
+  }
+
+  .prose :global(h1) {
+    margin-top: 0;
+  }
+
+  /* El texto a la izquierda: en la foto miro hacia él */
+  @media (min-width: 60rem) {
+    article {
+      grid-template-columns: minmax(0, var(--reading)) minmax(0, 22rem);
+      justify-content: space-between;
+    }
+
+    .photo-side {
+      order: 1;
+    }
+
+    .stage {
+      position: sticky;
+      top: 2rem;
+    }
   }
 </style>
