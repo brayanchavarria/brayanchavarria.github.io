@@ -74,8 +74,11 @@ const education = defineCollection({
       order: z.number().int(),
       institution: optionalText,
       period,
+      // Aclaración breve que sigue a las fechas, entre paréntesis.
+      periodNote: optionalText,
       logo: optionalFile,
       gallery,
+      links: z.array(z.object({ label: z.string(), url: z.url() })).default([]),
     })
     .refine(ready, readyMessage),
 });

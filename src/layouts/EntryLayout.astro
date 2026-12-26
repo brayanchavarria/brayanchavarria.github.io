@@ -28,6 +28,7 @@ const facts =
         [ui.period, data.period && formatPeriod(data.period, data.lang)],
       ].filter(([, value]) => value)
     : [];
+const links = entry.collection === 'education' ? entry.data.links : [];
 const documents = entry.collection === 'research' ? entry.data.documents : [];
 
 const sections = headings.filter(({ depth }) => depth === 2);
@@ -48,7 +49,7 @@ const parent =
         {entry.collection === 'education' ? (
           <Fragment>
             {entry.data.institution && <p>{entry.data.institution}</p>}
-            {data.period && <p class="period">{formatPeriod(data.period, data.lang)}</p>}
+            {data.period && <p class="period">{formatPeriod(data.period, data.lang, entry.data.periodNote)}</p>}
           </Fragment>
         ) : (
           <p>{data.description}</p>
@@ -89,6 +90,11 @@ const parent =
 
     <div class="prose">
       <slot />
+      {links.map(({ label, url }) => (
+        <p class="external">
+          <a class="button" href={url} target="_blank" rel="noopener noreferrer">{label}<Icon name="arrow" size="0.9rem" /></a>
+        </p>
+      ))}
       {data.gallery.length > 0 && (
         <Fragment>
           <h2>{ui.gallery}</h2>
@@ -150,6 +156,15 @@ const parent =
     aspect-ratio: 4 / 3;
     border-radius: 1rem;
     object-fit: cover;
+  }
+
+  /* Encuadre de las portadas verticales, igual que en las tarjetas */
+  .cover .photo :global(img) {
+    object-position: 50% 20%;
+  }
+
+  .external {
+    margin-top: 2rem;
   }
 
   dl {

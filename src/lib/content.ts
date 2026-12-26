@@ -34,7 +34,8 @@ export function formatDate(value: string, lang: Lang): string {
   }).format(Date.UTC(year!, month - 1, day ?? 1));
 }
 
-export function formatPeriod(period: { start: string; end?: string }, lang: Lang): string {
+export function formatPeriod(period: { start: string; end?: string }, lang: Lang, note?: string): string {
   const start = formatDate(period.start, lang);
-  return period.end ? `${start} - ${formatDate(period.end, lang)}` : start;
+  const dates = period.end ? `${start} - ${formatDate(period.end, lang)}` : start;
+  return note ? `${dates} (${note})` : dates;
 }

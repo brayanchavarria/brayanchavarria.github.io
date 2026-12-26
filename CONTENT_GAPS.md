@@ -17,6 +17,8 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Base de la página «Formación» creada en borrador (2026-12-25): cuatro formaciones con página propia y lista de programas, en `src/content/education/es/`.
 - [ ] «Formación»: fechas exactas, logos o diplomas (con permiso) y descripción para buscadores.
 - [x] «Formación»: Instituto Nacional de Sesori completo, con texto y fotos IMG-211 a IMG-214 (2026-12-25). El diploma de bachiller usa otro nombre: «Bachiller Técnico Vocacional Comercial, Opción Contaduría».
+- [x] «Formación»: Programa Oportunidades completo, con texto, enlace externo y fotos IMG-215 a IMG-220 (2026-12-25).
+- [ ] «Formación»: confirmar el permiso de las personas de la galería de Programa Oportunidades (IMG-216 a IMG-220) y de las fotos IMG-212 e IMG-213 del Instituto, antes del push.
 - [ ] «Formación»: institución de Global Citizens Challenge.
 - [ ] Confirmar descriptor de marca definitivo (actual provisional: *Technology · Research · Creativity · Leadership*).
 - [ ] Aprobar slugs provisionales (ver `NAMING_CONVENTIONS.md` §2).

@@ -25,7 +25,9 @@ const cards = entries.map((entry) => {
     href: `${base}${slugOf(entry)}/`,
     title: keepRanges(data.title),
     institution: isEducation ? entry.data.institution : undefined,
-    date: data.period ? formatPeriod(data.period, data.lang) : 'year' in data ? String(data.year) : undefined,
+    date: data.period
+      ? formatPeriod(data.period, data.lang, isEducation ? entry.data.periodNote : undefined)
+      : 'year' in data ? String(data.year) : undefined,
     text: isEducation ? undefined : (card?.text ?? data.description),
     cover: card?.cover ?? data.cover,
     coverAlt: (card?.cover ? card.coverAlt : data.coverAlt) ?? '',
