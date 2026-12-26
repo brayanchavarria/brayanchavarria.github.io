@@ -31,7 +31,7 @@ links:
 approval:
   textApproved: true
   factsVerified: true
-  imagesApproved: false   # falta confirmar el permiso de las personas de la galería
+  imagesApproved: true
 ---
 
 El Programa Oportunidades de Fundación Gloria Kriete marcó un antes y un después en mi vida. Durante dos años asistí cada sábado, en paralelo con el bachillerato, a un espacio de formación complementaria que me dio herramientas muy distintas a las de la educación tradicional.

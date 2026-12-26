@@ -23,7 +23,7 @@ gallery:
 approval:
   textApproved: true
   factsVerified: true
-  imagesApproved: false
+  imagesApproved: true
 ---
 
 Cursar el bachillerato en el Instituto Nacional de Sesori me dio bases sólidas en contabilidad, organización y administración, y fue donde cerré mi tercer año como primer lugar de la promoción. Durante esa etapa también pude ingresar al Programa Oportunidades de Fundación Gloria Kriete y cursar dos programas de inglés: *Inglés para un Futuro Mejor* y un curso impartido por la UNIVO con apoyo de INSAFORP (institución ya desaparecida).
