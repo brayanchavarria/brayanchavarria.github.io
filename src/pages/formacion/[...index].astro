@@ -1,36 +1,38 @@
 ---
-// Ruta dinámica para que la página no se genere mientras sea borrador.
-import EducationList from '../../components/content/EducationList.astro';
+// Ruta dinámica para que la página no se genere mientras todo sea borrador.
+import EntryCards from '../../components/content/EntryCards.astro';
 import Lightbox from '../../components/content/Lightbox.astro';
+import ProgramList from '../../components/content/ProgramList.astro';
 import { t } from '../../i18n/ui';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getEntries } from '../../lib/content';
+import { getEducation } from '../../lib/content';
 
 export async function getStaticPaths() {
-  const entries = await getEntries('education', 'es');
-  return entries.map((entry) => ({ params: { index: undefined }, props: { data: entry.data } }));
+  const main = await getEducation('main', 'es');
+  const programs = await getEducation('program', 'es');
+  return main.length > 0 ? [{ params: { index: undefined }, props: { main, programs } }] : [];
 }
 
-const { data } = Astro.props;
-const { education } = t(data.lang);
-const hasPhotos = [...data.main, ...data.programs].some((item) => item.cover || item.gallery.length > 0);
+const { main, programs } = Astro.props;
+const { nav, education } = t('es');
+const draft = main.every((entry) => entry.data.draft);
 ---
 
-<BaseLayout title={data.title} description={data.description || undefined} draft={data.draft}>
+<BaseLayout title={nav.education} draft={draft}>
   <div class="page">
-    <h1>{data.title}</h1>
+    <h1>{nav.education}</h1>
     <section aria-labelledby="principal">
       <h2 id="principal">{education.main}</h2>
-      <EducationList items={data.main} lang={data.lang} icon="cap" layout="cards" />
+      <EntryCards base="/formacion/" entries={main} />
     </section>
-    {data.programs.length > 0 && (
+    {programs.length > 0 && (
       <section aria-labelledby="programas">
         <h2 id="programas">{education.programs}</h2>
-        <EducationList items={data.programs} lang={data.lang} icon="books" layout="rows" />
+        <ProgramList entries={programs} />
       </section>
     )}
   </div>
-  {hasPhotos && <Lightbox lang={data.lang} />}
+  {programs.some((entry) => entry.data.cover) && <Lightbox lang="es" />}
 </BaseLayout>
 
 <style>

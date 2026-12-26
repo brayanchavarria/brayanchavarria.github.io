@@ -10,6 +10,12 @@ export async function getEntries<C extends CollectionKey>(collection: C, lang: L
   return entries.filter((entry) => entry.data.lang === lang && isVisible(entry));
 }
 
+/** Elementos de «Formación», en el orden que indica cada archivo. */
+export async function getEducation(section: 'main' | 'program', lang: Lang) {
+  const entries = await getEntries('education', lang);
+  return entries.filter((entry) => entry.data.section === section).sort((a, b) => a.data.order - b.data.order);
+}
+
 /** "es/susi-2026" -> "susi-2026" */
 export const slugOf = (entry: { id: string }) => entry.id.split('/').pop()!;
 

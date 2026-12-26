@@ -14,7 +14,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Sección «Experiencias internacionales» renombrada a **«Trayectoria destacada»** (2026-12-24): agrupará SUSI 2026, la Feria Interuniversitaria Internacional Expociencia 2025 en la UPNFM (Honduras) y futuras participaciones. Ver `ARCHITECTURE.md` y `CONTENT_INVENTORY.md`.
 - [x] Ubicación de «Trayectoria destacada» (2026-12-24): tercera sección de la navegación principal, después de *Sobre mí*; en la barra superior puede mostrarse como «Trayectoria». Ver `ARCHITECTURE.md`.
 - [x] Menú superior (2026-12-25): Inicio, Sobre mí, Formación, Trayectoria, Investigación, Proyectos, Blog y Contacto.
-- [x] Base de la página «Formación» creada en borrador (2026-12-25): `src/content/education/es/formacion.md`.
+- [x] Base de la página «Formación» creada en borrador (2026-12-25): cuatro formaciones con página propia y lista de programas, en `src/content/education/es/`.
 - [ ] «Formación»: fechas exactas, logos o diplomas (con permiso) y descripción para buscadores.
 - [x] «Formación»: Instituto Nacional de Sesori completo, con texto y fotos IMG-211 a IMG-214 (2026-12-25). El diploma de bachiller usa otro nombre: «Bachiller Técnico Vocacional Comercial, Opción Contaduría».
 - [ ] «Formación»: institución de Global Citizens Challenge.

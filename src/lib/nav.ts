@@ -1,5 +1,5 @@
 import { t } from '../i18n/ui';
-import { getEntries, type Lang } from './content';
+import { getEducation, getEntries, type Lang } from './content';
 
 export interface NavItem {
   label: string;
@@ -12,7 +12,7 @@ export async function getNav(lang: Lang): Promise<NavItem[]> {
   const { nav } = t(lang);
   const has = {
     profile: (await getEntries('profile', lang)).length > 0,
-    education: (await getEntries('education', lang)).length > 0,
+    education: (await getEducation('main', lang)).length > 0,
     highlights: (await getHighlights(lang)).length > 0,
     research: (await getEntries('research', lang)).length > 0,
   };

@@ -11,7 +11,7 @@ import { formatPeriod, keepRanges } from '../lib/content';
 import BaseLayout from './BaseLayout.astro';
 
 interface Props {
-  entry: CollectionEntry<'experiences'> | CollectionEntry<'research'>;
+  entry: CollectionEntry<'experiences'> | CollectionEntry<'research'> | CollectionEntry<'education'>;
   headings: MarkdownHeading[];
 }
 
@@ -34,7 +34,9 @@ const sections = headings.filter(({ depth }) => depth === 2);
 const parent =
   entry.collection === 'research'
     ? { label: ui.nav.research, href: '/investigacion/' }
-    : { label: ui.highlightsTitle, href: '/trayectoria/' };
+    : entry.collection === 'education'
+      ? { label: ui.nav.education, href: '/formacion/' }
+      : { label: ui.highlightsTitle, href: '/trayectoria/' };
 ---
 
 <BaseLayout title={data.title} description={data.description} lang={data.lang} draft={data.draft}>
@@ -43,12 +45,27 @@ const parent =
       <div>
         <a class="parent" href={parent.href}>{parent.label}</a>
         <h1 class:list={{ long: data.title.length > 90 }}>{keepRanges(data.title)}</h1>
-        <p>{data.description}</p>
+        {entry.collection === 'education' ? (
+          <Fragment>
+            {entry.data.institution && <p>{entry.data.institution}</p>}
+            {data.period && <p class="period">{formatPeriod(data.period, data.lang)}</p>}
+          </Fragment>
+        ) : (
+          <p>{data.description}</p>
+        )}
         {documents.map(({ label, file }) => (
           <a class="button document" href={file}>{label}<Icon name="arrow" size="0.9rem" /></a>
         ))}
       </div>
-      {data.cover && <div class="cover"><Picture src={data.cover} alt={data.coverAlt ?? ''} eager /></div>}
+      {data.cover && (
+        <div class="cover">
+          {entry.collection === 'education' ? (
+            <a class="photo" href={data.cover}><Picture src={data.cover} alt={data.coverAlt ?? ''} eager /></a>
+          ) : (
+            <Picture src={data.cover} alt={data.coverAlt ?? ''} eager />
+          )}
+        </div>
+      )}
     </header>
 
     {entry.collection === 'research' && <StudyFacts data={entry.data} />}
@@ -112,6 +129,16 @@ const parent =
   header p {
     margin: 0;
     font-size: 1.0625rem;
+  }
+
+  header .period {
+    margin-top: 0.4rem;
+    color: var(--primary);
+    font-weight: 600;
+  }
+
+  header .period::first-letter {
+    text-transform: uppercase;
   }
 
   .document {

@@ -1,44 +1,51 @@
 ---
-// Listados de Trayectoria e Investigación. Toda la tarjeta enlaza a su página.
+// Listados de Trayectoria, Investigación y Formación. Toda la tarjeta enlaza a su página.
 import type { CollectionEntry } from 'astro:content';
 import { formatPeriod, keepRanges, slugOf } from '../../lib/content';
+import Icon from '../Icon.astro';
 import Picture from './Picture.astro';
 
 interface Props {
-  title: string;
+  /** Título de la página. Sin él, las tarjetas van dentro de una sección que ya tiene el suyo. */
+  title?: string;
   /** Carpeta de las páginas, por ejemplo "/experiencias/". */
   base: string;
-  entries: (CollectionEntry<'experiences'> | CollectionEntry<'research'>)[];
+  entries: (CollectionEntry<'experiences'> | CollectionEntry<'research'> | CollectionEntry<'education'>)[];
   /** "rows" pone la foto al lado: mejor para títulos largos y listas que crecen. */
   layout?: 'grid' | 'rows';
 }
 
 const { title, base, entries, layout = 'grid' } = Astro.props;
+const Heading = title ? 'h2' : 'h3';
 const cards = entries.map((entry) => {
   const { data } = entry;
+  const card = 'card' in data ? data.card : undefined;
+  const isEducation = entry.collection === 'education';
   return {
     href: `${base}${slugOf(entry)}/`,
     title: keepRanges(data.title),
-    date: data.period ? formatPeriod(data.period, data.lang) : String(data.year),
-    text: data.card?.text ?? data.description,
-    cover: data.card?.cover ?? data.cover,
-    coverAlt: (data.card?.cover ? data.card.coverAlt : data.coverAlt) ?? '',
+    institution: isEducation ? entry.data.institution : undefined,
+    date: data.period ? formatPeriod(data.period, data.lang) : 'year' in data ? String(data.year) : undefined,
+    text: isEducation ? undefined : (card?.text ?? data.description),
+    cover: card?.cover ?? data.cover,
+    coverAlt: (card?.cover ? card.coverAlt : data.coverAlt) ?? '',
   };
 });
 ---
 
 <div class="listing">
-  <h1>{title}</h1>
+  {title && <h1>{title}</h1>}
   <ul class={layout}>
     {cards.map((card, index) => (
       <li>
-        <div class="cover">
-          {card.cover && <Picture src={card.cover} alt={card.coverAlt} eager={index < 2} />}
+        <div class:list={['cover', { empty: !card.cover }]}>
+          {card.cover ? <Picture src={card.cover} alt={card.coverAlt} eager={index < 2} /> : <Icon name="cap" size="3.5rem" />}
         </div>
         <div class="text">
-          <h2><a href={card.href}>{card.title}</a></h2>
-          <p class="date">{card.date}</p>
-          <p>{card.text}</p>
+          <Heading class="name"><a href={card.href}>{card.title}</a></Heading>
+          {card.institution && <p class="institution">{card.institution}</p>}
+          {card.date && <p class="date">{card.date}</p>}
+          {card.text && <p>{card.text}</p>}
         </div>
       </li>
     ))}
@@ -99,6 +106,14 @@ const cards = entries.map((entry) => {
     background: var(--accent);
   }
 
+  /* Sin foto todavía: un icono ocupa su lugar */
+  .empty {
+    display: grid;
+    place-items: center;
+    background: color-mix(in srgb, var(--secondary) 22%, var(--paper));
+    color: var(--primary);
+  }
+
   .cover :global(img) {
     width: 100%;
     height: 100%;
@@ -110,29 +125,29 @@ const cards = entries.map((entry) => {
     padding: 1.5rem;
   }
 
-  h2 {
+  .name {
     margin: 0;
     font-size: clamp(1.25rem, 2.4vw, 1.5rem);
     line-height: 1.3;
   }
 
-  h2 a {
+  .name a {
     text-decoration: none;
   }
 
-  li:hover h2 a {
+  li:hover .name a {
     text-decoration: underline 0.08em var(--accent);
     text-underline-offset: 0.2em;
   }
 
   /* Extiende el enlace del título a toda la tarjeta */
-  h2 a::after {
+  .name a::after {
     content: '';
     position: absolute;
     inset: 0;
   }
 
-  h2 a:focus-visible {
+  .name a:focus-visible {
     outline: none;
   }
 
@@ -145,6 +160,10 @@ const cards = entries.map((entry) => {
     margin: 0.75rem 0 0;
     font-size: 1.0625rem;
     line-height: 1.6;
+  }
+
+  .institution {
+    margin-top: 0.5rem;
   }
 
   .date {
