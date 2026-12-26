@@ -32,7 +32,7 @@ Convención única para todos los recursos del portafolio. Complementa la secci�
 | Experiencias | `semillero-ugb` | Nombre oficial |
 | Experiencias | `upnfm-2025` | Nombre completo de la universidad (Trayectoria destacada) |
 | Investigación | `mental-health-sesori-2025` | Antes `health-study-2025`; título confirmado (ver entrada de investigación) |
-| Investigación | `psychology-study-2026` | Título real del estudio |
+| Investigación | `psychology-support-sesori-2026` | Antes `psychology-study-2026`; título confirmado |
 | Proyectos | `chibi-animation` | Nombre real del proyecto |
 
 ## 3. Fotografías
@@ -58,7 +58,7 @@ public/images/{seccion}/{slug}/{descriptor}-{NN}.{ext}
 | `presentation` | Exposición o ponencia | `research/mental-health-sesori-2025/presentation.webp` |
 | `poster` | Póster o cartel académico | `research/mental-health-sesori-2025/poster.webp` |
 | `diploma` | Diploma o constancia (solo con permiso de publicación) | `experiences/upnfm-2025/diploma.webp` |
-| `award` | Fotografía de reconocimiento | `research/psychology-study-2026/award.webp` |
+| `award` | Fotografía de reconocimiento | `research/psychology-support-sesori-2026/award.webp` |
 | `screenshot-NN` | Capturas de proyectos digitales | `projects/chibi-animation/screenshot-01.webp` |
 | `{lugar}` | Lugar concreto, cuando aporte contexto | `experiences/susi-2026/amherst-college.webp` |
 
@@ -81,7 +81,7 @@ public/documents/{tipo}/{slug}-{documento}-{lang}.pdf
 | Tipo | Ejemplo |
 |---|---|
 | `cv` | `cv/brayan-chavarria-cv-es.pdf`, `cv/brayan-chavarria-cv-en.pdf` |
-| `research` | `research/mental-health-sesori-2025-poster-es.pdf`, `research/psychology-study-2026-abstract-es.pdf` |
+| `research` | `research/mental-health-sesori-2025-poster-es.pdf`, `research/psychology-support-sesori-2026-brochure-es.pdf` |
 
 - `{lang}`: `es` o `en`. Omitir solo si el documento no depende del idioma.
 - Antes de publicar: revisar metadatos del PDF (autor, ruta local, comentarios) y retirar datos privados.

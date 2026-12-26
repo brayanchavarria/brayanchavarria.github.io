@@ -17,6 +17,7 @@ const facts = [
   [ui.instrument, data.instrument],
   [ui.population, data.population],
   [ui.sample, data.sampleSize && ui.participants(data.sampleSize)],
+  [ui.presentation, data.presentation],
 ].filter(([, value]) => value);
 ---
 

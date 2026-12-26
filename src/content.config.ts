@@ -103,8 +103,8 @@ const research = defineCollection({
       sampleSize: z.number().int().nullable().optional(),
       population: optionalText,
       results: z.array(z.string()).default([]),
-      // Dato destacado que ocupa el lugar de la portada cuando no hay foto.
-      keyFigure: z.object({ value: z.string().min(1), label: z.string().min(1) }).optional(),
+      // Quién presentó el estudio ante el jurado, si conviene destacarlo.
+      presentation: optionalText,
       presentedAt: z
         .array(
           z.object({

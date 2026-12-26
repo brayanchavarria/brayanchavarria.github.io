@@ -156,8 +156,11 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [ ] Asesor, si lo hubo.
 - [ ] Aprobación del texto.
 - [ ] Periodo: el CV dice enero a julio de 2026.
-- [ ] Reconocimiento exacto (se mencionó mención honorífica en Expociencia Estudiantil 2026 - confirmar).
-- [ ] Evidencia, documentos y fotografías (IMG-080 a IMG-083).
+- [x] Reconocimiento: Mención Honorífica, modalidad de póster, Expociencia Estudiantil 2026 (UGB, 16 de junio de 2026). Evidencia: diploma (IMG-083).
+- [x] Presentación ante el jurado: individual, a cargo de Brayan (2026-12-25).
+- [x] Fotografías recibidas (2026-12-25): IMG-080 a IMG-083. Correos del póster difuminados.
+- [ ] Permiso de la persona del jurado que aparece de perfil en IMG-081.
+- [ ] Muestreo: el brochure dice «aleatorio simple» y el póster dice «por conveniencia». Definir cuál es correcto.
 
 ## 5. Proyectos
 

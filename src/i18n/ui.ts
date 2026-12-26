@@ -20,6 +20,7 @@ const es = {
   instrument: 'Instrumento',
   population: 'Población',
   sample: 'Muestra',
+  presentation: 'Presentación ante el jurado',
   participants: (count: number) => `${count} participantes`,
   gallery: 'Galería',
   contents: 'En esta página',

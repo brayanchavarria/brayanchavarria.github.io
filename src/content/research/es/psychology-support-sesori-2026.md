@@ -1,6 +1,6 @@
 ---
 title: "Interés y disposición de estudiantes, egresados y graduados de Psicología UGB (promociones 2020-2025) para apoyo psicológico comunitario en Sesori"   # versión breve dada por Brayan (2026-12-25); el brochure usa el título completo
-description: "Investigación cuantitativa sobre el interés y la disposición de estudiantes, egresados y graduados de Psicología de la Universidad Gerardo Barrios para participar en actividades de apoyo psicológico comunitario en el distrito de Sesori."
+description: "Investigación cuantitativa sobre el interés y la disposición de estudiantes, egresados y graduados de Psicología de la Universidad Gerardo Barrios para participar en actividades de apoyo psicológico comunitario en el distrito de Sesori. Obtuvo Mención Honorífica en la modalidad de póster en la Expociencia Estudiantil 2026."
 category: "research"
 field: "Salud mental"
 institution: "Universidad Gerardo Barrios"
@@ -19,9 +19,15 @@ methodology: "Enfoque cuantitativo, descriptivo y transversal, con diseño no ex
 instrument: "Cuestionario estructurado con preguntas abiertas y cerradas, aplicado en Google Forms."
 sampleSize: 277
 population: "Estudiantes de 4.º y 5.º año, egresados y graduados de Psicología de la UGB, campus San Miguel."
-keyFigure:                # se muestra mientras no haya foto de portada
-  value: "94.2%"
-  label: "manifestó interés en participar en el apoyo psicológico comunitario"
+presentation: "Individual, a mi cargo."   # dato de Brayan (2026-12-25)
+presentedAt:
+  - event: "Expociencia Estudiantil 2026"
+    location: "Universidad Gerardo Barrios"
+recognition:
+  - name: "Mención Honorífica, modalidad de póster"
+    event: "Expociencia Estudiantil 2026, Universidad Gerardo Barrios"
+    year: 2026
+    evidence: "Diploma en IMG-083, del 16 de junio de 2026; la modalidad la indicó Brayan"
 documents:
   - label: "Ver brochure / infografía (PDF)"
     file: "/documents/research/psychology-support-sesori-2026-brochure-es.pdf"
@@ -30,14 +36,22 @@ featured: false
 draft: true
 lang: "es"
 translationKey: "psychology-support-sesori-2026"
-cover: ""
-coverAlt: ""
-gallery: []
+cover: "/images/research/psychology-support-sesori-2026/award.webp"   # IMG-080
+coverAlt: "Sonrío junto al póster de nuestra investigación, con el diploma de Mención Honorífica en las manos."
+gallery:
+  - src: "/images/research/psychology-support-sesori-2026/award.webp"
+    alt: "Sonrío junto al póster de nuestra investigación, con el diploma de Mención Honorífica en las manos."
+  - src: "/images/research/psychology-support-sesori-2026/presentation.webp"
+    alt: "Explico los resultados de nuestra investigación al jurado, junto al póster."
+  - src: "/images/research/psychology-support-sesori-2026/gallery-01.webp"
+    alt: "De pie junto al póster, durante la presentación de nuestra investigación ante el jurado."
+  - src: "/images/research/psychology-support-sesori-2026/diploma.webp"
+    alt: "Diploma de Mención Honorífica de la Expociencia Estudiantil 2026, otorgado por la Universidad Gerardo Barrios."
 approval:
   factsVerified: true     # datos dados por Brayan y comparados con el brochure (2026-12-25)
   coauthorsConsent: false # falta confirmar
   textApproved: false
-  imagesApproved: false
+  imagesApproved: false   # falta confirmar el permiso del jurado que aparece
   translationReviewed: false
 source: "Brochure «Nivel de interés 2026» y datos aportados por Brayan Chavarría el 2026-12-25."
 ---
@@ -63,6 +77,10 @@ Las principales motivaciones fueron el deseo de ayudar a la comunidad, el crecim
 - Falta de tiempo.
 - Dificultades de transporte.
 - Distancia geográfica.
+
+## Presentación y reconocimiento
+
+Este trabajo obtuvo **Mención Honorífica en la modalidad de póster** en la Expociencia Estudiantil 2026 de la Universidad Gerardo Barrios, realizada el 16 de junio de 2026, y fue una de las investigaciones más destacadas entre las presentadas. El estudio lo realizamos en equipo, y la presentación ante el jurado estuvo a mi cargo de forma individual.
 
 ## Conclusiones
 
