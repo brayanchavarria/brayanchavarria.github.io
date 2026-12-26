@@ -39,7 +39,7 @@ documents:
     file: "/documents/research/mental-health-sesori-2025-brochure-es.pdf"
 highlight: false
 featured: false
-draft: true
+draft: false
 lang: "es"
 translationKey: "mental-health-sesori-2025"
 cover: "/images/experiences/upnfm-2025/presentation.webp"   # reutiliza la foto con el póster (IMG-111); sin duplicar archivo

@@ -26,7 +26,7 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [ ] Frase de presentación / titular (redactada o aprobada por Brayan).
 - [ ] Qué experiencias, proyectos e investigaciones destacar (`featured`).
 - [x] Textos de la banda arena y de las tres tarjetas: definidos por Brayan el 2026-12-25, en `src/i18n/ui.ts`.
-- [ ] Antes de publicar el sitio: «Sobre mí» enlaza a SUSI 2026 y al estudio de 2025, que siguen en borrador. Publicarlos a la vez o quitar esos enlaces.
+- [x] SUSI 2026, UPNFM 2025 y los dos estudios publicados (2026-12-25). Los enlaces de «Sobre mí» funcionan en el sitio construido.
 - [x] Datos públicos para «Contacto» (2026-12-25): correo, LinkedIn y CV. Sin teléfono, dirección exacta ni DUI.
 
 ## 2. Sobre mí
@@ -155,8 +155,8 @@ Marcar `[x]` cuando el dato esté confirmado y registrado en el archivo de conte
 - [x] Autores: los cinco integrantes del brochure (2026-12-25).
 - [x] Consentimiento de los cuatro coautores para publicar sus nombres (confirmado por Brayan, 2026-12-25).
 - [ ] Asesor, si lo hubo.
-- [ ] Aprobación del texto.
-- [ ] Periodo: el CV dice enero a julio de 2026.
+- [x] Texto aprobado (2026-12-25).
+- [ ] Actualizar el CV con las fechas de las páginas (decidido por Brayan, 2026-12-25): estudio de 2025, enero a junio; estudio de 2026, febrero a junio.
 - [x] Reconocimiento: Mención Honorífica, modalidad de póster, Expociencia Estudiantil 2026 (UGB, 16 de junio de 2026). Evidencia: diploma (IMG-083).
 - [x] Presentación ante el jurado: individual, a cargo de Brayan (2026-12-25).
 - [x] Fotografías recibidas (2026-12-25): IMG-080 a IMG-083. Correos del póster difuminados.

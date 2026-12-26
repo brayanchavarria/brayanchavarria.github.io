@@ -14,7 +14,7 @@ period:
 year: 2025
 relatedResearch: "mental-health-sesori-2025"   # confirmado por Brayan (2026-12-24)
 featured: false
-draft: true
+draft: false
 lang: "es"
 translationKey: "upnfm-2025"
 cover: "/images/experiences/upnfm-2025/cover.webp"   # IMG-110: ceremonia de clausura de la feria

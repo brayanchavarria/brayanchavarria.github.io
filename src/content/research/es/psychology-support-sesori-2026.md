@@ -33,7 +33,7 @@ documents:
     file: "/documents/research/psychology-support-sesori-2026-brochure-es.pdf"
 highlight: false
 featured: false
-draft: true
+draft: false
 lang: "es"
 translationKey: "psychology-support-sesori-2026"
 cover: "/images/research/psychology-support-sesori-2026/award.webp"   # IMG-080
@@ -50,7 +50,7 @@ gallery:
 approval:
   factsVerified: true     # datos dados por Brayan y comparados con el brochure (2026-12-25)
   coauthorsConsent: true  # confirmado por Brayan el 2026-12-25
-  textApproved: false
+  textApproved: true      # aprobado por Brayan el 2026-12-25
   imagesApproved: true    # permisos confirmados por Brayan el 2026-12-25
   translationReviewed: false
 source: "Brochure «Nivel de interés 2026» y datos aportados por Brayan Chavarría el 2026-12-25."
