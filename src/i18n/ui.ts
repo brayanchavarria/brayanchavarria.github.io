@@ -51,7 +51,6 @@ const es = {
     copyFailed: 'No se pudo copiar. Selecciona el correo y cópialo a mano.',
     profiles: [
       { name: 'LinkedIn', url: 'https://www.linkedin.com/in/brayanchavarria' },
-      { name: 'GitHub', url: 'https://github.com/brayanchavarria' },
     ],
   },
   highlightsTitle: 'Trayectoria destacada',
